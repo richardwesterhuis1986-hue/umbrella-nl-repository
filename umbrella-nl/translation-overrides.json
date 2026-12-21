@@ -1,0 +1,3057 @@
+[
+  {
+    "context": "#32327",
+    "msgid": "Easy News",
+    "msgstr": "EasyNews"
+  },
+  {
+    "context": "#40163",
+    "msgid": "Shortcuts",
+    "msgstr": "Snelkoppelingen"
+  },
+  {
+    "context": "#40179",
+    "msgid": "Turn reuselanguageinvoker Off",
+    "msgstr": "Schakel reuselanguageinvoker uit"
+  },
+  {
+    "context": "#40180",
+    "msgid": "Turn reuselanguageinvoker On",
+    "msgstr": "Schakel reuselanguageinvoker in"
+  },
+  {
+    "context": "#40181",
+    "msgid": "Turn 'reuselanguageinvoker' on within addon.",
+    "msgstr": "Schakel 'reuselanguageinvoker' in binnen de add-on."
+  },
+  {
+    "context": "#40182",
+    "msgid": "Turn 'reuselanguageinvoker' off within addon.",
+    "msgstr": "Schakel 'reuselanguageinvoker' uit binnen de add-on."
+  },
+  {
+    "context": "#40197",
+    "msgid": "Plex Token",
+    "msgstr": "Plex-token"
+  },
+  {
+    "context": "#40198",
+    "msgid": "Plex Client ID",
+    "msgstr": "Plex-client-ID"
+  },
+  {
+    "context": "#40199",
+    "msgid": "Plex Device ID",
+    "msgstr": "Plex-apparaat-ID"
+  },
+  {
+    "context": "#40200",
+    "msgid": "Plexshare Source Title",
+    "msgstr": "Titel van Plexshare-bron"
+  },
+  {
+    "context": "#40201",
+    "msgid": "Plexshare accessToken",
+    "msgstr": "Plexshare-toegangstoken"
+  },
+  {
+    "context": "#40202",
+    "msgid": "Plexshare url",
+    "msgstr": "Plexshare-URL"
+  },
+  {
+    "context": "#40206",
+    "msgid": "GDrive Worker URL",
+    "msgstr": "GDrive Worker-URL"
+  },
+  {
+    "context": "#40252",
+    "msgid": "Unreleased movies may not appear with chosen colors in some views if using skins due to inconsistent use of item properties throughout views.",
+    "msgstr": "Nog niet uitgebrachte films worden in sommige weergaven mogelijk niet met de gekozen kleuren weergegeven. Dit komt doordat skins itemeigenschappen niet overal op dezelfde manier gebruiken."
+  },
+  {
+    "context": "#40253",
+    "msgid": "Unairied episodes may not appear with chosen colors in some views if using skins due to inconsistent use of item properties throughout views.",
+    "msgstr": "Nog niet uitgezonden afleveringen worden in sommige weergaven mogelijk niet met de gekozen kleuren weergegeven. Dit komt doordat skins itemeigenschappen niet overal op dezelfde manier gebruiken."
+  },
+  {
+    "context": "#40254",
+    "msgid": "Hide popup for uncached torrents if no results.",
+    "msgstr": "Verberg de melding voor niet-gecachete torrents als er geen resultaten zijn."
+  },
+  {
+    "context": "#40255",
+    "msgid": "Based on Recently Watched (Trakt)",
+    "msgstr": "Gebaseerd op recent bekeken (Trakt)"
+  },
+  {
+    "context": "#40256",
+    "msgid": "Based on Recently Watched",
+    "msgstr": "Gebaseerd op recent bekeken"
+  },
+  {
+    "context": "#40257",
+    "msgid": "Because you watched",
+    "msgstr": "Omdat je hebt gekeken naar"
+  },
+  {
+    "context": "#40258",
+    "msgid": "Show list titles if available",
+    "msgstr": "Toon lijsttitels indien beschikbaar"
+  },
+  {
+    "context": "#40259",
+    "msgid": "Similar to",
+    "msgstr": "Vergelijkbaar met"
+  },
+  {
+    "context": "#40260",
+    "msgid": "Similar to Recently Watched (Trakt)",
+    "msgstr": "Vergelijkbaar met recent bekeken (Trakt)"
+  },
+  {
+    "context": "#40261",
+    "msgid": "Similar to Recently Watched",
+    "msgstr": "Vergelijkbaar met recent bekeken"
+  },
+  {
+    "context": "#40262",
+    "msgid": "Select Lists to Manually Import Now (One-time)",
+    "msgstr": "Selecteer lijsten om nu handmatig te importeren (eenmalig)"
+  },
+  {
+    "context": "#40263",
+    "msgid": "Used to select which Trakt lists to auto import into library. Collection, Watchlist, Liked Lists, and User Lists can be auto-imported. This import repeats.",
+    "msgstr": "Hiermee selecteer je welke Trakt-lijsten automatisch in de bibliotheek worden geïmporteerd. Collectie, kijklijst, gelikete lijsten en gebruikerslijsten kunnen automatisch worden geïmporteerd. Deze import wordt herhaald."
+  },
+  {
+    "context": "#40264",
+    "msgid": "Used to select Trakt lists to  import into library now. Collection, Watchlist, Liked Lists, and User Lists can be imported.",
+    "msgstr": "Hiermee selecteer je welke Trakt-lijsten nu in de bibliotheek worden geïmporteerd. Collectie, kijklijst, gelikete lijsten en gebruikerslijsten kunnen worden geïmporteerd."
+  },
+  {
+    "context": "#40265",
+    "msgid": "Movie select action",
+    "msgstr": "Actie bij filmselectie"
+  },
+  {
+    "context": "#40266",
+    "msgid": "TV select action",
+    "msgstr": "Actie bij serieselectie"
+  },
+  {
+    "context": "#40268",
+    "msgid": "Recently Released (TMDb)",
+    "msgstr": "Recent uitgebracht (TMDb)"
+  },
+  {
+    "context": "#40269",
+    "msgid": "Recently Released",
+    "msgstr": "Recent uitgebracht"
+  },
+  {
+    "context": "#40270",
+    "msgid": "Real-Debrid Highlight Color",
+    "msgstr": "Markeringskleur voor Real-Debrid"
+  },
+  {
+    "context": "#40271",
+    "msgid": "All-Debrid Highlight Color",
+    "msgstr": "Markeringskleur voor AllDebrid"
+  },
+  {
+    "context": "#40272",
+    "msgid": "Highlight Method",
+    "msgstr": "Markeringsmethode"
+  },
+  {
+    "context": "#40273",
+    "msgid": "Premiumize Highlight Color",
+    "msgstr": "Markeringskleur voor Premiumize"
+  },
+  {
+    "context": "#40274",
+    "msgid": "EasyNews Highlight Color",
+    "msgstr": "Markeringskleur voor EasyNews"
+  },
+  {
+    "context": "#40275",
+    "msgid": "Use Player instead of Resolver",
+    "msgstr": "Gebruik de speler in plaats van de resolver"
+  },
+  {
+    "context": "#40276",
+    "msgid": "Plex Highlight Color",
+    "msgstr": "Markeringskleur voor Plex"
+  },
+  {
+    "context": "#40277",
+    "msgid": "GDrive Highlight Color",
+    "msgstr": "Markeringskleur voor GDrive"
+  },
+  {
+    "context": "#40278",
+    "msgid": "Match quality icons to provider color",
+    "msgstr": "Stem kwaliteitsiconen af op de kleur van de provider"
+  },
+  {
+    "context": "#40316",
+    "msgid": "Default Theme",
+    "msgstr": "Standaardthema"
+  },
+  {
+    "context": "#40317",
+    "msgid": "AH2 Style",
+    "msgstr": "AH2-stijl"
+  },
+  {
+    "context": "#40318",
+    "msgid": "Netflix Style",
+    "msgstr": "Netflix-stijl"
+  },
+  {
+    "context": "#40319",
+    "msgid": "Playnext Popup Theme",
+    "msgstr": "Thema van de Volgende afspelen-pop-up"
+  },
+  {
+    "context": "#40320",
+    "msgid": "Seconds Remaining",
+    "msgstr": "Resterende seconden"
+  },
+  {
+    "context": "#40321",
+    "msgid": "Percentage",
+    "msgstr": "Percentage"
+  },
+  {
+    "context": "#40322",
+    "msgid": "Subtitles",
+    "msgstr": "Ondertiteling"
+  },
+  {
+    "context": "#40323",
+    "msgid": "Playnext Popup Trigger",
+    "msgstr": "Activering van de Volgende afspelen-pop-up"
+  },
+  {
+    "context": "#40324",
+    "msgid": "Playnext Notification Percentage",
+    "msgstr": "Percentage voor melding Volgende afspelen"
+  },
+  {
+    "context": "#40325",
+    "msgid": "Playnext Backup Time",
+    "msgstr": "Reservewachttijd voor Volgende afspelen"
+  },
+  {
+    "context": "#40326",
+    "msgid": "Playnext will attempt to use the time from the last subtitle to trigger popup. If no subtitles found, backup time is used.",
+    "msgstr": "Playnext probeert het tijdstip van de laatste ondertitel te gebruiken om de pop-up te activeren. Als er geen ondertitels worden gevonden, wordt de reservewachttijd gebruikt."
+  },
+  {
+    "context": "#40327",
+    "msgid": "Backup Trigger if Subtitles Fail",
+    "msgstr": "Reserveactivering als ondertitels ontbreken"
+  },
+  {
+    "context": "#40328",
+    "msgid": "Backup Percentage",
+    "msgstr": "Reservepercentage"
+  },
+  {
+    "context": "#40479",
+    "msgid": "Plex Token",
+    "msgstr": "Plex-token"
+  },
+  {
+    "context": "#40480",
+    "msgid": "Plex Client ID",
+    "msgstr": "Plex-client-ID"
+  },
+  {
+    "context": "#40481",
+    "msgid": "Plex Device ID",
+    "msgstr": "Plex-apparaat-ID"
+  },
+  {
+    "context": "#40482",
+    "msgid": "Plexshare Source Title",
+    "msgstr": "Titel van Plexshare-bron"
+  },
+  {
+    "context": "#40483",
+    "msgid": "Plexshare accessToken",
+    "msgstr": "Plexshare-toegangstoken"
+  },
+  {
+    "context": "#40484",
+    "msgid": "Plexshare url",
+    "msgstr": "Plexshare-URL"
+  },
+  {
+    "context": "#40621",
+    "msgid": "MDBList",
+    "msgstr": "MDBList"
+  },
+  {
+    "context": "#40852",
+    "msgid": "IMDb year browsing is unavailable. Please try again later or use TMDb year browsing.",
+    "msgstr": "IMDb-navigatie per jaar is niet beschikbaar. Probeer het later opnieuw of gebruik de navigatie per jaar van TMDb."
+  },
+  {
+    "context": "#40855",
+    "msgid": "Sort both TMDb and IMDb movie year results by Popular, Most voted or Highest rated. Defaults to Popular. Minimum vote counts still apply.",
+    "msgstr": "Sorteer filmresultaten per jaar van TMDb en IMDb op Populairst, Meeste stemmen of Hoogst gewaardeerd. Standaard is Populairst. Het minimumaantal stemmen blijft van toepassing."
+  },
+  {
+    "context": "#40859",
+    "msgid": "IMDb TV year browsing is unavailable. Please try again later or use TMDb year browsing.",
+    "msgstr": "IMDb-navigatie voor series per jaar is niet beschikbaar. Probeer het later opnieuw of gebruik de navigatie per jaar van TMDb."
+  },
+  {
+    "context": "#40860",
+    "msgid": "Sort both TMDb and IMDb TV year results by Popular, Most voted or Highest rated. Defaults to Popular. Years refer to when a series first premiered, not every year it aired.",
+    "msgstr": "Sorteer serieresultaten per jaar van TMDb en IMDb op Populairst, Meeste stemmen of Hoogst gewaardeerd. Standaard is Populairst. Het jaar verwijst naar de eerste première van een serie, niet naar elk jaar waarin deze werd uitgezonden."
+  },
+  {
+    "context": "#40862",
+    "msgid": "Authorize Floppy with OAuth",
+    "msgstr": "Floppy autoriseren met OAuth"
+  },
+  {
+    "context": "#40863",
+    "msgid": "Register Umbrella with your Floppy server and approve the displayed code in a browser. Existing API-key credentials remain until authorization succeeds.",
+    "msgstr": "Registreer Umbrella bij je Floppy-server en keur de weergegeven code goed in een browser. Bestaande API-sleutelgegevens blijven behouden totdat de autorisatie is geslaagd."
+  },
+  {
+    "context": "#40864",
+    "msgid": "Check Floppy API key (legacy)",
+    "msgstr": "Floppy API-sleutel controleren (verouderd)"
+  },
+  {
+    "context": "#40865",
+    "msgid": "Movie",
+    "msgstr": "Film"
+  },
+  {
+    "context": "#40866",
+    "msgid": "TV Show",
+    "msgstr": "Serie"
+  },
+  {
+    "context": "#40867",
+    "msgid": "Download Manager",
+    "msgstr": "Downloadbeheer"
+  },
+  {
+    "context": "#40868",
+    "msgid": "View download progress and recent results. Select a download to cancel, remove or resume it when supported. Resume requires a local partial file and a valid server link, and remains available after Kodi restarts.",
+    "msgstr": "Bekijk de downloadvoortgang en recente resultaten. Selecteer een download om deze te annuleren, te verwijderen of te hervatten, indien ondersteund. Hervatten vereist een lokaal gedeeltelijk bestand en een geldige serverlink; deze optie blijft beschikbaar nadat Kodi opnieuw is gestart."
+  },
+  {
+    "context": "#40870",
+    "msgid": "Clean up finished items in MDBList Finish Watching",
+    "msgstr": "Afgeronde items opruimen in MDBList Verder kijken"
+  },
+  {
+    "context": "#40437",
+    "msgid": "Choose Color",
+    "msgstr": "Kies een kleur"
+  },
+  {
+    "context": "#40438",
+    "msgid": "Enable multiple seasons.",
+    "msgstr": "Meerdere seizoenen inschakelen"
+  },
+  {
+    "context": "#40439",
+    "msgid": "Continue to next season (if available)",
+    "msgstr": "Doorgaan naar het volgende seizoen (indien beschikbaar)"
+  },
+  {
+    "context": "#40440",
+    "msgid": "This allows for playnext to play episodes from the next season if available when you reach the end of a season.",
+    "msgstr": "Hiermee kan Playnext, zodra een seizoen is afgelopen, verdergaan met afleveringen uit het volgende seizoen als die beschikbaar zijn."
+  },
+  {
+    "context": "#40441",
+    "msgid": "Minimum Seconds for Popup",
+    "msgstr": "Minimaal aantal seconden voor de pop-up"
+  },
+  {
+    "context": "#40442",
+    "msgid": "For situations where the subtitles go till the very end but you want a backup time in seconds for playnext popup. Default is 20.",
+    "msgstr": "Gebruik deze reservewachttijd voor de Playnext-pop-up wanneer de ondertiteling tot het einde doorloopt. De standaardwaarde is 20 seconden."
+  },
+  {
+    "context": "#40443",
+    "msgid": "Hide episode counts on unwatched and fully watched",
+    "msgstr": "Verberg het aantal afleveringen bij niet-bekeken en volledig bekeken series"
+  },
+  {
+    "context": "#40444",
+    "msgid": "Enable External Providers",
+    "msgstr": "Externe providers inschakelen"
+  },
+  {
+    "context": "#40445",
+    "msgid": "External Provider:",
+    "msgstr": "Externe provider:"
+  },
+  {
+    "context": "#40446",
+    "msgid": "%s is not a valid external module selection. Please choose a different module.",
+    "msgstr": "%s is geen geldige selectie voor een externe module. Kies een andere module."
+  },
+  {
+    "context": "#40447",
+    "msgid": "External Providers are enabled but no provider was found.",
+    "msgstr": "Externe providers zijn ingeschakeld, maar er is geen provider gevonden."
+  },
+  {
+    "context": "#40448",
+    "msgid": "Error setting external providers.",
+    "msgstr": "Fout bij het instellen van externe providers."
+  },
+  {
+    "context": "#40449",
+    "msgid": "External module set successfully.",
+    "msgstr": "Externe module is succesvol ingesteld."
+  },
+  {
+    "context": "#40450",
+    "msgid": "External Providers",
+    "msgstr": "Externe providers"
+  },
+  {
+    "context": "#40451",
+    "msgid": "[COLOR FFA0C12C] -- External Modules Help --[/COLOR]",
+    "msgstr": "[COLOR FFA0C12C] -- Hulp bij externe modules --[/COLOR]"
+  },
+  {
+    "context": "#40452",
+    "msgid": "[B]SETTINGS[/B] : Providers",
+    "msgstr": "[B]INSTELLINGEN[/B] : Providers"
+  },
+  {
+    "context": "#40453",
+    "msgid": "User Lists",
+    "msgstr": "Gebruikerslijsten"
+  },
+  {
+    "context": "#40454",
+    "msgid": "Liked Lists",
+    "msgstr": "Gelikete lijsten"
+  },
+  {
+    "context": "#40455",
+    "msgid": "MDBList TV Shows",
+    "msgstr": "MDBList-series"
+  },
+  {
+    "context": "#40457",
+    "msgid": "Trakt List",
+    "msgstr": "Trakt-lijst"
+  },
+  {
+    "context": "#40458",
+    "msgid": "IMDb List",
+    "msgstr": "IMDb-lijst"
+  },
+  {
+    "context": "#40459",
+    "msgid": "Viewtypes",
+    "msgstr": "Weergavetypen"
+  },
+  {
+    "context": "#40460",
+    "msgid": "Logging Tools",
+    "msgstr": "Logboekhulpmiddelen"
+  },
+  {
+    "context": "#40461",
+    "msgid": "Trakt Management Tools",
+    "msgstr": "Trakt-beheertools"
+  },
+  {
+    "context": "#40462",
+    "msgid": "Cache Functions",
+    "msgstr": "Cachefuncties"
+  },
+  {
+    "context": "#40463",
+    "msgid": "Add to Umbrella Favourites",
+    "msgstr": "Toevoegen aan Umbrella-favorieten"
+  },
+  {
+    "context": "#40464",
+    "msgid": "Umbrella Favourites",
+    "msgstr": "Umbrella-favorieten"
+  },
+  {
+    "context": "#40465",
+    "msgid": "Favourite Movies",
+    "msgstr": "Favoriete films"
+  },
+  {
+    "context": "#40466",
+    "msgid": "Favourite TV Shows",
+    "msgstr": "Favoriete series"
+  },
+  {
+    "context": "#40467",
+    "msgid": "Favourite Episodes",
+    "msgstr": "Favoriete afleveringen"
+  },
+  {
+    "context": "#40468",
+    "msgid": "Remove from Umbrella Favourites",
+    "msgstr": "Verwijderen uit Umbrella-favorieten"
+  },
+  {
+    "context": "#40469",
+    "msgid": "Refresh container on add / remove from favourites",
+    "msgstr": "Container vernieuwen bij toevoegen aan of verwijderen uit favorieten"
+  },
+  {
+    "context": "#40470",
+    "msgid": "Refresh widgets on add / remove from favourites",
+    "msgstr": "Widgets vernieuwen bij toevoegen aan of verwijderen uit favorieten"
+  },
+  {
+    "context": "#40471",
+    "msgid": "Add Library Item to Umbrella Favourites",
+    "msgstr": "Bibliotheekitem toevoegen aan Umbrella-favorieten"
+  },
+  {
+    "context": "#40472",
+    "msgid": "Favourites Sorting",
+    "msgstr": "Sortering van favorieten"
+  },
+  {
+    "context": "#40473",
+    "msgid": "Show release year with movie title",
+    "msgstr": "Toon het uitgavejaar bij de filmtitel"
+  },
+  {
+    "context": "#40474",
+    "msgid": "Digital Releases (DVDReleaseDates)",
+    "msgstr": "Digitale releases (DVDReleaseDates)"
+  },
+  {
+    "context": "#40475",
+    "msgid": "Digital Releases",
+    "msgstr": "Digitale releases"
+  },
+  {
+    "context": "#40476",
+    "msgid": "Back to Movies",
+    "msgstr": "Terug naar films"
+  },
+  {
+    "context": "#40477",
+    "msgid": "Back to TV Shows",
+    "msgstr": "Terug naar series"
+  },
+  {
+    "context": "#40478",
+    "msgid": "Enable Plex Scraper",
+    "msgstr": "Plex-scraper inschakelen"
+  },
+  {
+    "context": "#40485",
+    "msgid": "Authorize Plex",
+    "msgstr": "Plex autoriseren"
+  },
+  {
+    "context": "#40486",
+    "msgid": "See Active PlexShares",
+    "msgstr": "Actieve PlexShares bekijken"
+  },
+  {
+    "context": "#40487",
+    "msgid": "(Select/Re-Select) PlexShare Source",
+    "msgstr": "PlexShare-bron (opnieuw) selecteren"
+  },
+  {
+    "context": "#40488",
+    "msgid": "Revoke Plex",
+    "msgstr": "Plex-autorisatie intrekken"
+  },
+  {
+    "context": "#40490",
+    "msgid": "Exclude Adult Results",
+    "msgstr": "Resultaten voor volwassenen uitsluiten"
+  },
+  {
+    "context": "#40491",
+    "msgid": "Title Check Results",
+    "msgstr": "Resultaten van titelcontrole"
+  },
+  {
+    "context": "#40492",
+    "msgid": "IMDb genre list limit",
+    "msgstr": "Limiet voor IMDb-genrelijst"
+  },
+  {
+    "context": "#40493",
+    "msgid": "Genres (Trakt)",
+    "msgstr": "Genres (Trakt)"
+  },
+  {
+    "context": "#40494",
+    "msgid": "Trending %s %s",
+    "msgstr": "Trending %s %s"
+  },
+  {
+    "context": "#40495",
+    "msgid": "Popular %s %s",
+    "msgstr": "Populair %s %s"
+  },
+  {
+    "context": "#40496",
+    "msgid": "Most Played %s %s",
+    "msgstr": "Meest afgespeeld %s %s"
+  },
+  {
+    "context": "#40497",
+    "msgid": "Most Watched %s %s",
+    "msgstr": "Meest bekeken %s %s"
+  },
+  {
+    "context": "#40498",
+    "msgid": "Anticipated %s %s",
+    "msgstr": "Verwacht %s %s"
+  },
+  {
+    "context": "#40499",
+    "msgid": "Decades %s %s",
+    "msgstr": "Decennia %s %s"
+  },
+  {
+    "context": "#40501",
+    "msgid": "Subtitle Service",
+    "msgstr": "Ondertitelservice"
+  },
+  {
+    "context": "#40502",
+    "msgid": "Subscene",
+    "msgstr": "Subscene"
+  },
+  {
+    "context": "#40503",
+    "msgid": "OpenSubs",
+    "msgstr": "OpenSubs"
+  },
+  {
+    "context": "#40504",
+    "msgid": "Open Subtitles Username",
+    "msgstr": "Gebruikersnaam voor Open Subtitles"
+  },
+  {
+    "context": "#40505",
+    "msgid": "Open Subtitles Password",
+    "msgstr": "Wachtwoord voor Open Subtitles"
+  },
+  {
+    "context": "#40506",
+    "msgid": "%s - Lang Downloaded from Opensubtitles.com",
+    "msgstr": "%s - taal gedownload van Opensubtitles.com"
+  },
+  {
+    "context": "#40507",
+    "msgid": "Check Opensubtitles Account",
+    "msgstr": "OpenSubtitles-account controleren"
+  },
+  {
+    "context": "#40508",
+    "msgid": "Logged in Username: %s [CR] Allowed Downloads: %s",
+    "msgstr": "Aangemeld als: %s [CR] Toegestane downloads: %s"
+  },
+  {
+    "context": "#40509",
+    "msgid": "Unable to authorize opensubs. Please check username and password.",
+    "msgstr": "OpenSubtitles kan niet worden geautoriseerd. Controleer de gebruikersnaam en het wachtwoord."
+  },
+  {
+    "context": "#40510",
+    "msgid": "Revoke OpenSubtitles Token",
+    "msgstr": "OpenSubtitles-token intrekken"
+  },
+  {
+    "context": "#40511",
+    "msgid": "Play Trailer (Select)",
+    "msgstr": "Trailer afspelen (selecteren)"
+  },
+  {
+    "context": "#40512",
+    "msgid": "YouTube Trailers:",
+    "msgstr": "YouTube-trailers:"
+  },
+  {
+    "context": "#40513",
+    "msgid": "Local scrobble notification",
+    "msgstr": "Lokale scrobblemelding"
+  },
+  {
+    "context": "#40514",
+    "msgid": "Never",
+    "msgstr": "Nooit"
+  },
+  {
+    "context": "#40515",
+    "msgid": "Always",
+    "msgstr": "Altijd"
+  },
+  {
+    "context": "#40516",
+    "msgid": "One Season",
+    "msgstr": "Eén seizoen"
+  },
+  {
+    "context": "#40517",
+    "msgid": "Use TMDB Clearlogo",
+    "msgstr": "TMDB-clearlogo gebruiken"
+  },
+  {
+    "context": "#40518",
+    "msgid": "Fanart Cache Successfully Cleared!",
+    "msgstr": "Fanart-cache succesvol gewist!"
+  },
+  {
+    "context": "#40519",
+    "msgid": "Clear [COLOR yellow]Fanart Cache [/COLOR]...",
+    "msgstr": "[COLOR yellow]Fanart-cache [/COLOR]wissen..."
+  },
+  {
+    "context": "#40520",
+    "msgid": "Library Movie Cache Successfully Cleared!",
+    "msgstr": "Filmcache van de bibliotheek succesvol gewist!"
+  },
+  {
+    "context": "#40521",
+    "msgid": "Use custom background for Fanart",
+    "msgstr": "Aangepaste achtergrond voor fanart gebruiken"
+  },
+  {
+    "context": "#40522",
+    "msgid": "Background",
+    "msgstr": "Achtergrond"
+  },
+  {
+    "context": "#40523",
+    "msgid": "Reset background",
+    "msgstr": "Achtergrond herstellen"
+  },
+  {
+    "context": "#40524",
+    "msgid": "Use tmdb.org instead of themoviedb.org for API",
+    "msgstr": "tmdb.org gebruiken in plaats van themoviedb.org voor de API"
+  },
+  {
+    "context": "#40525",
+    "msgid": "Umbrella Addon Settings",
+    "msgstr": "Umbrella-add-oninstellingen"
+  },
+  {
+    "context": "#40526",
+    "msgid": "Use language setting for trakt lists",
+    "msgstr": "Taalinstelling gebruiken voor Trakt-lijsten"
+  },
+  {
+    "context": "#40527",
+    "msgid": "Enable TorBox Menu",
+    "msgstr": "TorBox-menu inschakelen"
+  },
+  {
+    "context": "#40528",
+    "msgid": "TorBox Revoked",
+    "msgstr": "TorBox-autorisatie ingetrokken"
+  },
+  {
+    "context": "#40529",
+    "msgid": "TorBox",
+    "msgstr": "TorBox"
+  },
+  {
+    "context": "#40530",
+    "msgid": "Account ID",
+    "msgstr": "Account-ID"
+  },
+  {
+    "context": "#40531",
+    "msgid": "Error Connecting to TorBox",
+    "msgstr": "Fout bij verbinden met TorBox"
+  },
+  {
+    "context": "#40532",
+    "msgid": "TorBox Highlight Color",
+    "msgstr": "Markeringskleur voor TorBox"
+  },
+  {
+    "context": "#40533",
+    "msgid": "Play button behavior",
+    "msgstr": "Gedrag van de afspeelknop"
+  },
+  {
+    "context": "#40534",
+    "msgid": "Play immediately",
+    "msgstr": "Direct afspelen"
+  },
+  {
+    "context": "#40535",
+    "msgid": "Background scrape",
+    "msgstr": "Op de achtergrond naar bronnen zoeken"
+  },
+  {
+    "context": "#40536",
+    "msgid": "EasyDebrid Highlight Color",
+    "msgstr": "Markeringskleur voor EasyDebrid"
+  },
+  {
+    "context": "#40537",
+    "msgid": "EasyDebrid",
+    "msgstr": "EasyDebrid"
+  },
+  {
+    "context": "#40538",
+    "msgid": "easydebrid token",
+    "msgstr": "EasyDebrid-token"
+  },
+  {
+    "context": "#40539",
+    "msgid": "EasyDebrid successfully authorized",
+    "msgstr": "EasyDebrid succesvol geautoriseerd"
+  },
+  {
+    "context": "#40540",
+    "msgid": "Offcloud",
+    "msgstr": "Offcloud"
+  },
+  {
+    "context": "#40541",
+    "msgid": "Enable Offcloud Menu",
+    "msgstr": "Offcloud-menu inschakelen"
+  },
+  {
+    "context": "#40542",
+    "msgid": "Offcloud Highlight Color",
+    "msgstr": "Markeringskleur voor Offcloud"
+  },
+  {
+    "context": "#40543",
+    "msgid": "[B]Delete all active torrents from TorBox?[/B]",
+    "msgstr": "[B]Alle actieve torrents van TorBox verwijderen?[/B]"
+  },
+  {
+    "context": "#40544",
+    "msgid": "[B]Delete all queued torrents from TorBox?[/B]",
+    "msgstr": "[B]Alle torrents in de wachtrij van TorBox verwijderen?[/B]"
+  },
+  {
+    "context": "#40545",
+    "msgid": "No",
+    "msgstr": "Nee"
+  },
+  {
+    "context": "#40546",
+    "msgid": "[B]Delete all cloud files from TorBox?[/B]",
+    "msgstr": "[B]Alle cloudbestanden van TorBox verwijderen?[/B]"
+  },
+  {
+    "context": "#40547",
+    "msgid": "Completed",
+    "msgstr": "Voltooid"
+  },
+  {
+    "context": "#40548",
+    "msgid": "Completed (Simkl)",
+    "msgstr": "Voltooid (Simkl)"
+  },
+  {
+    "context": "#40549",
+    "msgid": "Plan to Watch",
+    "msgstr": "Kijkplan"
+  },
+  {
+    "context": "#40550",
+    "msgid": "Plan to Watch (Simkl)",
+    "msgstr": "Kijkplan (Simkl)"
+  },
+  {
+    "context": "#40551",
+    "msgid": "[B]Simkl Management Tools[/B]",
+    "msgstr": "[B]Simkl-beheertools[/B]"
+  },
+  {
+    "context": "#40552",
+    "msgid": "Simkl Management Tools",
+    "msgstr": "Simkl-beheertools"
+  },
+  {
+    "context": "#40553",
+    "msgid": "[COLOR %s][B]Force Simkl Sync to local database[/B][/COLOR]",
+    "msgstr": "[COLOR %s][B]Simkl-synchronisatie naar lokale database forceren[/B][/COLOR]"
+  },
+  {
+    "context": "#40554",
+    "msgid": "Watched in Simkl",
+    "msgstr": "Bekeken op Simkl"
+  },
+  {
+    "context": "#40555",
+    "msgid": "Unwatched in Simkl",
+    "msgstr": "Niet bekeken op Simkl"
+  },
+  {
+    "context": "#40556",
+    "msgid": "Background Services Sync Interval",
+    "msgstr": "Synchronisatie-interval van achtergronddiensten"
+  },
+  {
+    "context": "#40557",
+    "msgid": "Simkl Progress Show unaired episodes",
+    "msgstr": "Toon nog niet uitgezonden afleveringen in Simkl-voortgang"
+  },
+  {
+    "context": "#40558",
+    "msgid": "Simkl Upcoming Progress prepend date",
+    "msgstr": "Datum toevoegen aan aankomende Simkl-voortgang"
+  },
+  {
+    "context": "#40559",
+    "msgid": "[B]SETTINGS[/B] : Simkl",
+    "msgstr": "[B]INSTELLINGEN[/B] : Simkl"
+  },
+  {
+    "context": "#40560",
+    "msgid": "%s Failed to Mark As Watched On Simkl",
+    "msgstr": "%s kon niet als bekeken worden gemarkeerd op Simkl"
+  },
+  {
+    "context": "#40561",
+    "msgid": "%s Marked As Watched On Simkl",
+    "msgstr": "%s is als bekeken gemarkeerd op Simkl"
+  },
+  {
+    "context": "#40562",
+    "msgid": "%s Failed to Mark As Unwatched On Simkl",
+    "msgstr": "%s kon niet als niet-bekeken worden gemarkeerd op Simkl"
+  },
+  {
+    "context": "#40563",
+    "msgid": "%s Marked As Unwatched On Simkl",
+    "msgstr": "%s is als niet-bekeken gemarkeerd op Simkl"
+  },
+  {
+    "context": "#40564",
+    "msgid": "Watched in Online Services",
+    "msgstr": "Bekeken bij online diensten"
+  },
+  {
+    "context": "#40565",
+    "msgid": "Unwatched in Online Services",
+    "msgstr": "Niet bekeken bij online diensten"
+  },
+  {
+    "context": "#40566",
+    "msgid": "Use Fanart for Thumbs",
+    "msgstr": "Fanart gebruiken voor miniaturen"
+  },
+  {
+    "context": "#40568",
+    "msgid": "Customize Artwork",
+    "msgstr": "Artwork aanpassen"
+  },
+  {
+    "context": "#40569",
+    "msgid": "Plan to Watch Sorting",
+    "msgstr": "Sortering van het kijkplan"
+  },
+  {
+    "context": "#40570",
+    "msgid": "Add Show to [COLOR %s][B]Plan to Watch[/B][/COLOR]",
+    "msgstr": "Serie toevoegen aan [COLOR %s][B]Kijkplan[/B][/COLOR]"
+  },
+  {
+    "context": "#40571",
+    "msgid": "Remove Show from [COLOR %s][B]Plan to Watch[/B][/COLOR]",
+    "msgstr": "Serie verwijderen uit [COLOR %s][B]Kijkplan[/B][/COLOR]"
+  },
+  {
+    "context": "#40572",
+    "msgid": "Add movie to [COLOR %s][B]Dropped[/B][/COLOR]",
+    "msgstr": "Film toevoegen aan [COLOR %s][B]Gestopt[/B][/COLOR]"
+  },
+  {
+    "context": "#40573",
+    "msgid": "Remove movie from [COLOR %s][B]Dropped[/B][/COLOR]",
+    "msgstr": "Film verwijderen uit [COLOR %s][B]Gestopt[/B][/COLOR]"
+  },
+  {
+    "context": "#40574",
+    "msgid": "Add movie to [COLOR %s][B]Plan to Watch[/B][/COLOR]",
+    "msgstr": "Film toevoegen aan [COLOR %s][B]Kijkplan[/B][/COLOR]"
+  },
+  {
+    "context": "#40575",
+    "msgid": "Remove movie from [COLOR %s][B]Plan to Watch[/B][/COLOR]",
+    "msgstr": "Film verwijderen uit [COLOR %s][B]Kijkplan[/B][/COLOR]"
+  },
+  {
+    "context": "#40576",
+    "msgid": "Simkl Manager",
+    "msgstr": "Simkl-beheer"
+  },
+  {
+    "context": "#40577",
+    "msgid": "[COLOR %s]Simkl Manager[/COLOR]",
+    "msgstr": "[COLOR %s]Simkl-beheer[/COLOR]"
+  },
+  {
+    "context": "#40578",
+    "msgid": "Add movie to [COLOR %s][B]On-Hold[/B][/COLOR]",
+    "msgstr": "Film toevoegen aan [COLOR %s][B]In de wacht[/B][/COLOR]"
+  },
+  {
+    "context": "#40579",
+    "msgid": "Remove movie from [COLOR %s][B]On-Hold[/B][/COLOR]",
+    "msgstr": "Film verwijderen uit [COLOR %s][B]In de wacht[/B][/COLOR]"
+  },
+  {
+    "context": "#40580",
+    "msgid": "Add Show to [COLOR %s][B]Dropped[/B][/COLOR]",
+    "msgstr": "Serie toevoegen aan [COLOR %s][B]Gestopt[/B][/COLOR]"
+  },
+  {
+    "context": "#40581",
+    "msgid": "Remove Show from [COLOR %s][B]Dropped[/B][/COLOR]",
+    "msgstr": "Serie verwijderen uit [COLOR %s][B]Gestopt[/B][/COLOR]"
+  },
+  {
+    "context": "#40582",
+    "msgid": "Add Show to [COLOR %s][B]On-Hold[/B][/COLOR]",
+    "msgstr": "Serie toevoegen aan [COLOR %s][B]In de wacht[/B][/COLOR]"
+  },
+  {
+    "context": "#40583",
+    "msgid": "Remove Show from [COLOR %s][B]On-Hold[/B][/COLOR]",
+    "msgstr": "Serie verwijderen uit [COLOR %s][B]In de wacht[/B][/COLOR]"
+  },
+  {
+    "context": "#40584",
+    "msgid": "Item Added To Simkl",
+    "msgstr": "Item toegevoegd aan Simkl"
+  },
+  {
+    "context": "#40585",
+    "msgid": "Item Removed From Simkl",
+    "msgstr": "Item verwijderd uit Simkl"
+  },
+  {
+    "context": "#40586",
+    "msgid": "TMDB Lists Origin Countries",
+    "msgstr": "Landen van herkomst voor TMDB-lijsten"
+  },
+  {
+    "context": "#40587",
+    "msgid": "Use api language for original language in requests",
+    "msgstr": "API-taal gebruiken voor de oorspronkelijke taal in verzoeken"
+  },
+  {
+    "context": "#40588",
+    "msgid": "Use origin countries in requests",
+    "msgstr": "Landen van herkomst gebruiken in verzoeken"
+  },
+  {
+    "context": "#40589",
+    "msgid": "Full Change Log!!",
+    "msgstr": "Volledig wijzigingslogboek!!"
+  },
+  {
+    "context": "#40590",
+    "msgid": "Show [COLOR yellow]Full Changelog[/COLOR]...",
+    "msgstr": "[COLOR yellow]Volledig wijzigingslogboek[/COLOR] tonen..."
+  },
+  {
+    "context": "#40591",
+    "msgid": "Movies Viewtype",
+    "msgstr": "Weergavetype voor films"
+  },
+  {
+    "context": "#40592",
+    "msgid": "TV Shows Viewtype",
+    "msgstr": "Weergavetype voor series"
+  },
+  {
+    "context": "#40593",
+    "msgid": "Seasons Viewtype",
+    "msgstr": "Weergavetype voor seizoenen"
+  },
+  {
+    "context": "#40594",
+    "msgid": "Episodes Viewtype",
+    "msgstr": "Weergavetype voor afleveringen"
+  },
+  {
+    "context": "#40595",
+    "msgid": "MDBList Watchlist",
+    "msgstr": "MDBList-kijklijst"
+  },
+  {
+    "context": "#40596",
+    "msgid": "Add item to your [COLOR %s][B]MDBList Watchlist[/B][/COLOR]",
+    "msgstr": "Item toevoegen aan je [COLOR %s][B]MDBList-kijklijst[/B][/COLOR]"
+  },
+  {
+    "context": "#40597",
+    "msgid": "Remove item from your [COLOR %s][B]MDBList Watchlist[/B][/COLOR]",
+    "msgstr": "Item verwijderen uit je [COLOR %s][B]MDBList-kijklijst[/B][/COLOR]"
+  },
+  {
+    "context": "#40598",
+    "msgid": "MDBList Watchlist Lib",
+    "msgstr": "MDBList-kijklijstbibliotheek"
+  },
+  {
+    "context": "#40599",
+    "msgid": "Use alternate API address. (app.real-debrid.com)",
+    "msgstr": "Alternatief API-adres gebruiken (app.real-debrid.com)"
+  },
+  {
+    "context": "#40600",
+    "msgid": "Auto-update library from list(s)",
+    "msgstr": "Bibliotheek automatisch bijwerken vanuit lijst(en)"
+  },
+  {
+    "context": "#40601",
+    "msgid": "TMDB v4 Read Access Token",
+    "msgstr": "TMDB v4 Read Access Token"
+  },
+  {
+    "context": "#40602",
+    "msgid": "TMDB v4 Access Token (stored)",
+    "msgstr": "TMDB v4-toegangstoken (opgeslagen)"
+  },
+  {
+    "context": "#40603",
+    "msgid": "TMDB v4 Account ID (stored)",
+    "msgstr": "TMDB v4-account-ID (opgeslagen)"
+  },
+  {
+    "context": "#40604",
+    "msgid": "Authenticate TMDB v4",
+    "msgstr": "TMDB v4 autoriseren"
+  },
+  {
+    "context": "#40605",
+    "msgid": "Revoke TMDB v4",
+    "msgstr": "TMDB v4-autorisatie intrekken"
+  },
+  {
+    "context": "#40606",
+    "msgid": "TMDB List Manager",
+    "msgstr": "TMDB-lijstbeheer"
+  },
+  {
+    "context": "#40607",
+    "msgid": "Not authenticated with TMDB v4. Check Settings.",
+    "msgstr": "Niet aangemeld bij TMDB v4. Controleer de instellingen."
+  },
+  {
+    "context": "#40608",
+    "msgid": "New List Name",
+    "msgstr": "Naam van nieuwe lijst"
+  },
+  {
+    "context": "#40610",
+    "msgid": "Simkl service sync interval (in minutes)",
+    "msgstr": "Synchronisatie-interval van de Simkl-service (in minuten)"
+  },
+  {
+    "context": "#40611",
+    "msgid": "[B]SETTINGS[/B] : SIMKL",
+    "msgstr": "[B]INSTELLINGEN[/B] : SIMKL"
+  },
+  {
+    "context": "#40612",
+    "msgid": "TMDb Watchlist",
+    "msgstr": "TMDb-kijklijst"
+  },
+  {
+    "context": "#40613",
+    "msgid": "Add to TMDb Watchlist",
+    "msgstr": "Toevoegen aan TMDb-kijklijst"
+  },
+  {
+    "context": "#40614",
+    "msgid": "Remove from TMDb Watchlist",
+    "msgstr": "Verwijderen uit TMDb-kijklijst"
+  },
+  {
+    "context": "#40615",
+    "msgid": "TMDb Watchlist Add/Remove",
+    "msgstr": "TMDb-kijklijst toevoegen/verwijderen"
+  },
+  {
+    "context": "#40616",
+    "msgid": "TMDb List Sort",
+    "msgstr": "Sortering van TMDb-lijsten"
+  },
+  {
+    "context": "#40617",
+    "msgid": "Trakt: Re-authorize required. Your token was issued with different client credentials. Please re-authorize Trakt in settings.",
+    "msgstr": "Trakt: Opnieuw autoriseren is vereist. Je token is uitgegeven met andere clientgegevens. Autoriseer Trakt opnieuw via de instellingen."
+  },
+  {
+    "context": "#40618",
+    "msgid": "Enable scrobbling",
+    "msgstr": "Scrobblen inschakelen"
+  },
+  {
+    "context": "#40619",
+    "msgid": "Show notification on scrobble",
+    "msgstr": "Melding tonen bij scrobblen"
+  },
+  {
+    "context": "#40620",
+    "msgid": "Simkl scrobbles",
+    "msgstr": "Simkl-scrobbles"
+  },
+  {
+    "context": "#40622",
+    "msgid": "Online Services",
+    "msgstr": "Online diensten"
+  },
+  {
+    "context": "#40623",
+    "msgid": "Scrobble & Resume Points",
+    "msgstr": "Scrobble- en hervatpunten"
+  },
+  {
+    "context": "#40624",
+    "msgid": "Local",
+    "msgstr": "Lokaal"
+  },
+  {
+    "context": "#40625",
+    "msgid": "Also mark watched on Trakt",
+    "msgstr": "Ook als bekeken markeren op Trakt"
+  },
+  {
+    "context": "#40626",
+    "msgid": "Also mark watched on Simkl",
+    "msgstr": "Ook als bekeken markeren op Simkl"
+  },
+  {
+    "context": "#40627",
+    "msgid": "Also mark watched on MDBList",
+    "msgstr": "Ook als bekeken markeren op MDBList"
+  },
+  {
+    "context": "#40628",
+    "msgid": "Show Scrobble Notification",
+    "msgstr": "Scrobblemelding tonen"
+  },
+  {
+    "context": "#40629",
+    "msgid": "Also mark watched on:",
+    "msgstr": "Ook als bekeken markeren op:"
+  },
+  {
+    "context": "#40630",
+    "msgid": "MDBList sync interval (in minutes)",
+    "msgstr": "MDBList-synchronisatie-interval (in minuten)"
+  },
+  {
+    "context": "#40631",
+    "msgid": "MDBList Mark as Watched",
+    "msgstr": "MDBList: markeren als bekeken"
+  },
+  {
+    "context": "#40632",
+    "msgid": "MDBList Mark as Unwatched",
+    "msgstr": "MDBList: markeren als niet bekeken"
+  },
+  {
+    "context": "#40633",
+    "msgid": "Service Selection",
+    "msgstr": "Serviceselectie"
+  },
+  {
+    "context": "#40634",
+    "msgid": "Watch History & Indicators",
+    "msgstr": "Kijkgeschiedenis en indicatoren"
+  },
+  {
+    "context": "#40635",
+    "msgid": "[B]MDBList Management Tools[/B]",
+    "msgstr": "[B]MDBList-beheertools[/B]"
+  },
+  {
+    "context": "#40636",
+    "msgid": "MDBList Management Tools",
+    "msgstr": "MDBList-beheertools"
+  },
+  {
+    "context": "#40637",
+    "msgid": "[COLOR %s][B]Force MDBList Sync to local database[/B][/COLOR]",
+    "msgstr": "[COLOR %s][B]MDBList-synchronisatie naar lokale database forceren[/B][/COLOR]"
+  },
+  {
+    "context": "#40638",
+    "msgid": "[COLOR %s][B]Watchlist Manager - Movies[/B][/COLOR]",
+    "msgstr": "[COLOR %s][B]Kijklijstbeheer - films[/B][/COLOR]"
+  },
+  {
+    "context": "#40639",
+    "msgid": "[COLOR %s][B]Watchlist Manager - Shows[/B][/COLOR]",
+    "msgstr": "[COLOR %s][B]Kijklijstbeheer - series[/B][/COLOR]"
+  },
+  {
+    "context": "#40640",
+    "msgid": "%s Failed to Mark As Watched On MDBList",
+    "msgstr": "%s kon niet als bekeken worden gemarkeerd op MDBList"
+  },
+  {
+    "context": "#40641",
+    "msgid": "%s Marked As Watched On MDBList",
+    "msgstr": "%s is als bekeken gemarkeerd op MDBList"
+  },
+  {
+    "context": "#40642",
+    "msgid": "%s Failed to Mark As Unwatched On MDBList",
+    "msgstr": "%s kon niet als niet-bekeken worden gemarkeerd op MDBList"
+  },
+  {
+    "context": "#40643",
+    "msgid": "%s Marked As Unwatched On MDBList",
+    "msgstr": "%s is als niet-bekeken gemarkeerd op MDBList"
+  },
+  {
+    "context": "#40644",
+    "msgid": "Mark Watched/Unwatched Notifications",
+    "msgstr": "Meldingen voor bekijken/niet meer bekijken"
+  },
+  {
+    "context": "#40645",
+    "msgid": "MDBList Progress Shows",
+    "msgstr": "MDBList-voortgang series"
+  },
+  {
+    "context": "#40646",
+    "msgid": "MDBList Progress Episodes",
+    "msgstr": "MDBList-voortgang afleveringen"
+  },
+  {
+    "context": "#40649",
+    "msgid": "MDBList Manager",
+    "msgstr": "MDBList-beheer"
+  },
+  {
+    "context": "#40650",
+    "msgid": "Caching Progress Dialog",
+    "msgstr": "Voortgangsvenster voor cachen"
+  },
+  {
+    "context": "#40651",
+    "msgid": "MDBList Progress Show unaired episodes",
+    "msgstr": "Toon niet-uitgezonden afleveringen in MDBList-voortgang"
+  },
+  {
+    "context": "#40652",
+    "msgid": "MDBList Upcoming Progress prepend date",
+    "msgstr": "Datum toevoegen aan aankomende MDBList-voortgang"
+  },
+  {
+    "context": "#40653",
+    "msgid": "Show In-Progress Episodes",
+    "msgstr": "Toon afleveringen die bezig zijn"
+  },
+  {
+    "context": "#40654",
+    "msgid": "Show In-Progress Shows",
+    "msgstr": "Toon series die bezig zijn"
+  },
+  {
+    "context": "#40655",
+    "msgid": "Hide Watched in Collection",
+    "msgstr": "Bekeken items in collectie verbergen"
+  },
+  {
+    "context": "#40656",
+    "msgid": "Simkl: Scrobbled",
+    "msgstr": "Simkl: gescrobbled"
+  },
+  {
+    "context": "#40657",
+    "msgid": "MDBList: Scrobbled",
+    "msgstr": "MDBList: gescrobbled"
+  },
+  {
+    "context": "#40658",
+    "msgid": "Local: In-Progress Shows",
+    "msgstr": "Lokaal: series die bezig zijn"
+  },
+  {
+    "context": "#40659",
+    "msgid": "Local: In-Progress Episodes",
+    "msgstr": "Lokaal: afleveringen die bezig zijn"
+  },
+  {
+    "context": "#40660",
+    "msgid": "[COLOR %s][B]Force MDBList Sync to local database[/B][/COLOR]",
+    "msgstr": "[COLOR %s][B]MDBList-synchronisatie naar lokale database forceren[/B][/COLOR]"
+  },
+  {
+    "context": "#40661",
+    "msgid": "New TV Shows (TMDb)",
+    "msgstr": "Nieuwe series (TMDb)"
+  },
+  {
+    "context": "#40662",
+    "msgid": "Batch Thread Limit",
+    "msgstr": "Limiet voor batchthreads"
+  },
+  {
+    "context": "#40663",
+    "msgid": "Unlimited Batch Threads",
+    "msgstr": "Onbeperkt aantal batchthreads"
+  },
+  {
+    "context": "#40664",
+    "msgid": "Visit offcloud.com/activate and enter the code shown",
+    "msgstr": "Ga naar offcloud.com/activate en voer de getoonde code in"
+  },
+  {
+    "context": "#40665",
+    "msgid": "Performance",
+    "msgstr": "Prestaties"
+  },
+  {
+    "context": "#40667",
+    "msgid": "Remove AI Upscaled Sources",
+    "msgstr": "Door AI opgeschaalde bronnen verwijderen"
+  },
+  {
+    "context": "#40668",
+    "msgid": "MDBList Liked Lists",
+    "msgstr": "Gelikete MDBList-lijsten"
+  },
+  {
+    "context": "#40669",
+    "msgid": "Authorize MDBList",
+    "msgstr": "MDBList autoriseren"
+  },
+  {
+    "context": "#40670",
+    "msgid": "Revoke MDBList Authorization",
+    "msgstr": "MDBList-autorisatie intrekken"
+  },
+  {
+    "context": "#40672",
+    "msgid": "Source Sort Order",
+    "msgstr": "Sorteervolgorde van bronnen"
+  },
+  {
+    "context": "#40673",
+    "msgid": "Quality, Provider, Size",
+    "msgstr": "Kwaliteit, provider, bestandsgrootte"
+  },
+  {
+    "context": "#40674",
+    "msgid": "Quality, Size, Provider",
+    "msgstr": "Kwaliteit, bestandsgrootte, provider"
+  },
+  {
+    "context": "#40675",
+    "msgid": "Provider, Quality, Size",
+    "msgstr": "Provider, kwaliteit, bestandsgrootte"
+  },
+  {
+    "context": "#40676",
+    "msgid": "Provider, Size, Quality",
+    "msgstr": "Provider, bestandsgrootte, kwaliteit"
+  },
+  {
+    "context": "#40677",
+    "msgid": "Size, Quality, Provider",
+    "msgstr": "Bestandsgrootte, kwaliteit, provider"
+  },
+  {
+    "context": "#40678",
+    "msgid": "Size, Provider, Quality",
+    "msgstr": "Bestandsgrootte, provider, kwaliteit"
+  },
+  {
+    "context": "#40679",
+    "msgid": "Show Year in TV Show Title",
+    "msgstr": "Jaar tonen in serietitel"
+  },
+  {
+    "context": "#40680",
+    "msgid": "Filter Common Infringing Filenames",
+    "msgstr": "Veelvoorkomende inbreukmakende bestandsnamen filteren"
+  },
+  {
+    "context": "#40681",
+    "msgid": "User Lists (MDBList)",
+    "msgstr": "Gebruikerslijsten (MDBList)"
+  },
+  {
+    "context": "#40682",
+    "msgid": "Watchlist (MDBList)",
+    "msgstr": "Kijklijst (MDBList)"
+  },
+  {
+    "context": "#40683",
+    "msgid": "Liked Lists (MDBList)",
+    "msgstr": "Gelikete lijsten (MDBList)"
+  },
+  {
+    "context": "#40684",
+    "msgid": "Progress Shows (MDBList)",
+    "msgstr": "Voortgang series (MDBList)"
+  },
+  {
+    "context": "#40685",
+    "msgid": "Progress Episodes (MDBList)",
+    "msgstr": "Voortgang afleveringen (MDBList)"
+  },
+  {
+    "context": "#40686",
+    "msgid": "Finish Watching (MDBList)",
+    "msgstr": "Verder kijken (MDBList)"
+  },
+  {
+    "context": "#40687",
+    "msgid": "Finish Watching (Trakt)",
+    "msgstr": "Verder kijken (Trakt)"
+  },
+  {
+    "context": "#40688",
+    "msgid": "Progress Episodes (Trakt)",
+    "msgstr": "Voortgang afleveringen (Trakt)"
+  },
+  {
+    "context": "#40689",
+    "msgid": "Progress Shows (Trakt)",
+    "msgstr": "Voortgang series (Trakt)"
+  },
+  {
+    "context": "#40690",
+    "msgid": "Watched Shows (Trakt)",
+    "msgstr": "Bekeken series (Trakt)"
+  },
+  {
+    "context": "#40691",
+    "msgid": "Upcoming Progress (Trakt)",
+    "msgstr": "Aankomende voortgang (Trakt)"
+  },
+  {
+    "context": "#40692",
+    "msgid": "Recent Episodes (Trakt)",
+    "msgstr": "Recente afleveringen (Trakt)"
+  },
+  {
+    "context": "#40693",
+    "msgid": "Upcoming Episodes (Trakt)",
+    "msgstr": "Aankomende afleveringen (Trakt)"
+  },
+  {
+    "context": "#40694",
+    "msgid": "Season Premieres (Trakt)",
+    "msgstr": "Seizoenspremières (Trakt)"
+  },
+  {
+    "context": "#40695",
+    "msgid": "History (Trakt)",
+    "msgstr": "Geschiedenis (Trakt)"
+  },
+  {
+    "context": "#40696",
+    "msgid": "Watchlist (Trakt)",
+    "msgstr": "Kijklijst (Trakt)"
+  },
+  {
+    "context": "#40697",
+    "msgid": "Collection (Trakt)",
+    "msgstr": "Collectie (Trakt)"
+  },
+  {
+    "context": "#40698",
+    "msgid": "My Liked Lists (Trakt)",
+    "msgstr": "Mijn gelikete lijsten (Trakt)"
+  },
+  {
+    "context": "#40699",
+    "msgid": "User Lists",
+    "msgstr": "Gebruikerslijsten"
+  },
+  {
+    "context": "#40700",
+    "msgid": "Watchlist",
+    "msgstr": "Kijklijst"
+  },
+  {
+    "context": "#40701",
+    "msgid": "Liked Lists",
+    "msgstr": "Gelikete lijsten"
+  },
+  {
+    "context": "#40702",
+    "msgid": "Trending Today",
+    "msgstr": "Trending vandaag"
+  },
+  {
+    "context": "#40703",
+    "msgid": "Trending Weekly",
+    "msgstr": "Trending deze week"
+  },
+  {
+    "context": "#40704",
+    "msgid": "Prefer Smaller File Sizes",
+    "msgstr": "Kleinere bestanden verkiezen"
+  },
+  {
+    "context": "#40705",
+    "msgid": "Cloud Sources First",
+    "msgstr": "Cloudbronnen eerst"
+  },
+  {
+    "context": "#40706",
+    "msgid": "Collection (MDBList)",
+    "msgstr": "Collectie (MDBList)"
+  },
+  {
+    "context": "#40707",
+    "msgid": "Add to [COLOR %s][B]MDBList Collection[/B][/COLOR]",
+    "msgstr": "Toevoegen aan [COLOR %s][B]MDBList-collectie[/B][/COLOR]"
+  },
+  {
+    "context": "#40708",
+    "msgid": "Remove from [COLOR %s][B]MDBList Collection[/B][/COLOR]",
+    "msgstr": "Verwijderen uit [COLOR %s][B]MDBList-collectie[/B][/COLOR]"
+  },
+  {
+    "context": "#40709",
+    "msgid": "Collection Manager - Movies",
+    "msgstr": "Collectiebeheer - films"
+  },
+  {
+    "context": "#40710",
+    "msgid": "Collection Manager - Shows",
+    "msgstr": "Collectiebeheer - series"
+  },
+  {
+    "context": "#40711",
+    "msgid": "Official Lists (MDBList)",
+    "msgstr": "Officiële lijsten (MDBList)"
+  },
+  {
+    "context": "#40712",
+    "msgid": "Add to [COLOR %s][B]MDBList Dropped[/B][/COLOR]",
+    "msgstr": "Toevoegen aan [COLOR %s][B]MDBList gestopt[/B][/COLOR]"
+  },
+  {
+    "context": "#40713",
+    "msgid": "Remove from [COLOR %s][B]MDBList Dropped[/B][/COLOR]",
+    "msgstr": "Verwijderen uit [COLOR %s][B]MDBList gestopt[/B][/COLOR]"
+  },
+  {
+    "context": "#40714",
+    "msgid": "[COLOR %s][B]Dropped Manager - Shows[/B][/COLOR]",
+    "msgstr": "[COLOR %s][B]Beheer gestopte series[/B][/COLOR]"
+  },
+  {
+    "context": "#40715",
+    "msgid": "Watched Shows (MDBList)",
+    "msgstr": "Bekeken series (MDBList)"
+  },
+  {
+    "context": "#40716",
+    "msgid": "Watched Movies (MDBList)",
+    "msgstr": "Bekeken films (MDBList)"
+  },
+  {
+    "context": "#40717",
+    "msgid": "Upcoming Episodes (MDBList)",
+    "msgstr": "Aankomende afleveringen (MDBList)"
+  },
+  {
+    "context": "#40718",
+    "msgid": "Custom",
+    "msgstr": "Aangepast"
+  },
+  {
+    "context": "#40719",
+    "msgid": "Custom Base URL",
+    "msgstr": "Aangepaste basis-URL"
+  },
+  {
+    "context": "#40720",
+    "msgid": "Custom Client ID",
+    "msgstr": "Aangepaste client-ID"
+  },
+  {
+    "context": "#40721",
+    "msgid": "Custom Client Secret",
+    "msgstr": "Aangepast clientgeheim"
+  },
+  {
+    "context": "#40722",
+    "msgid": "Custom Username",
+    "msgstr": "Aangepaste gebruikersnaam"
+  },
+  {
+    "context": "#40723",
+    "msgid": "Also mark watched on Custom",
+    "msgstr": "Ook als bekeken markeren op aangepaste service"
+  },
+  {
+    "context": "#40724",
+    "msgid": "Revoke Custom Authorization",
+    "msgstr": "Autorisatie van aangepaste service intrekken"
+  },
+  {
+    "context": "#40726",
+    "msgid": "Custom sync interval (in minutes)",
+    "msgstr": "Synchronisatie-interval van aangepaste service (in minuten)"
+  },
+  {
+    "context": "#40727",
+    "msgid": "Custom Progress Show unaired episodes",
+    "msgstr": "Toon niet-uitgezonden afleveringen in voortgang van aangepaste service"
+  },
+  {
+    "context": "#40728",
+    "msgid": "Custom Upcoming Progress prepend date",
+    "msgstr": "Datum toevoegen aan aankomende voortgang van aangepaste service"
+  },
+  {
+    "context": "#40729",
+    "msgid": "%s Marked As Watched On %s",
+    "msgstr": "%s is als bekeken gemarkeerd op %s"
+  },
+  {
+    "context": "#40730",
+    "msgid": "%s Failed to Mark As Watched On %s",
+    "msgstr": "%s kon niet als bekeken worden gemarkeerd op %s"
+  },
+  {
+    "context": "#40731",
+    "msgid": "%s Marked As Unwatched On %s",
+    "msgstr": "%s is als niet-bekeken gemarkeerd op %s"
+  },
+  {
+    "context": "#40732",
+    "msgid": "%s Failed to Mark As Unwatched On %s",
+    "msgstr": "%s kon niet als niet-bekeken worden gemarkeerd op %s"
+  },
+  {
+    "context": "#40733",
+    "msgid": "[B]Custom Management Tools[/B]",
+    "msgstr": "[B]Beheertools voor aangepaste service[/B]"
+  },
+  {
+    "context": "#40734",
+    "msgid": "Custom Management Tools",
+    "msgstr": "Beheertools voor aangepaste service"
+  },
+  {
+    "context": "#40735",
+    "msgid": "[COLOR %s][B]Force Custom Sync to local database[/B][/COLOR]",
+    "msgstr": "[COLOR %s][B]Synchronisatie van aangepaste service naar lokale database forceren[/B][/COLOR]"
+  },
+  {
+    "context": "#40736",
+    "msgid": "Watchlist (Custom)",
+    "msgstr": "Kijklijst (aangepast)"
+  },
+  {
+    "context": "#40737",
+    "msgid": "Collection (Custom)",
+    "msgstr": "Collectie (aangepast)"
+  },
+  {
+    "context": "#40738",
+    "msgid": "Watched Shows (Custom)",
+    "msgstr": "Bekeken series (aangepast)"
+  },
+  {
+    "context": "#40739",
+    "msgid": "Progress Shows (Custom)",
+    "msgstr": "Voortgang series (aangepast)"
+  },
+  {
+    "context": "#40740",
+    "msgid": "Progress Episodes (Custom)",
+    "msgstr": "Voortgang afleveringen (aangepast)"
+  },
+  {
+    "context": "#40741",
+    "msgid": "Unfinished (Custom)",
+    "msgstr": "Niet afgerond (aangepast)"
+  },
+  {
+    "context": "#40742",
+    "msgid": "Recent Episodes (Custom)",
+    "msgstr": "Recente afleveringen (aangepast)"
+  },
+  {
+    "context": "#40743",
+    "msgid": "Upcoming Episodes (Custom)",
+    "msgstr": "Aankomende afleveringen (aangepast)"
+  },
+  {
+    "context": "#40744",
+    "msgid": "Season Premieres (Custom)",
+    "msgstr": "Seizoenspremières (aangepast)"
+  },
+  {
+    "context": "#40745",
+    "msgid": "Watched Movies (Custom)",
+    "msgstr": "Bekeken films (aangepast)"
+  },
+  {
+    "context": "#40746",
+    "msgid": "Add item to your [COLOR %s][B]Custom Watchlist[/B][/COLOR]",
+    "msgstr": "Item toevoegen aan je [COLOR %s][B]aangepaste kijklijst[/B][/COLOR]"
+  },
+  {
+    "context": "#40747",
+    "msgid": "Remove item from your [COLOR %s][B]Custom Watchlist[/B][/COLOR]",
+    "msgstr": "Item verwijderen uit je [COLOR %s][B]aangepaste kijklijst[/B][/COLOR]"
+  },
+  {
+    "context": "#40748",
+    "msgid": "Add to [COLOR %s][B]Custom Collection[/B][/COLOR]",
+    "msgstr": "Toevoegen aan [COLOR %s][B]aangepaste collectie[/B][/COLOR]"
+  },
+  {
+    "context": "#40749",
+    "msgid": "Remove from [COLOR %s][B]Custom Collection[/B][/COLOR]",
+    "msgstr": "Verwijderen uit [COLOR %s][B]aangepaste collectie[/B][/COLOR]"
+  },
+  {
+    "context": "#40750",
+    "msgid": "Custom Manager",
+    "msgstr": "Beheer van aangepaste service"
+  },
+  {
+    "context": "#40751",
+    "msgid": "Custom Service Name (blank = Custom)",
+    "msgstr": "Naam van aangepaste service (leeg = Custom)"
+  },
+  {
+    "context": "#40752",
+    "msgid": "%s Manager",
+    "msgstr": "%s-beheer"
+  },
+  {
+    "context": "#32017",
+    "msgid": "Browse Progress - load all remaining episodes of series",
+    "msgstr": "Voortgang bekijken - laad alle resterende afleveringen van series"
+  },
+  {
+    "context": "#32395",
+    "msgid": "No matching Subtitle language found",
+    "msgstr": "Geen overeenkomstige ondertitelingstaal gevonden"
+  },
+  {
+    "context": "#33018",
+    "msgid": "[B]Reuse Langauage Invoker[/B] is currently set to [B]%s[/B].\n\nDo you wish to change this setting to [B]%s[/B]?",
+    "msgstr": "[B]Herbruikbare taalinvoker[/B] is momenteel ingesteld op [B]%s[/B].\n\nWil je deze instelling wijzigen naar [B]%s[/B]?"
+  },
+  {
+    "context": "#33019",
+    "msgid": "Enabling this setting may cause instability issues.\nTest at your own free will.\nContinue?",
+    "msgstr": "Het inschakelen van deze instelling kan instabiliteit veroorzaken.\nGebruik deze instelling op eigen risico.\nDoorgaan?"
+  },
+  {
+    "context": "#35018",
+    "msgid": "Air Label Zone",
+    "msgstr": "Air-labelzone"
+  },
+  {
+    "context": "#40038",
+    "msgid": "[B]Fidelity Points:[/B] %s",
+    "msgstr": "[B]Fidelity-punten:[/B] %s"
+  },
+  {
+    "context": "#40107",
+    "msgid": "Trakt Authorized Successfully",
+    "msgstr": "Trakt succesvol geautoriseerd"
+  },
+  {
+    "context": "#40192",
+    "msgid": "Library settings category for personal library setup and organization.",
+    "msgstr": "Categorie met bibliotheekinstellingen voor het instellen en organiseren van je persoonlijke bibliotheek."
+  },
+  {
+    "context": "#40210",
+    "msgid": "Updating library from Trakt List(s).",
+    "msgstr": "Bibliotheek wordt bijgewerkt vanuit Trakt-lijst(en)."
+  },
+  {
+    "context": "#40251",
+    "msgid": "Service interval (hours)",
+    "msgstr": "Service-interval (uren)"
+  },
+  {
+    "context": "#40321",
+    "msgid": "Percentage Watched",
+    "msgstr": "Percentage bekeken"
+  },
+  {
+    "context": "#40322",
+    "msgid": "Subtitle End",
+    "msgstr": "Einde van ondertiteling"
+  },
+  {
+    "context": "#40324",
+    "msgid": "Backup Percentage Watched",
+    "msgstr": "Reservepercentage bekeken"
+  },
+  {
+    "context": "#40325",
+    "msgid": "Backup # of Seconds Remaining",
+    "msgstr": "Reservewaarde: resterende seconden"
+  },
+  {
+    "context": "#40326",
+    "msgid": "Playnext will attempt to use the time from the last subtitle to trigger popup. If no subtitles found, backup time or percentage is used.",
+    "msgstr": "Playnext probeert het tijdstip van de laatste ondertitel te gebruiken om de pop-up te activeren. Als er geen ondertitels worden gevonden, wordt de reservetijd of het reservepercentage gebruikt."
+  },
+  {
+    "context": "#40329",
+    "msgid": "# of Seconds Remaining",
+    "msgstr": "Aantal resterende seconden"
+  },
+  {
+    "context": "#40330",
+    "msgid": "Trending Today (TMDB)",
+    "msgstr": "Trending vandaag (TMDB)"
+  },
+  {
+    "context": "#40331",
+    "msgid": "Trending this Week (TMDB)",
+    "msgstr": "Trending deze week (TMDB)"
+  },
+  {
+    "context": "#40332",
+    "msgid": "Movie Search Provider",
+    "msgstr": "Zoekprovider voor films"
+  },
+  {
+    "context": "#40333",
+    "msgid": "TV Show Search Provider",
+    "msgstr": "Zoekprovider voor series"
+  },
+  {
+    "context": "#40334",
+    "msgid": "Fix Blank Settings: [B]UMBRELLA[/B]",
+    "msgstr": "Lege instellingen herstellen: [B]UMBRELLA[/B]"
+  },
+  {
+    "context": "#40335",
+    "msgid": "Full-Screen",
+    "msgstr": "Volledig scherm"
+  },
+  {
+    "context": "#40336",
+    "msgid": "Icon Only",
+    "msgstr": "Alleen pictogram"
+  },
+  {
+    "context": "#40337",
+    "msgid": "Press back to cancel",
+    "msgstr": "Druk op Terug om te annuleren"
+  },
+  {
+    "context": "#40338",
+    "msgid": "Use artwork for background",
+    "msgstr": "Artwork als achtergrond gebruiken"
+  },
+  {
+    "context": "#40339",
+    "msgid": "Mark watched",
+    "msgstr": "Markeren als bekeken"
+  },
+  {
+    "context": "#40340",
+    "msgid": "Percentage to use to mark items watched",
+    "msgstr": "Percentage waarbij items als bekeken worden gemarkeerd"
+  },
+  {
+    "context": "#40341",
+    "msgid": "Only try one source.",
+    "msgstr": "Slechts één bron proberen."
+  },
+  {
+    "context": "#40344",
+    "msgid": "Simkl settings category for Simkl authorization and settings exclusive to Simkl. Currently only setup for authentication for adding as a search provider. More features will be added later.",
+    "msgstr": "Categorie met Simkl-instellingen voor autorisatie en specifieke opties. Momenteel wordt Simkl alleen ingesteld voor authenticatie als zoekprovider. Later worden meer functies toegevoegd."
+  },
+  {
+    "context": "#40345",
+    "msgid": "simkl token",
+    "msgstr": "Simkl-token"
+  },
+  {
+    "context": "#40346",
+    "msgid": "Simkl Auth",
+    "msgstr": "Simkl-autorisatie"
+  },
+  {
+    "context": "#40347",
+    "msgid": "Authentication with Simkl has failed, please try again",
+    "msgstr": "Authenticatie bij Simkl is mislukt. Probeer het opnieuw."
+  },
+  {
+    "context": "#40348",
+    "msgid": "Sources Highlight Color",
+    "msgstr": "Markeringskleur voor bronnen"
+  },
+  {
+    "context": "#40349",
+    "msgid": "Error Connecting to Simkl",
+    "msgstr": "Fout bij verbinden met Simkl"
+  },
+  {
+    "context": "#40350",
+    "msgid": "Trending Today (Simkl)",
+    "msgstr": "Trending vandaag (Simkl)"
+  },
+  {
+    "context": "#40351",
+    "msgid": "Trending Today",
+    "msgstr": "Trending vandaag"
+  },
+  {
+    "context": "#40352",
+    "msgid": "Trending this Week (Simkl)",
+    "msgstr": "Trending deze week (Simkl)"
+  },
+  {
+    "context": "#40353",
+    "msgid": "Trending this Week",
+    "msgstr": "Trending deze week"
+  },
+  {
+    "context": "#40354",
+    "msgid": "Trending this Month (Simkl)",
+    "msgstr": "Trending deze maand (Simkl)"
+  },
+  {
+    "context": "#40355",
+    "msgid": "Trending this Month",
+    "msgstr": "Trending deze maand"
+  },
+  {
+    "context": "#40356",
+    "msgid": "Remove AAC",
+    "msgstr": "AAC verwijderen"
+  },
+  {
+    "context": "#40357",
+    "msgid": "Reuselanguageinvoker Setting",
+    "msgstr": "Instelling voor reuselanguageinvoker"
+  },
+  {
+    "context": "#40358",
+    "msgid": "Furk Highlight Color",
+    "msgstr": "Markeringskleur voor Furk"
+  },
+  {
+    "context": "#40359",
+    "msgid": "FilePursuit Highlight Color",
+    "msgstr": "Markeringskleur voor FilePursuit"
+  },
+  {
+    "context": "#40360",
+    "msgid": "Get Furk API",
+    "msgstr": "Furk-API ophalen"
+  },
+  {
+    "context": "#40361",
+    "msgid": "Clear Furk API",
+    "msgstr": "Furk-API wissen"
+  },
+  {
+    "context": "#40362",
+    "msgid": "Accounts(Non-Debrid)",
+    "msgstr": "Accounts (geen debrid)"
+  },
+  {
+    "context": "#40363",
+    "msgid": "Cache",
+    "msgstr": "Cache"
+  },
+  {
+    "context": "#40364",
+    "msgid": "Navigation (Movies)",
+    "msgstr": "Navigatie (films)"
+  },
+  {
+    "context": "#40365",
+    "msgid": "Navigation (TV Shows)",
+    "msgstr": "Navigatie (series)"
+  },
+  {
+    "context": "#40366",
+    "msgid": "Navigation settings category for turning on and off different lists or features within the Movies section.",
+    "msgstr": "Categorie met navigatie-instellingen om lijsten en functies in het filmgedeelte in of uit te schakelen."
+  },
+  {
+    "context": "#40367",
+    "msgid": "Navigation settings category for turning on and off different lists or features within the TV Show section.",
+    "msgstr": "Categorie met navigatie-instellingen om lijsten en functies in het seriegedeelte in of uit te schakelen."
+  },
+  {
+    "context": "#40368",
+    "msgid": "Cache settings for customizing the amount of time lists and other information are kept in memory before a fresh copy is pulled from online sources.",
+    "msgstr": "Cache-instellingen om te bepalen hoelang lijsten en andere informatie in het geheugen blijven voordat nieuwe gegevens van online bronnen worden opgehaald."
+  },
+  {
+    "context": "#40369",
+    "msgid": "IMDB Lists (Default 168 Hours)",
+    "msgstr": "IMDb-lijsten (standaard 168 uur)"
+  },
+  {
+    "context": "#40370",
+    "msgid": "TMDb Lists (Default 96 Hours)",
+    "msgstr": "TMDb-lijsten (standaard 96 uur)"
+  },
+  {
+    "context": "#40371",
+    "msgid": "TMDb Collections (Default 96 Hours)",
+    "msgstr": "TMDb-collecties (standaard 96 uur)"
+  },
+  {
+    "context": "#40372",
+    "msgid": "TMDb Recent Day (Default 12 Hours)",
+    "msgstr": "TMDb recent per dag (standaard 12 uur)"
+  },
+  {
+    "context": "#40373",
+    "msgid": "TMDB Recent Week (Default 24 Hours)",
+    "msgstr": "TMDb recent per week (standaard 24 uur)"
+  },
+  {
+    "context": "#40374",
+    "msgid": "Cache Hours",
+    "msgstr": "Cacheduur (uren)"
+  },
+  {
+    "context": "#40375",
+    "msgid": "Trakt General Lists (Default Hours 720)",
+    "msgstr": "Algemene Trakt-lijsten (standaard 720 uur)"
+  },
+  {
+    "context": "#40376",
+    "msgid": "Trakt Progress (Default Hours 12)",
+    "msgstr": "Trakt-voortgang (standaard 12 uur)"
+  },
+  {
+    "context": "#40377",
+    "msgid": "Trakt History (Default Hours 24)",
+    "msgstr": "Trakt-geschiedenis (standaard 24 uur)"
+  },
+  {
+    "context": "#40378",
+    "msgid": "Trakt Popular (Default Hours 168)",
+    "msgstr": "Trakt-populair (standaard 168 uur)"
+  },
+  {
+    "context": "#40379",
+    "msgid": "Trakt Trending (Default Hours 48)",
+    "msgstr": "Trakt-trending (standaard 48 uur)"
+  },
+  {
+    "context": "#40380",
+    "msgid": "Trakt Other (Default Hours 24)",
+    "msgstr": "Overige Trakt-gegevens (standaard 24 uur)"
+  },
+  {
+    "context": "#40381",
+    "msgid": "Trakt User Lists (Default Hours 48)",
+    "msgstr": "Trakt-gebruikerslijsten (standaard 48 uur)"
+  },
+  {
+    "context": "#40382",
+    "msgid": "MDBList (Default Hours 24)",
+    "msgstr": "MDBList (standaard 24 uur)"
+  },
+  {
+    "context": "#40383",
+    "msgid": "Simkl (Default Hours 24)",
+    "msgstr": "Simkl (standaard 24 uur)"
+  },
+  {
+    "context": "#40384",
+    "msgid": "Provider Cache (Default Hours 48)",
+    "msgstr": "Providercache (standaard 48 uur)"
+  },
+  {
+    "context": "#40385",
+    "msgid": "Others",
+    "msgstr": "Overige"
+  },
+  {
+    "context": "#40386",
+    "msgid": "New icon package downloaded successfully. [CR]Would you like to apply it now?",
+    "msgstr": "Nieuw pictogrampakket is succesvol gedownload. [CR]Wil je het nu toepassen?"
+  },
+  {
+    "context": "#40387",
+    "msgid": "Add Back button for touchscreens",
+    "msgstr": "Terugknop toevoegen voor aanraakschermen"
+  },
+  {
+    "context": "#40388",
+    "msgid": "Trending Recently Released (Trakt)",
+    "msgstr": "Trending recent uitgebracht (Trakt)"
+  },
+  {
+    "context": "#40389",
+    "msgid": "Trending Recently Released",
+    "msgstr": "Trending recent uitgebracht"
+  },
+  {
+    "context": "#40391",
+    "msgid": "Enable library (Marked Watched) sync",
+    "msgstr": "Bibliotheeksynchronisatie (gemarkeerd als bekeken) inschakelen"
+  },
+  {
+    "context": "#40392",
+    "msgid": "Similar to Recent Watched (Library)",
+    "msgstr": "Vergelijkbaar met recent bekeken (bibliotheek)"
+  },
+  {
+    "context": "#40393",
+    "msgid": "Recommended (Library)",
+    "msgstr": "Aanbevolen (bibliotheek)"
+  },
+  {
+    "context": "#40394",
+    "msgid": "Show Watched in Lists (Library)",
+    "msgstr": "Bekeken items tonen in lijsten (bibliotheek)"
+  },
+  {
+    "context": "#40395",
+    "msgid": "Hide Watched in Widgets",
+    "msgstr": "Bekeken items verbergen in widgets"
+  },
+  {
+    "context": "#40396",
+    "msgid": "Hidden",
+    "msgstr": "Verborgen"
+  },
+  {
+    "context": "#40397",
+    "msgid": "Use Full Context Menu in Widgets (Kodi 20 Only)",
+    "msgstr": "Volledig contextmenu gebruiken in widgets (alleen Kodi 20)"
+  },
+  {
+    "context": "#40398",
+    "msgid": "Widget Context Menu",
+    "msgstr": "Contextmenu van widgets"
+  },
+  {
+    "context": "#40399",
+    "msgid": "Cache movies for similar list",
+    "msgstr": "Films cachen voor de lijst Vergelijkbaar"
+  },
+  {
+    "context": "#40400",
+    "msgid": "Prioritize Direct to top",
+    "msgstr": "Directe bronnen bovenaan plaatsen"
+  },
+  {
+    "context": "#40401",
+    "msgid": "Progress Shows",
+    "msgstr": "Series met voortgang"
+  },
+  {
+    "context": "#40402",
+    "msgid": "Clear [COLOR yellow]Library Movies [/COLOR]Cache...",
+    "msgstr": "[COLOR yellow]Filmcache van bibliotheek [/COLOR]wissen..."
+  },
+  {
+    "context": "#40403",
+    "msgid": "Remove AppleTV+",
+    "msgstr": "Apple TV+ verwijderen"
+  },
+  {
+    "context": "#40404",
+    "msgid": "No Sources found, retrying with all providers.",
+    "msgstr": "Geen bronnen gevonden. Opnieuw proberen met alle providers."
+  },
+  {
+    "context": "#40405",
+    "msgid": "Auto-Retry using all providers if no sources are found.",
+    "msgstr": "Automatisch opnieuw proberen met alle providers als er geen bronnen worden gevonden."
+  },
+  {
+    "context": "#40406",
+    "msgid": "Make umbrella work properly",
+    "msgstr": "Umbrella correct laten werken"
+  },
+  {
+    "context": "#40407",
+    "msgid": "Show information for TV Show on select",
+    "msgstr": "Toon serie-informatie bij selecteren"
+  },
+  {
+    "context": "#40408",
+    "msgid": "Show information for Movie on select",
+    "msgstr": "Toon filminformatie bij selecteren"
+  },
+  {
+    "context": "#40409",
+    "msgid": "Information Screens",
+    "msgstr": "Informatieschermen"
+  },
+  {
+    "context": "#40410",
+    "msgid": "Released this Month (TMDb)",
+    "msgstr": "Deze maand uitgebracht (TMDb)"
+  },
+  {
+    "context": "#40411",
+    "msgid": "Released this Month",
+    "msgstr": "Deze maand uitgebracht"
+  },
+  {
+    "context": "#40412",
+    "msgid": "Released this Month (Digital and DVD) (TMDb)",
+    "msgstr": "Deze maand digitaal en op dvd uitgebracht (TMDb)"
+  },
+  {
+    "context": "#40413",
+    "msgid": "Released this Month (Digital and DVD)",
+    "msgstr": "Deze maand digitaal en op dvd uitgebracht"
+  },
+  {
+    "context": "#40415",
+    "msgid": "No Results",
+    "msgstr": "Geen resultaten"
+  },
+  {
+    "context": "#40416",
+    "msgid": "Dialogs",
+    "msgstr": "Dialoogvensters"
+  },
+  {
+    "context": "#40417",
+    "msgid": "Color Options for Dialogs",
+    "msgstr": "Kleurinstellingen voor dialoogvensters"
+  },
+  {
+    "context": "#40418",
+    "msgid": "Color titlebar of dialogs",
+    "msgstr": "Titelbalk van dialoogvensters kleuren"
+  },
+  {
+    "context": "#40419",
+    "msgid": "Titlebar Color",
+    "msgstr": "Kleur van titelbalk"
+  },
+  {
+    "context": "#40420",
+    "msgid": "Light or Dark Mode",
+    "msgstr": "Lichte of donkere modus"
+  },
+  {
+    "context": "#40421",
+    "msgid": "Button color",
+    "msgstr": "Knopkleur"
+  },
+  {
+    "context": "#40422",
+    "msgid": "Dark Mode",
+    "msgstr": "Donkere modus"
+  },
+  {
+    "context": "#40423",
+    "msgid": "Light Mode",
+    "msgstr": "Lichte modus"
+  },
+  {
+    "context": "#40424",
+    "msgid": "Custom Color",
+    "msgstr": "Aangepaste kleur"
+  },
+  {
+    "context": "#40425",
+    "msgid": "Use Custom Umbrella Dialogs",
+    "msgstr": "Aangepaste Umbrella-dialoogvensters gebruiken"
+  },
+  {
+    "context": "#40426",
+    "msgid": "Test Ok Dialog",
+    "msgstr": "OK-dialoogvenster testen"
+  },
+  {
+    "context": "#40427",
+    "msgid": "Test Confirm Dialog",
+    "msgstr": "Bevestigingsdialoogvenster testen"
+  },
+  {
+    "context": "#40428",
+    "msgid": "Message from testing dialog.",
+    "msgstr": "Bericht uit testdialoogvenster."
+  },
+  {
+    "context": "#40429",
+    "msgid": "Import list(s) now",
+    "msgstr": "Lijst(en) nu importeren"
+  },
+  {
+    "context": "#40430",
+    "msgid": "Show Umbrella next to Umbrella context items.",
+    "msgstr": "Umbrella tonen naast Umbrella-contextmenu-items."
+  },
+  {
+    "context": "#40431",
+    "msgid": "Play Trailer",
+    "msgstr": "Trailer afspelen"
+  },
+  {
+    "context": "#40432",
+    "msgid": "Show watched in TV Show Progress",
+    "msgstr": "Bekeken items tonen bij serievoortgang"
+  },
+  {
+    "context": "#40433",
+    "msgid": "Watched Shows",
+    "msgstr": "Bekeken series"
+  },
+  {
+    "context": "#40434",
+    "msgid": "Watched Sorting",
+    "msgstr": "Sortering van bekeken items"
+  },
+  {
+    "context": "#40435",
+    "msgid": "History Sorting",
+    "msgstr": "Sortering van geschiedenis"
+  },
+  {
+    "context": "#40456",
+    "msgid": "TVMaze",
+    "msgstr": "TVMaze"
+  },
+  {
+    "context": "#40489",
+    "msgid": "EASYNEWS",
+    "msgstr": "EASYNEWS"
+  },
+  {
+    "context": "#40500",
+    "msgid": "%s %s %s",
+    "msgstr": "%s %s %s"
+  },
+  {
+    "context": "#40567",
+    "msgid": "[COLOR %s][B]Force Simkl Sync to local database[/B][/COLOR]",
+    "msgstr": "[COLOR %s][B]Simkl-synchronisatie naar lokale database forceren[/B][/COLOR]"
+  },
+  {
+    "context": "#40609",
+    "msgid": "TMDB v4",
+    "msgstr": "TMDb v4"
+  },
+  {
+    "context": "#40853",
+    "msgid": "Higher values favor established movies. Lower values include more recent, older and less widely rated movies. Applies to movie year browsing with any sort order. Original-language and origin-country filters also apply.",
+    "msgstr": "Hogere waarden geven de voorkeur aan gevestigde films. Lagere waarden nemen ook recentere, oudere en minder beoordeelde films mee. Geldt voor filmnavigatie per jaar, ongeacht de sorteervolgorde. Filters voor oorspronkelijke taal en land van herkomst blijven van toepassing."
+  },
+  {
+    "context": "#40854",
+    "msgid": "Movie year sort order",
+    "msgstr": "Sorteervolgorde van films per jaar"
+  },
+  {
+    "context": "#40856",
+    "msgid": "TV year sort order",
+    "msgstr": "Sorteervolgorde van series per jaar"
+  },
+  {
+    "context": "#40857",
+    "msgid": "TMDb TV years: minimum votes",
+    "msgstr": "TMDb-series per jaar: minimumaantal stemmen"
+  },
+  {
+    "context": "#40858",
+    "msgid": "IMDb TV years: minimum votes",
+    "msgstr": "IMDb-series per jaar: minimumaantal stemmen"
+  },
+  {
+    "context": "#40861",
+    "msgid": "Higher values favor established TV shows. Lower values include more recent and less widely rated shows. Original-language and origin-country filters also apply.",
+    "msgstr": "Hogere waarden geven de voorkeur aan gevestigde series. Lagere waarden nemen ook recentere en minder beoordeelde series mee. Filters voor oorspronkelijke taal en land van herkomst blijven van toepassing."
+  },
+  {
+    "context": "#30001",
+    "msgid": "Return to home screen on back",
+    "msgstr": "Bij Terug terugkeren naar het startscherm"
+  },
+  {
+    "context": "#30002",
+    "msgid": "Enable/Disable context menu items",
+    "msgstr": "Contextmenu-items in- of uitschakelen"
+  },
+  {
+    "context": "#30004",
+    "msgid": "Clear Providers",
+    "msgstr": "Providers wissen"
+  },
+  {
+    "context": "#30005",
+    "msgid": "Rescrape",
+    "msgstr": "Opnieuw naar bronnen zoeken"
+  },
+  {
+    "context": "#30006",
+    "msgid": "Play from Here",
+    "msgstr": "Vanaf hier afspelen"
+  },
+  {
+    "context": "#30007",
+    "msgid": "Auto Play",
+    "msgstr": "Automatisch afspelen"
+  },
+  {
+    "context": "#30008",
+    "msgid": "Source Select",
+    "msgstr": "Bron selecteren"
+  },
+  {
+    "context": "#30009",
+    "msgid": "Find Similar",
+    "msgstr": "Vergelijkbare items zoeken"
+  },
+  {
+    "context": "#30010",
+    "msgid": "Browse Series",
+    "msgstr": "Series bekijken"
+  },
+  {
+    "context": "#30011",
+    "msgid": "Browse Episodes",
+    "msgstr": "Afleveringen bekijken"
+  },
+  {
+    "context": "#30012",
+    "msgid": "Context Menu Settings",
+    "msgstr": "Contextmenu-instellingen"
+  },
+  {
+    "context": "#30013",
+    "msgid": "Clear Bookmark",
+    "msgstr": "Bladwijzer wissen"
+  },
+  {
+    "context": "#30014",
+    "msgid": "Options",
+    "msgstr": "Opties"
+  },
+  {
+    "context": "#30015",
+    "msgid": "Notify Me About Available Updates",
+    "msgstr": "Melden wanneer updates beschikbaar zijn"
+  },
+  {
+    "context": "#30016",
+    "msgid": "Use default option vs Menu",
+    "msgstr": "Standaardoptie gebruiken in plaats van menu"
+  },
+  {
+    "context": "#30017",
+    "msgid": "selected default",
+    "msgstr": "geselecteerde standaardoptie"
+  },
+  {
+    "context": "#30018",
+    "msgid": "Rescrape Item - AutoPlay",
+    "msgstr": "Opnieuw naar bronnen zoeken - automatisch afspelen"
+  },
+  {
+    "context": "#30019",
+    "msgid": "Rescrape Item - Source Select",
+    "msgstr": "Opnieuw naar bronnen zoeken - bron selecteren"
+  },
+  {
+    "context": "#30020",
+    "msgid": "Rescrape Item with All Providers - AutoPlay",
+    "msgstr": "Met alle providers opnieuw naar bronnen zoeken - automatisch afspelen"
+  },
+  {
+    "context": "#30021",
+    "msgid": "Rescrape Item with All Providers - Source Select",
+    "msgstr": "Met alle providers opnieuw naar bronnen zoeken - bron selecteren"
+  },
+  {
+    "context": "#40812",
+    "msgid": "Enable Skip Intro",
+    "msgstr": "Intro overslaan inschakelen"
+  },
+  {
+    "context": "#40813",
+    "msgid": "Skip Intro",
+    "msgstr": "Intro overslaan"
+  },
+  {
+    "context": "#40814",
+    "msgid": "Shows a Skip Intro button when community-provided timing data is available for the playing episode.",
+    "msgstr": "Toont een knop om de intro over te slaan wanneer er door de community aangeleverde timinggegevens beschikbaar zijn voor de afgespeelde aflevering."
+  },
+  {
+    "context": "#40815",
+    "msgid": "Online Credits Timestamp",
+    "msgstr": "Online tijdstip van aftiteling"
+  },
+  {
+    "context": "#40816",
+    "msgid": "Fallback Time Before End (Seconds)",
+    "msgstr": "Reservetijd vóór het einde (seconden)"
+  },
+  {
+    "context": "#40817",
+    "msgid": "When the online services have no credits timestamp, show Play Next this many seconds before the episode ends.",
+    "msgstr": "Wanneer online diensten geen tijdstip voor de aftiteling hebben, wordt 'Volgende afspelen' zoveel seconden vóór het einde van de aflevering getoond."
+  },
+  {
+    "context": "#40818",
+    "msgid": "Closes in %s seconds",
+    "msgstr": "Sluit over %s seconden"
+  },
+  {
+    "context": "#40819",
+    "msgid": "Enable Skip Recap",
+    "msgstr": "Samenvatting overslaan inschakelen"
+  },
+  {
+    "context": "#40820",
+    "msgid": "Skip Recap?",
+    "msgstr": "Samenvatting overslaan?"
+  },
+  {
+    "context": "#40821",
+    "msgid": "Shows a Skip Recap button when community-provided timing data is available for the playing episode.",
+    "msgstr": "Toont een knop om de samenvatting over te slaan wanneer er door de community aangeleverde timinggegevens beschikbaar zijn voor de afgespeelde aflevering."
+  },
+  {
+    "context": "#40822",
+    "msgid": "Read-only integration (another add-on reports playback)",
+    "msgstr": "Alleen-lezenintegratie (een andere add-on meldt het afspelen)"
+  },
+  {
+    "context": "#40823",
+    "msgid": "Allows Umbrella to read Floppy indicators, lists, and resume information while preventing Umbrella from reporting playback or automatically marking items watched during playback.",
+    "msgstr": "Hiermee kan Umbrella Floppy-indicatoren, lijsten en hervatinformatie lezen. Umbrella meldt zelf geen afspeelactiviteit en markeert items tijdens het afspelen niet automatisch als bekeken."
+  },
+  {
+    "context": "#40824",
+    "msgid": "Automatically skip intro",
+    "msgstr": "Intro automatisch overslaan"
+  },
+  {
+    "context": "#40825",
+    "msgid": "Automatically skips intros without prompting when timing data is available. Works independently of the Skip Intro button setting.",
+    "msgstr": "Slaat intro's automatisch over zonder bevestiging wanneer timinggegevens beschikbaar zijn. Dit werkt onafhankelijk van de instelling voor de knop Intro overslaan."
+  },
+  {
+    "context": "#40826",
+    "msgid": "Automatically skip recap",
+    "msgstr": "Samenvatting automatisch overslaan"
+  },
+  {
+    "context": "#40827",
+    "msgid": "Automatically skips recaps without prompting when timing data is available. Works independently of the Skip Recap button setting.",
+    "msgstr": "Slaat samenvattingen automatisch over zonder bevestiging wanneer timinggegevens beschikbaar zijn. Dit werkt onafhankelijk van de instelling voor de knop Samenvatting overslaan."
+  },
+  {
+    "context": "#40828",
+    "msgid": "Shared service options",
+    "msgstr": "Gedeelde serviceopties"
+  },
+  {
+    "context": "#40830",
+    "msgid": "Export Settings",
+    "msgstr": "Instellingen exporteren"
+  },
+  {
+    "context": "#40831",
+    "msgid": "Import Settings",
+    "msgstr": "Instellingen importeren"
+  },
+  {
+    "context": "#40832",
+    "msgid": "Settings exported. Only accounts selected in the export wizard are included.",
+    "msgstr": "Instellingen geëxporteerd. Alleen de accounts die in de exportwizard zijn geselecteerd, zijn opgenomen."
+  },
+  {
+    "context": "#40833",
+    "msgid": "Apply this settings backup? Accounts not included in the backup will be kept. A preference-only rollback copy will be saved before importing.",
+    "msgstr": "Deze back-up van instellingen toepassen? Accounts die niet in de back-up staan, blijven behouden. Vóór het importeren wordt een herstelkopie met alleen voorkeuren opgeslagen."
+  },
+  {
+    "context": "#40834",
+    "msgid": "Settings imported. Restart Kodi to apply all changes. Transferred accounts may need authorization again if the service rejects their saved session.",
+    "msgstr": "Instellingen geïmporteerd. Start Kodi opnieuw om alle wijzigingen toe te passen. Overgezette accounts moeten mogelijk opnieuw worden geautoriseerd als de dienst de opgeslagen sessie weigert."
+  },
+  {
+    "context": "#40835",
+    "msgid": "Could not complete the preference backup or import. Check the file and destination permissions.",
+    "msgstr": "De back-up van voorkeuren of het importeren kon niet worden voltooid. Controleer het bestand en de machtigingen van de bestemming."
+  },
+  {
+    "context": "#40836",
+    "msgid": "This backup will contain readable credentials for: %s. Store it privately. Continue?",
+    "msgstr": "Deze back-up bevat leesbare inloggegevens voor: %s. Bewaar het bestand op een veilige, privéplek. Doorgaan?"
+  },
+  {
+    "context": "#40837",
+    "msgid": "Include account and dependent settings",
+    "msgstr": "Account- en bijbehorende instellingen opnemen"
+  },
+  {
+    "context": "#40838",
+    "msgid": "Leave out account and dependent settings",
+    "msgstr": "Account- en bijbehorende instellingen weglaten"
+  },
+  {
+    "context": "#40839",
+    "msgid": "Cancel export",
+    "msgstr": "Exporteren annuleren"
+  },
+  {
+    "context": "#40840",
+    "msgid": "Replace account information for: %s. Continue only if you trust this backup.",
+    "msgstr": "Accountgegevens vervangen voor: %s. Ga alleen door als je deze back-up vertrouwt."
+  },
+  {
+    "context": "#40841",
+    "msgid": "This account is not configured. Its dependent settings will be left out of the backup.",
+    "msgstr": "Dit account is niet ingesteld. De bijbehorende instellingen worden niet in de back-up opgenomen."
+  },
+  {
+    "context": "#40842",
+    "msgid": "Date",
+    "msgstr": "Datum"
+  },
+  {
+    "context": "#40843",
+    "msgid": "Date, Day and Time",
+    "msgstr": "Datum, dag en tijd"
+  },
+  {
+    "context": "#40844",
+    "msgid": "Prefer Dolby audio",
+    "msgstr": "Voorkeur geven aan Dolby-audio"
+  },
+  {
+    "context": "#40845",
+    "msgid": "Prefer Atmos, TrueHD, Dolby Digital Plus and Dolby Digital within quality and provider groups, ahead of file size. Other audio formats remain available as fallback. Audio formats are identified from release names.",
+    "msgstr": "Geef binnen groepen met dezelfde kwaliteit en provider de voorkeur aan Atmos, TrueHD, Dolby Digital Plus en Dolby Digital boven bestandsgrootte. Andere audioformaten blijven beschikbaar als alternatief. Audioformaten worden herkend aan de releasenaam."
+  },
+  {
+    "context": "#40846",
+    "msgid": "Year (IMDb)",
+    "msgstr": "Jaar (IMDb)"
+  },
+  {
+    "context": "#40847",
+    "msgid": "Most voted",
+    "msgstr": "Meeste stemmen"
+  },
+  {
+    "context": "#40848",
+    "msgid": "Popular",
+    "msgstr": "Populairst"
+  },
+  {
+    "context": "#40849",
+    "msgid": "Highest rated",
+    "msgstr": "Hoogst beoordeeld"
+  },
+  {
+    "context": "#40850",
+    "msgid": "TMDb movie years: minimum votes",
+    "msgstr": "TMDb-filmjaren: minimumaantal stemmen"
+  },
+  {
+    "context": "#40851",
+    "msgid": "IMDb movie years: minimum votes",
+    "msgstr": "IMDb-filmjaren: minimumaantal stemmen"
+  },
+  {
+    "context": "#40869",
+    "msgid": "[COLOR %s][B]Clean up finished items in MDBList Finish Watching[/B][/COLOR]",
+    "msgstr": "[COLOR %s][B]Afgeronde items opruimen in MDBList Verder kijken[/B][/COLOR]"
+  },
+  {
+    "context": "#40871",
+    "msgid": "Allows Umbrella to read Trakt indicators, lists, and resume information while preventing Umbrella from reporting playback or automatically marking items watched during playback. Use this when another add-on, such as the Trakt add-on, reports your playback.",
+    "msgstr": "Hiermee kan Umbrella Trakt-indicatoren, lijsten en hervatinformatie lezen, terwijl Umbrella geen afspeelactiviteit doorgeeft en items tijdens het afspelen niet automatisch als bekeken markeert. Gebruik dit wanneer een andere add-on, zoals de Trakt-add-on, je afspeelactiviteit registreert."
+  },
+  {
+    "context": "#40283",
+    "msgid": "[COLOR lightgray]█ [B]Light Gray[/B][/COLOR]",
+    "msgstr": "[COLOR lightgray]█ [B]Lichtgrijs[/B][/COLOR]"
+  },
+  {
+    "context": "#40284",
+    "msgid": "[COLOR gray]█ [B]Gray[/B][/COLOR]",
+    "msgstr": "[COLOR gray]█ [B]Grijs[/B][/COLOR]"
+  },
+  {
+    "context": "#40285",
+    "msgid": "[COLOR beige]█ [B]Beige[/B][/COLOR]",
+    "msgstr": "[COLOR beige]█ [B]Beige[/B][/COLOR]"
+  },
+  {
+    "context": "#40286",
+    "msgid": "[COLOR darkgoldenrod]█ [B]Dark Goldenrod[/B][/COLOR]",
+    "msgstr": "[COLOR darkgoldenrod]█ [B]Donkergeel[/B][/COLOR]"
+  },
+  {
+    "context": "#40287",
+    "msgid": "[COLOR peru]█ [B]Peru[/B][/COLOR]",
+    "msgstr": "[COLOR peru]█ [B]Koperbruin[/B][/COLOR]"
+  },
+  {
+    "context": "#40288",
+    "msgid": "[COLOR orangered]█ [B]Orange[/B][/COLOR]",
+    "msgstr": "[COLOR orangered]█ [B]Oranje[/B][/COLOR]"
+  },
+  {
+    "context": "#40289",
+    "msgid": "[COLOR pink]█ [B]Pink[/B][/COLOR]",
+    "msgstr": "[COLOR pink]█ [B]Roze[/B][/COLOR]"
+  },
+  {
+    "context": "#40290",
+    "msgid": "[COLOR fuchsia]█ [B]Fuchsia[/B][/COLOR]",
+    "msgstr": "[COLOR fuchsia]█ [B]Fuchsia[/B][/COLOR]"
+  },
+  {
+    "context": "#40291",
+    "msgid": "[COLOR lightcoral]█ [B]Light Coral[/B][/COLOR]",
+    "msgstr": "[COLOR lightcoral]█ [B]Lichtkoraal[/B][/COLOR]"
+  },
+  {
+    "context": "#40292",
+    "msgid": "[COLOR darkred]█ [B]Dark Red[/B][/COLOR]",
+    "msgstr": "[COLOR darkred]█ [B]Donkerrood[/B][/COLOR]"
+  },
+  {
+    "context": "#40293",
+    "msgid": "[COLOR maroon]█ [B]Maroon[/B][/COLOR]",
+    "msgstr": "[COLOR maroon]█ [B]Kastanjebruin[/B][/COLOR]"
+  },
+  {
+    "context": "#40294",
+    "msgid": "[COLOR blueviolet]█ [B]Blue Violet[/B][/COLOR]",
+    "msgstr": "[COLOR blueviolet]█ [B]Blauwviolet[/B][/COLOR]"
+  },
+  {
+    "context": "#40295",
+    "msgid": "[COLOR darkorchid]█ [B]Dark Orchid[/B][/COLOR]",
+    "msgstr": "[COLOR darkorchid]█ [B]Donkerorchidee[/B][/COLOR]"
+  },
+  {
+    "context": "#40296",
+    "msgid": "[COLOR purple]█ [B]Purple[/B][/COLOR]",
+    "msgstr": "[COLOR purple]█ [B]Paars[/B][/COLOR]"
+  },
+  {
+    "context": "#40297",
+    "msgid": "[COLOR indigo]█ [B]Indigo[/B][/COLOR]",
+    "msgstr": "[COLOR indigo]█ [B]Indigo[/B][/COLOR]"
+  },
+  {
+    "context": "#40298",
+    "msgid": "[COLOR darkslateblue]█ [B]Dark Slate Blue[/B][/COLOR]",
+    "msgstr": "[COLOR darkslateblue]█ [B]Donkerleisteenblauw[/B][/COLOR]"
+  },
+  {
+    "context": "#40299",
+    "msgid": "[COLOR slateblue]█ [B]Slate Blue[/B][/COLOR]",
+    "msgstr": "[COLOR slateblue]█ [B]Leisteenblauw[/B][/COLOR]"
+  },
+  {
+    "context": "#40300",
+    "msgid": "[COLOR navy]█ [B]Navy[/B][/COLOR]",
+    "msgstr": "[COLOR navy]█ [B]Marineblauw[/B][/COLOR]"
+  },
+  {
+    "context": "#40301",
+    "msgid": "[COLOR blue]█ [B]Blue[/B][/COLOR]",
+    "msgstr": "[COLOR blue]█ [B]Blauw[/B][/COLOR]"
+  },
+  {
+    "context": "#40302",
+    "msgid": "[COLOR dodgerblue]█ [B]Dodger Blue[/B][/COLOR]",
+    "msgstr": "[COLOR dodgerblue]█ [B]Helderblauw[/B][/COLOR]"
+  },
+  {
+    "context": "#40303",
+    "msgid": "[COLOR skyblue]█ [B]Sky Blue[/B][/COLOR]",
+    "msgstr": "[COLOR skyblue]█ [B]Hemelsblauw[/B][/COLOR]"
+  },
+  {
+    "context": "#40304",
+    "msgid": "[COLOR powderblue]█ [B]Powder Blue[/B][/COLOR]",
+    "msgstr": "[COLOR powderblue]█ [B]Poederblauw[/B][/COLOR]"
+  },
+  {
+    "context": "#40305",
+    "msgid": "[COLOR turquoise]█ [B]Turquoise[/B][/COLOR]",
+    "msgstr": "[COLOR turquoise]█ [B]Turkoois[/B][/COLOR]"
+  },
+  {
+    "context": "#40306",
+    "msgid": "[COLOR cyan]█ [B]Cyan[/B][/COLOR]",
+    "msgstr": "[COLOR cyan]█ [B]Cyaan[/B][/COLOR]"
+  },
+  {
+    "context": "#40307",
+    "msgid": "[COLOR aqua]█ [B]Aqua[/B][/COLOR]",
+    "msgstr": "[COLOR aqua]█ [B]Aquablauw[/B][/COLOR]"
+  },
+  {
+    "context": "#40308",
+    "msgid": "[COLOR aquamarine]█ [B]Aqua Marine[/B][/COLOR]",
+    "msgstr": "[COLOR aquamarine]█ [B]Aquamarijn[/B][/COLOR]"
+  },
+  {
+    "context": "#40309",
+    "msgid": "[COLOR greenyellow]█ [B]Green Yellow[/B][/COLOR]",
+    "msgstr": "[COLOR greenyellow]█ [B]Geelgroen[/B][/COLOR]"
+  },
+  {
+    "context": "#40310",
+    "msgid": "[COLOR mediumspringgreen]█ [B]Medium Spring Green[/B][/COLOR]",
+    "msgstr": "[COLOR mediumspringgreen]█ [B]Middellente groen[/B][/COLOR]"
+  },
+  {
+    "context": "#40311",
+    "msgid": "[COLOR green]█ [B]Green[/B][/COLOR]",
+    "msgstr": "[COLOR green]█ [B]Groen[/B][/COLOR]"
+  },
+  {
+    "context": "#40312",
+    "msgid": "[COLOR lime]█ [B]Lime[/B][/COLOR]",
+    "msgstr": "[COLOR lime]█ [B]Limoengroen[/B][/COLOR]"
+  },
+  {
+    "context": "#40313",
+    "msgid": "[COLOR forestgreen]█ [B]Forest Green[/B][/COLOR]",
+    "msgstr": "[COLOR forestgreen]█ [B]Bosgroen[/B][/COLOR]"
+  },
+  {
+    "context": "#40314",
+    "msgid": "[COLOR lawngreen]█ [B]Lawn Green[/B][/COLOR]",
+    "msgstr": "[COLOR lawngreen]█ [B]Grasgroen[/B][/COLOR]"
+  },
+  {
+    "context": "#40315",
+    "msgid": "[COLOR darkgreen]█ [B]Dark Green[/B][/COLOR]",
+    "msgstr": "[COLOR darkgreen]█ [B]Donkergroen[/B][/COLOR]"
+  },
+  {
+    "context": "#40165",
+    "msgid": "FANART.TV",
+    "msgstr": "FANART.TV"
+  },
+  {
+    "context": "#40166",
+    "msgid": "TMDb",
+    "msgstr": "TMDb"
+  },
+  {
+    "context": "#40167",
+    "msgid": "TMDb API",
+    "msgstr": "TMDb API"
+  },
+  {
+    "context": "#40168",
+    "msgid": "Fanart API",
+    "msgstr": "Fanart API"
+  },
+  {
+    "context": "#40172",
+    "msgid": "MDBList",
+    "msgstr": "MDBList"
+  },
+  {
+    "context": "#40173",
+    "msgid": "session_id",
+    "msgstr": "session_id"
+  },
+  {
+    "context": "#40175",
+    "msgid": "4K",
+    "msgstr": "4K"
+  },
+  {
+    "context": "#40176",
+    "msgid": "1080p",
+    "msgstr": "1080p"
+  },
+  {
+    "context": "#40177",
+    "msgid": "720p",
+    "msgstr": "720p"
+  },
+  {
+    "context": "#40178",
+    "msgid": "480p(SD)",
+    "msgstr": "480p (SD)"
+  },
+  {
+    "context": "#40203",
+    "msgid": "FilePursuit",
+    "msgstr": "FilePursuit"
+  },
+  {
+    "context": "#40204",
+    "msgid": "Furk.net",
+    "msgstr": "Furk.net"
+  },
+  {
+    "context": "#40205",
+    "msgid": "GDrive",
+    "msgstr": "GDrive"
+  },
+  {
+    "context": "#40196",
+    "msgid": "Plexshare",
+    "msgstr": "Plexshare"
+  },
+  {
+    "context": "#40342",
+    "msgid": "Simkl",
+    "msgstr": "Simkl"
+  },
+  {
+    "context": "#40343",
+    "msgid": "Simkl",
+    "msgstr": "Simkl"
+  },
+  {
+    "context": "#40414",
+    "msgid": "Umbrella",
+    "msgstr": "Umbrella"
+  },
+  {
+    "context": "#40436",
+    "msgid": "Arctic Fuse",
+    "msgstr": "Arctic Fuse"
+  }
+]

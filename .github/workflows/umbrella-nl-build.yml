@@ -1,0 +1,228 @@
+name: Build and publish Umbrella NL Kodi repository
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - umbrella-nl-development
+      - main
+  # GitHub schedules execute from the default branch. The build job below
+  # explicitly checks out umbrella-nl-development so scheduled runs always use
+  # the latest reviewed Dutch builder and translation files.
+  schedule:
+    - cron: "23 4 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: umbrella-nl-publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout localization project
+        uses: actions/checkout@v4
+        with:
+          ref: umbrella-nl-development
+          fetch-depth: 1
+
+
+      - name: Checkout official Umbrella upstream (Kodi Omega)
+        uses: actions/checkout@v4
+        with:
+          repository: umbrellaplug/umbrellaplug.github.io
+          ref: master
+          path: upstream
+          sparse-checkout: |
+            omega/plugin.video.umbrella
+          sparse-checkout-cone-mode: true
+          fetch-depth: 1
+
+      - name: Read previous published build metadata
+        shell: bash
+        run: |
+          git fetch origin gh-pages --depth=1 || true
+          if git show origin/gh-pages:build-info.json > "$RUNNER_TEMP/previous-build-info.json" 2>/dev/null; then
+            PREVIOUS_VERSION="$(python -c 'import json,sys; print(json.load(open(sys.argv[1])).get("localized_version", ""))' "$RUNNER_TEMP/previous-build-info.json")"
+            PREVIOUS_SHA="$(python -c 'import json,sys; print(json.load(open(sys.argv[1])).get("upstream_commit", ""))' "$RUNNER_TEMP/previous-build-info.json")"
+            PREVIOUS_FINGERPRINT="$(python -c 'import json,sys; print(json.load(open(sys.argv[1])).get("build_fingerprint", ""))' "$RUNNER_TEMP/previous-build-info.json")"
+          else
+            PREVIOUS_VERSION=""
+            PREVIOUS_SHA=""
+            PREVIOUS_FINGERPRINT=""
+          fi
+          echo "PREVIOUS_VERSION=$PREVIOUS_VERSION" >> "$GITHUB_ENV"
+          echo "PREVIOUS_SHA=$PREVIOUS_SHA" >> "$GITHUB_ENV"
+          echo "PREVIOUS_FINGERPRINT=$PREVIOUS_FINGERPRINT" >> "$GITHUB_ENV"
+
+      - name: Run build unit tests
+        run: python -m unittest umbrella-nl/test_build.py
+
+      - name: Audit Dutch translation coverage
+        shell: bash
+        run: |
+          python umbrella-nl/translation-audit.py \
+            --po upstream/omega/plugin.video.umbrella/resources/language/resource.language.nl_nl/strings.po \
+            --output "$RUNNER_TEMP/translation-audit.json"
+
+      - name: Upload translation audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: umbrella-nl-translation-audit
+          path: ${{ runner.temp }}/translation-audit.json
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Verify translation coverage counters
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          report = json.loads(pathlib.Path("${{ runner.temp }}/translation-audit.json").read_text())
+          assert report["status"] == "ok", report
+          assert report["placeholder_mismatches"] == [], report
+          assert report["overrides_for_removed_or_changed_source"] == 0, report
+          assert report["untranslated_entries_without_override"] == 0, report
+          assert report["untranslated_entries_covered_by_overrides"] == 610, report
+          print("Translation audit counters passed.")
+          PY
+
+      - name: Build localized Kodi repository
+        shell: bash
+        run: |
+          UPSTREAM_SHA="$(git -C upstream rev-parse HEAD)"
+          python umbrella-nl/build.py \
+            --source upstream/omega/plugin.video.umbrella \
+            --license-file upstream/omega/plugin.video.umbrella/LICENSE.txt \
+            --output site \
+            --base-url "https://richardwesterhuis1986-hue.github.io/umbrella-nl-repository" \
+            --upstream-sha "$UPSTREAM_SHA" \
+            --previous-version "$PREVIOUS_VERSION" \
+            --previous-sha "$PREVIOUS_SHA" \
+            --previous-fingerprint "$PREVIOUS_FINGERPRINT"
+
+      - name: Run package integrity checks
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib
+          import pathlib
+          import zipfile
+          root = pathlib.Path("site")
+          expected = (root / "addons.xml.md5").read_text().strip()
+          actual = hashlib.md5((root / "addons.xml").read_bytes()).hexdigest()
+          assert expected == actual, "addons.xml MD5 is invalid"
+          import json
+          build_info = json.loads((root / "build-info.json").read_text(encoding="utf-8"))
+          version = build_info["localized_version"]
+          addon_dir = root / "plugin.video.umbrella"
+          addon_zip = addon_dir / f"plugin.video.umbrella-{version}.zip"
+          source_zip = addon_dir / f"plugin.video.umbrella-{version}-source.zip"
+          repo_zips = list((root / "repository.umbrella.nl").glob("*.zip"))
+          assert addon_zip.is_file(), f"Umbrella install ZIP missing: {addon_zip}"
+          assert source_zip.is_file(), f"Complete GPL source ZIP missing: {source_zip}"
+          assert repo_zips, "repository add-on ZIP missing"
+          with zipfile.ZipFile(addon_zip) as package:
+              names = package.namelist()
+              addon_xml_path = next(name for name in names if name.endswith("/addon.xml"))
+              addon_xml = package.read(addon_xml_path).decode("utf-8")
+              import xml.etree.ElementTree as ET
+              root_xml = ET.fromstring(addon_xml)
+              metadata = root_xml.find("./extension[@point='xbmc.addon.metadata']")
+              assert metadata is not None, "Kodi add-on metadata extension missing"
+              assert root_xml.attrib["id"] == "plugin.video.umbrella"
+              assert root_xml.attrib["version"] == version
+              for tag in ("summary", "description", "disclaimer"):
+                  assert metadata.find(f"{tag}[@lang='nl_NL']") is not None, f"Dutch {tag} missing"
+                  assert metadata.find(f"{tag}[@lang='en_GB']") is not None, f"Kodi en_GB {tag} missing"
+              assert any("resource.language.nl_nl/strings.po" in name for name in names)
+              assert any(name.endswith("/LICENSE.txt") for name in names), "GPL license missing from Umbrella package"
+          with zipfile.ZipFile(source_zip) as source:
+              source_names = source.namelist()
+              assert any(name.endswith("/SOURCE-INFO.txt") for name in source_names), "Source provenance missing"
+              assert "LICENSE.txt" in source_names, "Top-level GPL license missing from source ZIP"
+              assert any(name.endswith("/LICENSE.txt") for name in source_names), "GPL license missing from addon source"
+              assert any(name.endswith("/umbrella.py") for name in source_names), "Umbrella Python source missing"
+              assert "umbrella-nl-build/build.py" in source_names, "Build script missing from corresponding source"
+              assert "umbrella-nl-build/translation-overrides.json" in source_names, "Translation overrides missing from corresponding source"
+              assert "umbrella-nl-build/translation-audit.py" in source_names, "Translation audit source missing"
+              source_xml = ET.fromstring(source.read(next(name for name in source_names if name.endswith("/addon.xml"))))
+              assert source_xml.attrib["id"] == "plugin.video.umbrella"
+              assert source_xml.attrib["version"] == version
+              source_po = source.read(next(name for name in source_names if name.endswith("resource.language.nl_nl/strings.po"))).decode("utf-8")
+              assert 'msgstr "Films"' not in source_po or 'msgid "Movies"' in source_po
+          print("Kodi package integrity checks passed.")
+          PY
+
+      - name: Upload repository build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: umbrella-nl-kodi-repository
+          path: site/
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Publish static Kodi repository to gh-pages
+        shell: bash
+        run: |
+          mv site "$RUNNER_TEMP/umbrella-nl-site"
+          # The upstream checkout is a nested Git repository; remove it before
+          # creating the static-site branch so it cannot be committed as a gitlink.
+          rm -rf upstream
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan gh-pages
+          git clean -ffdx
+          cp -a "$RUNNER_TEMP/umbrella-nl-site/." .
+          touch .nojekyll
+          # Remove development-only material; release/source ZIPs from the build remain.
+          rm -rf umbrella-nl .github upstream
+          git add -A
+          git commit -m "Publish Umbrella NL Kodi repository"
+          git push --force origin gh-pages
+
+      - name: Publish installable repository and matching GPL source to public repository
+        if: ${{ vars.UMBRELLA_NL_PUBLIC_REPOSITORY != '' }}
+        env:
+          PUBLIC_REPOSITORY: ${{ vars.UMBRELLA_NL_PUBLIC_REPOSITORY }}
+          PUBLIC_REPOSITORY_TOKEN: ${{ secrets.UMBRELLA_NL_PUBLIC_REPOSITORY_TOKEN }}
+        shell: bash
+        run: |
+          if [ -z "$PUBLIC_REPOSITORY_TOKEN" ]; then
+            echo "::error::Set UMBRELLA_NL_PUBLIC_REPOSITORY_TOKEN in the private project repository."
+            exit 1
+          fi
+          SITE="$RUNNER_TEMP/umbrella-nl-site"
+          SOURCE_ZIP="$(find "$SITE/plugin.video.umbrella" -maxdepth 1 -type f -name '*-source.zip' -print -quit)"
+          if [ -z "$SOURCE_ZIP" ]; then
+            echo "::error::Complete GPL source ZIP missing from the built repository."
+            exit 1
+          fi
+          git clone "https://x-access-token:$PUBLIC_REPOSITORY_TOKEN@github.com/$PUBLIC_REPOSITORY.git" "$RUNNER_TEMP/public-site"
+          cd "$RUNNER_TEMP/public-site"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
+            git fetch origin gh-pages
+            git switch -C gh-pages origin/gh-pages
+          else
+            git switch --orphan gh-pages
+          fi
+          # Replace the generated site completely so removed upstream files
+          # and old versioned ZIPs do not remain in the public repository.
+          find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf -- {} +
+          cp -a "$SITE/." .
+          touch .nojekyll
+          git add -A
+          git commit -m "Publish Umbrella NL Kodi repository and matching GPL source"
+          git push --force origin gh-pages
+
+
+
+
+
+
+

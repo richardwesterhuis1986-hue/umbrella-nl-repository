@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.nova" name="Project Nova" version="0.2.1" provider-name="Nova">
+  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+  <extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Personal media discovery with MDBList, TMDb, Real-Debrid and CocoScrapers</summary>
+    <description lang="en_GB">A Kodi video add-on focused on personal lists, metadata and Real-Debrid playback.</description>
+    <platform>all</platform><license>GPL-3.0-or-later</license><language>en_GB</language>
+  </extension>
+</addon>
