@@ -1,0 +1,6164 @@
+# Kodi Media Center language file
+# Addon Name: Umbrella
+# Addon id: plugin.video.umbrella
+# Addon Provider: Umbrella NL Community
+msgid ""
+msgstr ""
+"Project-Id-Version: Umbrella NL\n"
+"POT-Creation-Date: 2026-12-21 00:00+0000\n"
+"PO-Revision-Date: 2026-12-21 00:00+0000\n"
+"Last-Translator: Umbrella NL Community\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#32000"
+msgid "Collections"
+msgstr "Collecties"
+
+msgctxt "#32001"
+msgid "Movies"
+msgstr "Films"
+
+msgctxt "#32002"
+msgid "TV Shows"
+msgstr "Series"
+
+msgctxt "#32003"
+msgid "My Movies"
+msgstr "Mijn Films"
+
+msgctxt "#32004"
+msgid "My TV Shows"
+msgstr "Mijn Series"
+
+msgctxt "#32005"
+msgid "Main"
+msgstr "Main"
+
+msgctxt "#32006"
+msgid "New Episodes"
+msgstr "Nieuwe Afleveringen"
+
+msgctxt "#32007"
+msgid "Terminate on Cloud Sources"
+msgstr "Beëindigen op cloudbronnen"
+
+msgctxt "#32008"
+msgid "Tools"
+msgstr "Gereedschap"
+
+msgctxt "#32009"
+msgid "Downloads"
+msgstr "Downloads"
+
+msgctxt "#32010"
+msgid "Search"
+msgstr "Zoeken"
+
+msgctxt "#32011"
+msgid "Page Item Limit"
+msgstr "Limiet pagina item"
+
+msgctxt "#32012"
+msgid "Enable Extended artwork (fanart.tv)"
+msgstr "Uitgebreide artwork inschakelen (fanart.tv)"
+
+msgctxt "#32013"
+msgid "News and Info!!"
+msgstr "Nieuws en informatie!!"
+
+msgctxt "#32014"
+msgid "Change Log!!"
+msgstr "Wijzig logboek!!"
+
+msgctxt "#32015"
+msgid "Direct Progress Scrape"
+msgstr "Directe voortgang scrape"
+
+msgctxt "#32016"
+msgid "Browse Progress"
+msgstr "Blader door voortgang"
+
+msgctxt "#32017"
+msgid "Browse Progress - load all remaining episodes of series"
+msgstr "Voortgang bekijken - laad alle resterende afleveringen van series"
+
+msgctxt "#32018"
+msgid "Most Popular"
+msgstr "Populair"
+
+msgctxt "#32019"
+msgid "Upcoming Progress"
+msgstr "Aankomende Voortgang"
+
+msgctxt "#32020"
+msgid "Box Office"
+msgstr "Theaterkassa"
+
+msgctxt "#32021"
+msgid "Do Not Group(quality, size priority)"
+msgstr "Niet groeperen (kwaliteit, prioriteit grootte)"
+
+msgctxt "#32022"
+msgid "Group(Torrents, Acct Sources, Prem Hosters)"
+msgstr "Groep (Torrents, Acct bronnen, Prem Hosters)"
+
+msgctxt "#32023"
+msgid "Enable Calendar (TVMaze) fetching extended meta"
+msgstr "Schakel Agenda (TVMaze) in om uitgebreide meta op te halen"
+
+msgctxt "#32024"
+msgid "Error Connecting to TMDb"
+msgstr "Fout bij verbinden met TMDb"
+
+msgctxt "#32025"
+msgid "My Ratings"
+msgstr "Mijn beoordelingen"
+
+msgctxt "#32026"
+msgid "Favorites"
+msgstr "Favorieten"
+
+msgctxt "#32027"
+msgid "Calendar"
+msgstr "Kalender"
+
+msgctxt "#32028"
+msgid "People Search"
+msgstr "Zoek Acteurs"
+
+msgctxt "#32029"
+msgid "People (Movies)"
+msgstr "Acteurs (Films)"
+
+msgctxt "#32030"
+msgid "People (TV)"
+msgstr "Acteurs (Series)"
+
+msgctxt "#32031"
+msgid "Discover"
+msgstr "Ontdekken"
+
+msgctxt "#32032"
+msgid "Collection"
+msgstr "Collectie"
+
+msgctxt "#32033"
+msgid "Watchlist"
+msgstr "Kijklijst"
+
+msgctxt "#32034"
+msgid "IMDb"
+msgstr "IMDb"
+
+msgctxt "#32035"
+msgid "Remove Duplicate Sources"
+msgstr "Verwijder dubbele bronnen "
+
+msgctxt "#32036"
+msgid "History"
+msgstr "Geschiedenis"
+
+msgctxt "#32037"
+msgid "Progress"
+msgstr "Process"
+
+msgctxt "#32038"
+msgid "ENTER CUSTOM TITLE"
+msgstr "VOER AANGEPASTE TITEL IN"
+
+msgctxt "#32039"
+msgid "Movie Lists"
+msgstr "Film Lijst"
+
+msgctxt "#32040"
+msgid "TV Show Lists"
+msgstr "Serie Lijst"
+
+msgctxt "#32041"
+msgid "Episode Lists"
+msgstr "Aflevering lijst"
+
+msgctxt "#32042"
+msgid "No Trakt or IMDb account found."
+msgstr "Geen Trakt of IMDb account gevonden"
+
+msgctxt "#32043"
+msgid "[B]SETTINGS[/B] : General"
+msgstr "[B]INSTELLINGEN[/B] : Algemeen"
+
+msgctxt "#32044"
+msgid "[B]SETTINGS[/B] : Accounts Debrid"
+msgstr "[B]INSTELLINGEN[/B] : Accounts"
+
+msgctxt "#32045"
+msgid "[B]SETTINGS[/B] : Playback"
+msgstr "[B]INSTELLINGEN[/B] : Afspelen"
+
+msgctxt "#32046"
+msgid "[B]SETTINGS[/B] : Subtitles"
+msgstr "[B]INSTELLINGEN[/B] : Ondertiteling"
+
+msgctxt "#32047"
+msgid "[B]SETTINGS[/B] : Providers"
+msgstr "[B]INSTELLINGEN[/B] : Bronnen"
+
+msgctxt "#32048"
+msgid "[B]SETTINGS[/B] : Downloads"
+msgstr "[B]INSTELLINGEN[/B] : Downloads"
+
+msgctxt "#32049"
+msgid "[B]UMBRELLA[/B] : Viewtypes"
+msgstr "[B]UMBRELLA[/B] : Layout instellingen"
+
+msgctxt "#32050"
+msgid "Enable cloud scraper"
+msgstr "Cloud scraper inschakelen"
+
+msgctxt "#32051"
+msgid "Remove 3D"
+msgstr "Verwijder 3D"
+
+msgctxt "#32052"
+msgid "Ignore m2ts in cloud files"
+msgstr "Negeer m2ts in cloudbestanden"
+
+msgctxt "#32053"
+msgid "[I]Next Page[/I]"
+msgstr "[I]Volgende Pagina[/I]"
+
+msgctxt "#32054"
+msgid "Seasons"
+msgstr "Seizoenen"
+
+msgctxt "#32055"
+msgid "Season"
+msgstr "Seizoen"
+
+msgctxt "#32056"
+msgid "Are you sure?"
+msgstr "Weet u het zeker?"
+
+msgctxt "#32057"
+msgid "Process Complete"
+msgstr "Voortgang Compleet"
+
+msgctxt "#32058"
+msgid "This will slow down things until they are re-cached!"
+msgstr "Dit zal alles vertragen tot alle URL's terug in de cache zitten"
+
+msgctxt "#32059"
+msgid "CLICK HERE TO SAVE VIEW"
+msgstr "Klik hier om Layout op te slaan"
+
+msgctxt "#32060"
+msgid "January|February|March|April|May|June|July|August|September|October|November|December"
+msgstr "Januari|Februari|Maart|April|Mei|Juni|Juli|Augustus|September|Oktober|November|December"
+
+msgctxt "#32061"
+msgid "Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday"
+msgstr "Maandag|Dinsdag|Woensdag|Donderdag|Vrijdag|Zaterdag|Zondag"
+
+msgctxt "#32062"
+msgid "[B]%s[/B] : %s"
+msgstr "[B]%s[/B] : %s"
+
+msgctxt "#32063"
+msgid "Source Select"
+msgstr "Bron selecteren"
+
+msgctxt "#32064"
+msgid "Auto Play"
+msgstr "Automatisch Afspelen"
+
+msgctxt "#32065"
+msgid "Add To Playlist"
+msgstr "Toevoegen aan afspeellijst"
+
+msgctxt "#32066"
+msgid "Watched in Umbrella"
+msgstr "Bekeken in Umbrella"
+
+msgctxt "#32067"
+msgid "Unwatched in Umbrella"
+msgstr "Niet-bekeken in Umbrella"
+
+msgctxt "#32068"
+msgid "Watched in Trakt"
+msgstr "Markeer als bekeken in Trakt"
+
+msgctxt "#32069"
+msgid "Unwatched in Trakt"
+msgstr "Bekeken status verwijderen in Trakt"
+
+msgctxt "#32070"
+msgid "[COLOR yellowgreen]Trakt Manager[/COLOR]"
+msgstr "[COLOR yellowgreen]Trakt Beheer[/COLOR]"
+
+msgctxt "#32071"
+msgid "Browse Series"
+msgstr "Door series bladeren"
+
+msgctxt "#32072"
+msgid "Refresh"
+msgstr "Verversen"
+
+msgctxt "#32073"
+msgid "[B]TRAKT[/B] : Authorize"
+msgstr "[B]TRAKT[/B]: Autoriseren"
+
+msgctxt "#32074"
+msgid "Source Options"
+msgstr "Bronopties"
+
+msgctxt "#32075"
+msgid "Auto update User Lists"
+msgstr "Gebruikerslijsten automatisch bijwerken"
+
+msgctxt "#32076"
+msgid "Removing metacache results in excessive api requests and\nsystem slow down.[CR]Are you sure?"
+msgstr "Het verwijderen van metacache resulteert in overmatige API verzoeken en\nsysteem vertraagt.[CR]Weet je het zeker?"
+
+msgctxt "#32077"
+msgid "This wipes your cache, metacache, search, and providers database.  All meta must be fetched from scratch, resulting in excessive api requests and system slow down.  Best to only use this unless ABSOLUTELY necessary.[CR]Are you sure?"
+msgstr "Hiermee worden uw cache, metacache, zoek en providers database gewist. Alle meta moet helemaal opnieuw worden opgehaald, wat resulteert in buitensporige API verzoeken en systeemvertragingen. Het is het beste om dit alleen te gebruiken tenzij het ABSOLUUT noodzakelijk is. [CR]Weet je het zeker?"
+
+msgctxt "#32078"
+msgid "Show general notifications"
+msgstr "Algemene meldingen weergeven"
+
+msgctxt "#32079"
+msgid "Prefer TMDb artwork (poster, fanart)"
+msgstr "Voorkeur voor TMDb artwork (poster, fanart)"
+
+msgctxt "#32080"
+msgid "File Size limit (GB)"
+msgstr "Bestands grootte limiet (GB)"
+
+msgctxt "#32081"
+msgid "Enable"
+msgstr "Inschakelen"
+
+msgctxt "#32082"
+msgid "Trakt: Scrobble Reset"
+msgstr "Trakt: Scrobble Reset"
+
+msgctxt "#32083"
+msgid "Clean Settings file: [B]UMBRELLA[/B] and [B]umbrellascrapers[/B]"
+msgstr "Clean Settings bestand: [B]UMBRELLA[/B] en [B]umbrellascrapers[/B]"
+
+msgctxt "#32084"
+msgid "{} Obsolete Settings Entries Removed"
+msgstr "{} Verouderde instellingen Vermeldingen verwijderd"
+
+msgctxt "#32085"
+msgid "Updating Library..."
+msgstr "Bibliotheek bijwerken..."
+
+msgctxt "#32086"
+msgid "Libray Update Complete"
+msgstr "Bibliotheek update voltooid"
+
+msgctxt "#32087"
+msgid "View Types Successfully Cleared!"
+msgstr "Weergavetypen succesvol gewist"
+
+msgctxt "#32088"
+msgid "Trakt: Scrobbled"
+msgstr "Trakt: Scrobbled"
+
+msgctxt "#32089"
+msgid "All Cache Successfully Cleared!"
+msgstr "Alle cache succesvol gewist!"
+
+msgctxt "#32090"
+msgid "Provider Cache Successfully Cleared!"
+msgstr "Provider cache succesvol gewist!"
+
+msgctxt "#32091"
+msgid "Metadata Cache Successfully Cleared!"
+msgstr "Metadata cache succesvol gewist!"
+
+msgctxt "#32092"
+msgid "Cache Successfully Cleared!"
+msgstr "Cache succesvol gewist!"
+
+msgctxt "#32093"
+msgid "Search History Successfully Cleared!"
+msgstr "Zoekgeschiedenis succesvol gewist!"
+
+msgctxt "#32094"
+msgid "Search Phrase Successfully Cleared!"
+msgstr "Zoekzin succesvol gewist!"
+
+msgctxt "#32095"
+msgid "Resume Point source:"
+msgstr "Hervattingspunt bron:"
+
+msgctxt "#32096"
+msgid "Trakt scrobbles"
+msgstr "Trakt scrobbles"
+
+msgctxt "#32097"
+msgid "Enable scrobbling"
+msgstr "Scrobbling inschakelen"
+
+msgctxt "#32098"
+msgid "NOTE: Do Not enable this if you scrobble through the Trakt add-on.[CR]Also note that only scrobble on Stop currently works."
+msgstr "OPMERKING: Schakel dit niet in als u door de Trakt addon scrobble. [CR]Houd er ook rekening mee dat momenteel alleen scrobble op Stop werkt."
+
+msgctxt "#32099"
+msgid "Show notification on scrobble"
+msgstr "Melding weergeven op scrobble"
+
+msgctxt "#32100"
+msgid "Bookmarks Successfully Cleared!"
+msgstr "Bladwijzers succesvol gewist!"
+
+msgctxt "#32101"
+msgid "Show [COLOR yellow]Changelog[/COLOR]..."
+msgstr "Bekijk [COLOR yellow]Wijzigings log[/COLOR]..."
+
+msgctxt "#32102"
+msgid "Bookmark Successfully Cleared!"
+msgstr "Bladwijzer succesvol gewist!"
+
+msgctxt "#32103"
+msgid "strm files written but library cannot be updated"
+msgstr "strm bestanden geschreven maar bibliotheek kan niet worden bijgewerkt"
+
+msgctxt "#32104"
+msgid "strm file written but library cannot be updated"
+msgstr "strm bestand geschreven maar bibliotheek kan niet worden bijgewerkt"
+
+msgctxt "#32105"
+msgid "Trakt Movies Sync Complete"
+msgstr "Trakt films synchronisatie voltooid"
+
+msgctxt "#32106"
+msgid "Update Service is disabled. Please enable and try again"
+msgstr "Update service is uitgeschakeld. Schakel het in en probeer het opnieuw"
+
+msgctxt "#32107"
+msgid "Your Library Folders do not exist in Kodi Sources. Please run setup"
+msgstr "Update service is uitgeschakeld. Schakel het in en probeer het opnieuw"
+
+msgctxt "#32108"
+msgid "No Shows in Addon Folder"
+msgstr "Geen series in Addon map"
+
+msgctxt "#32109"
+msgid "No Episode Updates Found"
+msgstr "Geen afleverings updates gevonden"
+
+msgctxt "#32110"
+msgid "Restart Kodi for changes is required"
+msgstr "Herstart Kodi voor wijzigingen is vereist"
+
+msgctxt "#32111"
+msgid "Folders Failed to add to Kodi Sources"
+msgstr "Mappen kunnen niet worden toegevoegd aan Kodi bronnen"
+
+msgctxt "#32112"
+msgid "Library Auto Update Service is now turned off"
+msgstr "Bibliotheek Auto Update Service is nu uitgeschakeld"
+
+msgctxt "#32113"
+msgid "No Movie lists imports found"
+msgstr "Geen geïmporteerde filmlijsten gevonden"
+
+msgctxt "#32114"
+msgid "My Accounts sync complete"
+msgstr "Synchronisatie van Mijn accounts voltooid"
+
+msgctxt "#32115"
+msgid "Error Cleaning Settings.xml. Old settings.xml files Restored."
+msgstr "Fout bij het opschonen van Settings.xml. Oude settings.xml bestanden Hersteld."
+
+msgctxt "#32116"
+msgid "This feature is only supported in kodi 18 and beyond"
+msgstr "Deze functie wordt alleen ondersteund in Kodi 18 en hoger"
+
+msgctxt "#32117"
+msgid "Added to Favorites"
+msgstr "Toegevoegd aan favorieten"
+
+msgctxt "#32118"
+msgid "Removed From Favorites"
+msgstr "Verwijderd uit favorieten"
+
+msgctxt "#32119"
+msgid "Playlist is empty"
+msgstr "Afspeellijst is leeg"
+
+msgctxt "#32120"
+msgid "Title already in playlist"
+msgstr "Titel al in afspeellijst"
+
+msgctxt "#32121"
+msgid "%s Added to playlist"
+msgstr "%s Toegevoegd aan afspeellijst"
+
+msgctxt "#32122"
+msgid "%s Removed from playlist"
+msgstr "%s Verwijderd uit afspeellijst"
+
+msgctxt "#32123"
+msgid "Not found in playlist"
+msgstr "Niet gevonden in afspeellijst"
+
+msgctxt "#32124"
+msgid "No TVShow lists imports found"
+msgstr "Geen import lijsten van series gevonden"
+
+msgctxt "#32125"
+msgid "Scraper Preparation"
+msgstr "Scraper voorbereiding"
+
+msgctxt "#32126"
+msgid "Furk Username"
+msgstr "Furk gebruikersnaam"
+
+msgctxt "#32127"
+msgid "Furk Password"
+msgstr "Furk Wachtwoord"
+
+msgctxt "#32128"
+msgid "Furk API Key"
+msgstr "Furk API sleutel"
+
+msgctxt "#32129"
+msgid "Enable Furk.net Menu"
+msgstr "Furk.net menu inschakelen"
+
+msgctxt "#32130"
+msgid "Trakt: Scrobble Failed"
+msgstr "Trakt: Scrobble mislukt"
+
+msgctxt "#32131"
+msgid "Trakt: Scrobble Reset Failed"
+msgstr "Trakt: Scrobble reset mislukt"
+
+msgctxt "#32132"
+msgid "Highlight Color"
+msgstr "Markeer kleur"
+
+msgctxt "#32133"
+msgid "Torent/Hoster sorting method"
+msgstr "Torrent/Hoster sorteermethode"
+
+msgctxt "#32134"
+msgid "Sort by file size"
+msgstr "Sorteren op bestandsgrootte"
+
+msgctxt "#32135"
+msgid "Open My Accounts Addon"
+msgstr "Open Mijn Accounts addon"
+
+msgctxt "#32136"
+msgid "Sync lists now"
+msgstr "synchroniseren(opnieuw) nu lijsten"
+
+msgctxt "#32137"
+msgid "[COLOR FFA0C12C] -- Help --[/COLOR]"
+msgstr "[COLOR FFA0C12C] -- Help --[/COLOR]"
+
+msgctxt "#32138"
+msgid "[COLOR FFA0C12C] -- Dev Mode Help --[/COLOR]"
+msgstr "[COLOR FFA0C12C] -- Hulp bij dev modus --[/COLOR]"
+
+msgctxt "#32139"
+msgid "Toggle reuselanguageinvoker"
+msgstr "Toggle hergebruiktaalaanroeper"
+
+msgctxt "#32140"
+msgid "[COLOR FFA0C12C] -- reuselanguageinvoker Help --[/COLOR]"
+msgstr "[COLOR FFA0C12C] -- hergebruiktaalaanroeper Help --[/COLOR]"
+
+msgctxt "#32141"
+msgid "Disable single episode scraping"
+msgstr "Scraping van één aflevering uitschakelen"
+
+msgctxt "#32142"
+msgid "Disable single scraper filter"
+msgstr "Enkele scraper filter uitschakelen"
+
+msgctxt "#32143"
+msgid "Disable season pack scraping"
+msgstr "Seizoen pakket scrapen uitschakelen"
+
+msgctxt "#32144"
+msgid "Disable season pack scraper filter"
+msgstr "Seizoen pakket scraper filter uitschakelen"
+
+msgctxt "#32145"
+msgid "Disable show pack scraping"
+msgstr "Serie pakket scraper filter uitschakelen"
+
+msgctxt "#32146"
+msgid "Disable show pack scraper filter"
+msgstr "Serie pakket scraper filter uitschakelen"
+
+msgctxt "#32147"
+msgid "Developer mode"
+msgstr "Ontwikkelaarsmodus"
+
+msgctxt "#32148"
+msgid "$NUMBER[24]HR delay before import"
+msgstr "$NUMBER[24]U vertraging vóór import"
+
+msgctxt "#32149"
+msgid "Create .strm files for TMDB Helper"
+msgstr "Maak .strm bestanden voor TMDB Helper"
+
+msgctxt "#32150"
+msgid "Acount Info from My Accounts"
+msgstr "Accountgegevens uit Mijn accounts"
+
+msgctxt "#32151"
+msgid "[I]Please visit My Accounts for setup[/I]"
+msgstr "[I]Ga naar Mijn accounts voor configuratie[/I]"
+
+msgctxt "#32152"
+msgid "alldebrid token"
+msgstr "alldebrid token"
+
+msgctxt "#32153"
+msgid "Account Info"
+msgstr "Account informatie"
+
+msgctxt "#32154"
+msgid "premiumize token"
+msgstr "premiumize token"
+
+msgctxt "#32155"
+msgid "Min. Movie Size (GB)"
+msgstr "Min. Film grootte (GB)"
+
+msgctxt "#32156"
+msgid "Max. Movie Size (GB)"
+msgstr "Max. Film grootte (GB)"
+
+msgctxt "#32157"
+msgid "Min. Episode Size (GB)"
+msgstr "Min. Afleverings grootte (GB)"
+
+msgctxt "#32158"
+msgid "Max. Episode Size (GB)"
+msgstr "Max. Afleverings grootte (GB)"
+
+msgctxt "#32159"
+msgid "Do not spam log with removed duplicates"
+msgstr "Log geen spam met verwijderde duplicaten"
+
+msgctxt "#32160"
+msgid "Remove CAM"
+msgstr "Verwijder CAM"
+
+msgctxt "#32161"
+msgid "Remove SD sources (only if better quality exists)"
+msgstr "SD bronnen verwijderen (alleen als er betere kwaliteit is)"
+
+msgctxt "#32162"
+msgid "Remove uncached torrents"
+msgstr "Verwijder niet gecachete torrents"
+
+msgctxt "#32163"
+msgid "Allow Multi Episodes to Show Unwatched Count"
+msgstr "Sta toe dat meerdere afleveringen niet bekeken worden weergegeven"
+
+msgctxt "#32164"
+msgid "Scraper Dialog Highlight Color"
+msgstr "Scraper Dialoogvenster Markeringskleur"
+
+msgctxt "#32165"
+msgid "Enable Movie File Size Limit"
+msgstr "Limiet voor film bestandsgrootte inschakelen"
+
+msgctxt "#32166"
+msgid "Enable Episode File Size Limit"
+msgstr "Limiet voor afleverings bestandsgrootte inschakelen"
+
+msgctxt "#32167"
+msgid "Title Search Limit (Movies and TV Shows)"
+msgstr "Titel zoeklimiet (films en series)"
+
+msgctxt "#32168"
+msgid "Play Next"
+msgstr "Volgende kijken"
+
+msgctxt "#32169"
+msgid "Play Now"
+msgstr "Nu kijken"
+
+msgctxt "#32170"
+msgid "Stop"
+msgstr "Stop"
+
+msgctxt "#32171"
+msgid "Ends at:"
+msgstr "Eindigt om:"
+
+msgctxt "#32172"
+msgid "Still there?"
+msgstr "Nog altijd hier?"
+
+msgctxt "#32173"
+msgid "Continue watching"
+msgstr "Doorgaan met kijken"
+
+msgctxt "#32174"
+msgid "Default Play Next Action in...."
+msgstr "Standaard Volgende actie afspelen in...."
+
+msgctxt "#32175"
+msgid "Still Watching in...."
+msgstr "Nog steeds aan het kijken...."
+
+msgctxt "#32176"
+msgid "Play"
+msgstr "Afspeel"
+
+msgctxt "#32177"
+msgid "Stop"
+msgstr "Stop"
+
+msgctxt "#32178"
+msgid "Pause"
+msgstr "Pauze"
+
+msgctxt "#32179"
+msgid "OK"
+msgstr "OK"
+
+msgctxt "#32180"
+msgid "Cancel"
+msgstr "annuleren"
+
+msgctxt "#32181"
+msgid "Watched Progress and Calendar"
+msgstr "Voortgang en kalender bekeken"
+
+msgctxt "#32182"
+msgid "Browsing Series must force close this xml and any changes will be lost.  Continue?"
+msgstr "Browsing Series moet deze XML geforceerd sluiten en alle wijzigingen gaan verloren. Doorgaan met?"
+
+msgctxt "#32183"
+msgid "Hide fully watched shows"
+msgstr "Volledig bekeken series verbergen"
+
+msgctxt "#32184"
+msgid "Find similar"
+msgstr "Vergelijkbare zoeken"
+
+msgctxt "#32185"
+msgid "Rescrape Item"
+msgstr "Item opnieuw scrapen"
+
+msgctxt "#32186"
+msgid "Like List"
+msgstr "Vind ik leuk lijst"
+
+msgctxt "#32187"
+msgid "UnLike List"
+msgstr "Niet leuk lijst"
+
+msgctxt "#32188"
+msgid "Paginate Lists when possible"
+msgstr "Lijsten pagineren indien mogelijk"
+
+msgctxt "#32189"
+msgid "Clear Umbrella Log File"
+msgstr "Umbrella logbestand wissen"
+
+msgctxt "#32190"
+msgid "Select All"
+msgstr "Selecteer alles"
+
+msgctxt "#32191"
+msgid "%s - Lang Downloaded from OPENSUBTILES.ORG"
+msgstr "%s - Taal gedownload van OPENSUBTILES.ORG"
+
+msgctxt "#32192"
+msgid "Enable notification of subtitle downloads"
+msgstr "Melding van ondertiteldownloads inschakelen"
+
+msgctxt "#32193"
+msgid "Rescrape with All Providers"
+msgstr "Rescrape met alle providers"
+
+msgctxt "#32194"
+msgid "Refresh Progress List"
+msgstr "Voortgangslijst vernieuwen"
+
+msgctxt "#32195"
+msgid "Prioritize HDR and Dolby-Vision to top"
+msgstr "Geef prioriteit aan HDR en Dolby-Vision naar boven"
+
+msgctxt "#32196"
+msgid "Umbrella log file uploaded to:"
+msgstr "Umbrella logbestand geüpload naar:"
+
+msgctxt "#32197"
+msgid "Write Umbrella log in reverse order"
+msgstr "Schrijf Umbrella log in omgekeerde volgorde"
+
+msgctxt "#32198"
+msgid "[B]Kodi - Upload log file to pastebin[/B]"
+msgstr "[B]Kodi - Upload logbestand naar pastebin[/B]"
+
+msgctxt "#32199"
+msgid "Kodi log file uploaded to:"
+msgstr "Kodi logbestand geüpload naar:"
+
+msgctxt "#32200"
+msgid "check title"
+msgstr "Controleer titel"
+
+msgctxt "#32201"
+msgid "check year"
+msgstr "Controleer jaar"
+
+msgctxt "#32202"
+msgid "Recent Episodes"
+msgstr "Recente afleveringen"
+
+msgctxt "#32203"
+msgid "Upcoming Episodes"
+msgstr "Aankomende afleveringen"
+
+msgctxt "#32204"
+msgid "Season Premieres"
+msgstr "Seizoen premières"
+
+msgctxt "#32206"
+msgid "selected default"
+msgstr "Geselecteerd standaard"
+
+msgctxt "#32207"
+msgid "Rescrape Item - AutoPlay"
+msgstr "Item opnieuw schrapen - Automatisch afspelen"
+
+msgctxt "#32208"
+msgid "Rescrape Item - Source Select"
+msgstr "Item opnieuw schrapen - Bron selecteren"
+
+msgctxt "#32209"
+msgid "Rescrape Item with [COLOR %s][B]All Providers[/B][/COLOR] - AutoPlay"
+msgstr "Item opnieuw schrapen met [COLOR %s][B]Alle providers[/B][/COLOR] - Automatisch afspelen"
+
+msgctxt "#32210"
+msgid "Rescrape Item with [COLOR %s][B]All Providers[/B][/COLOR] - Source Select"
+msgstr "Item opnieuw schrapen met [COLOR %s][B]Alle providers[/B][/COLOR] - Bron selecteren"
+
+msgctxt "#32211"
+msgid "Use provider priority run ordering"
+msgstr "Prioriteitsvolgorde van provider gebruiken"
+
+msgctxt "#32212"
+msgid "Reverse Size Sort (Low to High)"
+msgstr "Omgekeerde grootte sorteren (laag naar hoog)"
+
+msgctxt "#32213"
+msgid "Uncached Torrents sort by seeders"
+msgstr "Uncached Torrents sorteren op seeders"
+
+msgctxt "#32214"
+msgid "Coming Soon"
+msgstr "Komt binnenkort"
+
+msgctxt "#32215"
+msgid "Coming Soon (IMDb)"
+msgstr "Komt binnenkort (IMDb)"
+
+msgctxt "#32216"
+msgid "Rescrape Item with [COLOR %s][B]Custom Query[/B][/COLOR] - Source Select"
+msgstr "Item opnieuw schrapen met [COLOR %s][B]Aangepaste zoekopdracht[/B][/COLOR] - Bron selecteren"
+
+msgctxt "#32217"
+msgid "Rescrape Item with [COLOR %s][B]Custom Query and All Providers[/B][/COLOR] - Source Select"
+msgstr "Item opnieuw schrapen met [COLOR %s][B]Aangepaste zoekopdracht en alle providers[/B][/COLOR] - Bron selecteren"
+
+msgctxt "#32218"
+msgid "[B]Loyalty:[/B] %s"
+msgstr "[B]Loyaliteit:[/B] %s"
+
+msgctxt "#32219"
+msgid "[B]Data Used:[/B] %s"
+msgstr "[B]Gebruikte gegevens:[/B] %s"
+
+msgctxt "#32220"
+msgid "[B]Data Remaining:[/B] %s"
+msgstr "[B]Resterende gegevens:[/B] %s"
+
+msgctxt "#32221"
+msgid "Error retrieving EasyNews Account Info"
+msgstr "Fout bij ophalen van EasyNews accountgegevens"
+
+msgctxt "#32222"
+msgid "Enter search Term"
+msgstr "Voer zoekterm in"
+
+msgctxt "#32223"
+msgid "Enable AllDebrid Menu"
+msgstr "AllDebrid menu inschakelen"
+
+msgctxt "#32224"
+msgid "Enable EasyNews Menu"
+msgstr "EasyNews menu inschakelen"
+
+msgctxt "#32225"
+msgid "Enable Premiumize.me Menu"
+msgstr "Premiumize.me menu inschakelen"
+
+msgctxt "#32226"
+msgid "Enable Real-Debrid Menu"
+msgstr "Real-Debrid menu inschakelen"
+
+msgctxt "#32227"
+msgid "Require Year in source for known Reboot shows"
+msgstr "Jaar in bron vereisen voor bekende reboot-shows"
+
+msgctxt "#32229"
+msgid "Prioritize HEVC to top"
+msgstr "Geef prioriteit aan HEVC naar boven"
+
+msgctxt "#32230"
+msgid "check IMDb Movie meta"
+msgstr "Check IMDb Movie meta"
+
+msgctxt "#32231"
+msgid "check IMDb Show meta"
+msgstr "Check IMDb Showmeta"
+
+msgctxt "#32232"
+msgid "Rescrape Item [COLOR %s][B]Filterless(FS)[/B][/COLOR] with [COLOR %s][B]All Providers[/B][/COLOR] - Source Select"
+msgstr "Rescrape item [COLOR %s][B]Filterless(FS)[/B][/COLOR] met [COLOR %s][B]Alle providers[/B][/COLOR] - Bron selecteren"
+
+msgctxt "#32233"
+msgid "TMDb image resolutions"
+msgstr "TMDb beeldresoluties"
+
+msgctxt "#32234"
+msgid "Low"
+msgstr "Laag"
+
+msgctxt "#32235"
+msgid "Medium"
+msgstr "Medium"
+
+msgctxt "#32236"
+msgid "High"
+msgstr "Hoog"
+
+msgctxt "#32237"
+msgid "Original"
+msgstr "Origineel"
+
+msgctxt "#32301"
+msgid "Enabled"
+msgstr "Ingeschakeld"
+
+msgctxt "#32303"
+msgid "User"
+msgstr "Gebruiker"
+
+msgctxt "#32304"
+msgid "Email"
+msgstr "Email"
+
+msgctxt "#32305"
+msgid "ID"
+msgstr "ID"
+
+msgctxt "#32306"
+msgid "Authorization..."
+msgstr "Autoriseren..."
+
+msgctxt "#32307"
+msgid "password"
+msgstr "wachtwoord"
+
+msgctxt "#32308"
+msgid "PIN"
+msgstr "PIN"
+
+msgctxt "#32309"
+msgid "API"
+msgstr "API"
+
+msgctxt "#32310"
+msgid "General"
+msgstr "Algemeen"
+
+msgctxt "#32311"
+msgid "Icon Package"
+msgstr "Icoonpakket"
+
+msgctxt "#32312"
+msgid "Scraper Timeout"
+msgstr "Timeout schraper"
+
+msgctxt "#32313"
+msgid "Indicators"
+msgstr "Meldingen"
+
+msgctxt "#32314"
+msgid "Local"
+msgstr "Lokaal "
+
+msgctxt "#32315"
+msgid "Trakt"
+msgstr "Trakt"
+
+msgctxt "#32316"
+msgid "api Language"
+msgstr "api taal"
+
+msgctxt "#32317"
+msgid "Flatten TV seasons"
+msgstr "Verberg seizoenen van series"
+
+msgctxt "#32318"
+msgid "Enable Fanart"
+msgstr "Fanart inschakelen"
+
+msgctxt "#32319"
+msgid "Menu"
+msgstr "Menu"
+
+msgctxt "#32320"
+msgid "Auth Revoked"
+msgstr "Auth ingetrokken"
+
+msgctxt "#32321"
+msgid "Featured"
+msgstr "Uitgelicht"
+
+msgctxt "#32322"
+msgid "Trending"
+msgstr "Trending"
+
+msgctxt "#32323"
+msgid "Most Popular"
+msgstr "Populair"
+
+msgctxt "#32324"
+msgid "In Theaters"
+msgstr "In de Bioscoop"
+
+msgctxt "#32325"
+msgid "Episode"
+msgstr "Aflevering"
+
+msgctxt "#32326"
+msgid "Episodes"
+msgstr "Afleveringen"
+
+msgctxt "#32327"
+msgid "Easy News"
+msgstr "EasyNews"
+
+msgctxt "#32328"
+msgid "Playback Canceled"
+msgstr "Kijken geannuleerd"
+
+msgctxt "#32329"
+msgid "My Lists (My Movies, My TV Shows)"
+msgstr "Mijn Lijsten (Mijn Films, Mijn Series)"
+
+msgctxt "#32330"
+msgid "Playback"
+msgstr "Kijken"
+
+msgctxt "#32331"
+msgid "Default (movie/episode) select action"
+msgstr "Standaard (film/aflevering) actie selecteren"
+
+msgctxt "#32332"
+msgid "Dialog"
+msgstr "Dialoog"
+
+msgctxt "#32333"
+msgid "Source Select (Window xml skin)"
+msgstr "Bron selecteren (Windows xml skin)"
+
+msgctxt "#32334"
+msgid "Auto Play"
+msgstr "Automatisch Afspelen"
+
+msgctxt "#32335"
+msgid "Progress Dialog (Scraping and Resolving)"
+msgstr "Voortgangs dialoogvenster (Scraping en Resolving)"
+
+msgctxt "#32336"
+msgid "Foreground"
+msgstr "Voorgrond"
+
+msgctxt "#32337"
+msgid "Background"
+msgstr "Achtergrond"
+
+msgctxt "#32338"
+msgid "Sources Filtering Options"
+msgstr "Bronnen filter opties"
+
+msgctxt "#32339"
+msgid "Max Quality"
+msgstr "Maximale Kwaliteit"
+
+msgctxt "#32340"
+msgid "SD Hosters in Auto Play"
+msgstr "SD Bronnen Automatisch Afspelen"
+
+msgctxt "#32341"
+msgid "Remove pair/captcha hosts"
+msgstr "Koppel/captcha hosts verwijderen"
+
+msgctxt "#32342"
+msgid "Sort by Scraper Provider"
+msgstr "Sorteren op scraper aanbieder"
+
+msgctxt "#32343"
+msgid "When playback starts..."
+msgstr "Wanneer Afspelen begint..."
+
+msgctxt "#32344"
+msgid "Resume Playback"
+msgstr "Doorgaan met kijken"
+
+msgctxt "#32345"
+msgid "Providers"
+msgstr "Bronnen"
+
+msgctxt "#32346"
+msgid "Accounts"
+msgstr "Accounts"
+
+msgctxt "#32347"
+msgid "Downloads"
+msgstr "Downloads"
+
+msgctxt "#32348"
+msgid "Enable downloads"
+msgstr "Downloaden Inschakelen"
+
+msgctxt "#32349"
+msgid "Movies"
+msgstr "Films"
+
+msgctxt "#32350"
+msgid "TV"
+msgstr "Series"
+
+msgctxt "#32351"
+msgid "Downloading features are disabled by default."
+msgstr "Download functies zijn standaard uitgeschakeld."
+
+msgctxt "#32352"
+msgid "Set up your download folders in order to enable them."
+msgstr "Stel uw download locatie in om dit te activeren."
+
+msgctxt "#32353"
+msgid "Subtitles"
+msgstr "Ondertiteling"
+
+msgctxt "#32354"
+msgid "Enable subtitles"
+msgstr "Activeer ondertiteling"
+
+msgctxt "#32355"
+msgid "Convert subtitles to UTF-8"
+msgstr "Ondertiteling omzetten naar UTF-8"
+
+msgctxt "#32356"
+msgid "Primary Language"
+msgstr "1e keuze Ondertitelings Taal"
+
+msgctxt "#32357"
+msgid "Secondary Language"
+msgstr "2e keuze Ondertitelings Taal"
+
+msgctxt "#32358"
+msgid "Subtitles could be unavailable or out of sync."
+msgstr "Ondertiteling is niet beschikbaar of loopt niet gelijk."
+
+msgctxt "#32359"
+msgid "In that case use your own subtitles."
+msgstr "In dat geval kies uw eigen ondertiteling."
+
+msgctxt "#32360"
+msgid "Providers Language"
+msgstr "Taal van Aanbieders"
+
+msgctxt "#32361"
+msgid "[B]UMBRELLA[/B] : Reset View Types"
+msgstr "[B]UMBRELLA[/B] : Weergavetypen resetten"
+
+msgctxt "#32362"
+msgid "[B]SETTINGS[/B] : Navigation"
+msgstr "[B]INSTELLINGEN[/B] : Navigatie"
+
+msgctxt "#32363"
+msgid "Remove HEVC"
+msgstr "Verwijderen HEVC"
+
+msgctxt "#32364"
+msgid "Disable CloudFlare protected providers"
+msgstr "Schakel CloudFlare beveiligde providers uit"
+
+msgctxt "#32365"
+msgid " (IMDb)"
+msgstr " (IMDb)"
+
+msgctxt "#32366"
+msgid " (TMDb)"
+msgstr " (TMDb)"
+
+msgctxt "#32367"
+msgid " (TVDb)"
+msgstr " (TVDb)"
+
+msgctxt "#32368"
+msgid " (Trakt)"
+msgstr " (Trakt)"
+
+msgctxt "#32369"
+msgid "TVDB api key1"
+msgstr "TVDB api sleutel1"
+
+msgctxt "#32370"
+msgid "TVDB api key2"
+msgstr "TVDB api sleutel2"
+
+msgctxt "#32371"
+msgid "TVDB api key3"
+msgstr "TVDB api sleutel3"
+
+msgctxt "#32372"
+msgid "When playback ends..."
+msgstr "Wanneer het afspelen stopt..."
+
+msgctxt "#32373"
+msgid "Force container refresh"
+msgstr "Containervernieuwing forceren"
+
+msgctxt "#32374"
+msgid "Enable Debug"
+msgstr "Foutopsporing inschakelen"
+
+msgctxt "#32376"
+msgid "List Mode"
+msgstr "Lijstmodus"
+
+msgctxt "#32377"
+msgid "This Season's Shows"
+msgstr "Series van dit seizoen"
+
+msgctxt "#32378"
+msgid "View All Shows"
+msgstr "Bekijk alle Series"
+
+msgctxt "#32379"
+msgid "Allowed Shows"
+msgstr "Toegestane Series"
+
+msgctxt "#32380"
+msgid "Airing"
+msgstr "Uitgezonden"
+
+msgctxt "#32381"
+msgid "Ended"
+msgstr "stopt om"
+
+msgctxt "#32382"
+msgid "Documentary"
+msgstr "Documentaire"
+
+msgctxt "#32383"
+msgid "Talk-Show"
+msgstr "Talkshow"
+
+msgctxt "#32384"
+msgid "Airing/Ended"
+msgstr "Uitgezonden op/stopt om"
+
+msgctxt "#32385"
+msgid "All"
+msgstr "Alle"
+
+msgctxt "#32386"
+msgid "Scraper Progress Dialog"
+msgstr "Dialoogvenster Scrapervoortgang"
+
+msgctxt "#32387"
+msgid "Sources Select"
+msgstr "Bronnen selecteren"
+
+msgctxt "#32388"
+msgid "Remove Dolby Vision"
+msgstr "Verwijder Dolby Vision"
+
+msgctxt "#32389"
+msgid "Remove HDR"
+msgstr "Verwijder HDR"
+
+msgctxt "#32390"
+msgid "Accounts(Meta)"
+msgstr "Accounts(meta)"
+
+msgctxt "#32391"
+msgid "Certification Country (MPAA)"
+msgstr "Certificatieland (MPAA)"
+
+msgctxt "#32392"
+msgid "Certification prefix"
+msgstr "Certificering voorvoegsel"
+
+msgctxt "#32393"
+msgid "Using default available %s subtitle from stream"
+msgstr "Standaard beschikbare %s ondertiteling van stream gebruiken"
+
+msgctxt "#32394"
+msgid "Preferred %s subtitle available in stream and has been set"
+msgstr "Voorkeur %s ondertitel beschikbaar in stream en is ingesteld"
+
+msgctxt "#32395"
+msgid "No matching Subtitle language found"
+msgstr "Geen overeenkomstige ondertitelingstaal gevonden"
+
+msgctxt "#32398"
+msgid "Resolving Canceled"
+msgstr "Oplossen geannuleerd"
+
+msgctxt "#32399"
+msgid "Error with Debrid Pack"
+msgstr "Fout met Debrid Pack"
+
+msgctxt "#32400"
+msgid "Sources Canceled"
+msgstr "Bronnen geannuleerd"
+
+msgctxt "#32401"
+msgid "No stream available"
+msgstr "Geen stream beschikbaar"
+
+msgctxt "#32403"
+msgid "[B]Download[/B]"
+msgstr "[B]Downloaden[/B]"
+
+msgctxt "#32404"
+msgid "[COLOR %s]Time Elapsed:[/COLOR][COLOR %s]  %s seconds[/COLOR]"
+msgstr "[COLOR %s]Tijd Verstreken:[/COLOR][COLOR %s]  %s seconden[/COLOR]"
+
+msgctxt "#32406"
+msgid "[COLOR %s]Remaining Providers:[/COLOR][COLOR %s] %s[/COLOR]"
+msgstr "[COLOR %s]Overgebleven Bronnen:[/COLOR][COLOR %s] %s[/COLOR]"
+
+msgctxt "#32407"
+msgid "[COLOR %s]Unfiltered Total:[/COLOR][COLOR %s]  %s[/COLOR]"
+msgstr "[COLOR %s]Ongefilterd totaal:[/COLOR][COLOR %s]  %s[/COLOR]"
+
+msgctxt "#32417"
+msgid "Trakt Popular Lists"
+msgstr "Trakt populaire lijsten"
+
+msgctxt "#32418"
+msgid "Trakt Trending Lists"
+msgstr "Trakt Trending lijsten"
+
+msgctxt "#32419"
+msgid "Search Trakt Lists"
+msgstr "Zoek Trakt lijsten"
+
+msgctxt "#32420"
+msgid "In Theaters"
+msgstr "In de Bioscoop"
+
+msgctxt "#32421"
+msgid "In Theaters (IMDb)"
+msgstr "In de Bioscoop (IMDb)"
+
+msgctxt "#32422"
+msgid "Now Playing"
+msgstr "Nu aan het afspelen"
+
+msgctxt "#32423"
+msgid "Now Playing (TMDb)"
+msgstr "Nu aan het afspelen (TMDb)"
+
+msgctxt "#32424"
+msgid "Anticipated"
+msgstr "Verwacht"
+
+msgctxt "#32425"
+msgid "Anticipated (Trakt)"
+msgstr "Verwacht (Trakt)"
+
+msgctxt "#32426"
+msgid "Upcoming"
+msgstr "Aanstaande"
+
+msgctxt "#32427"
+msgid "Upcoming (TMDb)"
+msgstr "Aanstaande (TMDb)"
+
+msgctxt "#32428"
+msgid "Most Popular"
+msgstr "Meest populair"
+
+msgctxt "#32429"
+msgid "Most Popular (IMDb)"
+msgstr "Meest populair (IMDb)"
+
+msgctxt "#32430"
+msgid "Popular"
+msgstr "Populair"
+
+msgctxt "#32431"
+msgid "Popular (TMDb)"
+msgstr "Populair (TMDb)"
+
+msgctxt "#32433"
+msgid "Popular (Trakt)"
+msgstr "Populair (Trakt)"
+
+msgctxt "#32434"
+msgid "Box Office"
+msgstr "Theaterkassa"
+
+msgctxt "#32435"
+msgid "Box Office (IMDb)"
+msgstr "Theaterkassa (IMDb)"
+
+msgctxt "#32436"
+msgid "Box Office (TMDb)"
+msgstr "Theaterkassa (TMDb)"
+
+msgctxt "#32437"
+msgid "Box Office (Trakt)"
+msgstr "Theaterkassa (Trakt)"
+
+msgctxt "#32438"
+msgid "Most Voted"
+msgstr "Meest gestemd"
+
+msgctxt "#32439"
+msgid "Most Voted (IMDb)"
+msgstr "Meest gestemd (IMDb)"
+
+msgctxt "#32440"
+msgid "Top Rated"
+msgstr "Hoogst gewaardeerd"
+
+msgctxt "#32441"
+msgid "Top Rated (TMDb)"
+msgstr "Hoogst gewaardeerd TMDb)"
+
+msgctxt "#32442"
+msgid "Trending"
+msgstr "Trending"
+
+msgctxt "#32443"
+msgid "Trending (Trakt)"
+msgstr "Trending (Trakt)"
+
+msgctxt "#32444"
+msgid "Recommended"
+msgstr "Aanbevolen"
+
+msgctxt "#32445"
+msgid "Recommended (Trakt)"
+msgstr "Aanbevolen (Trakt)"
+
+msgctxt "#32446"
+msgid "Featured"
+msgstr "Aanbevolen"
+
+msgctxt "#32447"
+msgid "Featured (IMDb)"
+msgstr "Aanbevolen (IMDb)"
+
+msgctxt "#32448"
+msgid "Highly Rated"
+msgstr "Hoog gewaardeerd"
+
+msgctxt "#32449"
+msgid "Highly Rated (IMDb)"
+msgstr "Hoog gewaardeerd (IMDb)"
+
+msgctxt "#32450"
+msgid "Calendar (TVMaze)"
+msgstr "Kalender (TVMaze)"
+
+msgctxt "#32451"
+msgid "Academy Award Winners"
+msgstr "Academy Award Winners"
+
+msgctxt "#32452"
+msgid "Academy Award (IMDb)"
+msgstr "Academy Award Winners (IMDb)"
+
+msgctxt "#32453"
+msgid "Oscar Nominees"
+msgstr "Oscar genomineerden"
+
+msgctxt "#32454"
+msgid "Oscar Nominees (IMDb)"
+msgstr "Oscar genomineerden (IMDb)"
+
+msgctxt "#32455"
+msgid "Genres"
+msgstr "Genres"
+
+msgctxt "#32456"
+msgid "Genres (IMDb)"
+msgstr "Genres (IMDb)"
+
+msgctxt "#32457"
+msgid "Year"
+msgstr "Jaar"
+
+msgctxt "#32458"
+msgid "Year (IMDb)"
+msgstr "Jaar (IMDb)"
+
+msgctxt "#32459"
+msgid "People"
+msgstr "Mensen"
+
+msgctxt "#32460"
+msgid "People (IMDb)"
+msgstr "Mensen (IMDb)"
+
+msgctxt "#32461"
+msgid "Languages"
+msgstr "Talen"
+
+msgctxt "#32462"
+msgid "Languages (IMDb)"
+msgstr "Talen (IMDb)"
+
+msgctxt "#32463"
+msgid "Certificates"
+msgstr "Certificaten"
+
+msgctxt "#32464"
+msgid "Certificates (IMDb)"
+msgstr "Certificaten (IMDb)"
+
+msgctxt "#32465"
+msgid "Airing Today"
+msgstr "Vandaag uitgezonden"
+
+msgctxt "#32466"
+msgid "Airing Today (IMDb)"
+msgstr "Vandaag uitgezonden (IMDb)"
+
+msgctxt "#32467"
+msgid "Airing Today (TMDb)"
+msgstr "Vandaag uitgezonden (TMDb)"
+
+msgctxt "#32468"
+msgid "Networks (TMDb)"
+msgstr "Netwerken (TMDb)"
+
+msgctxt "#32469"
+msgid "Networks"
+msgstr "Netwerken"
+
+msgctxt "#32470"
+msgid "Networks (TVMaze)"
+msgstr "Netwerken (TVMaze)"
+
+msgctxt "#32471"
+msgid "On TV"
+msgstr "Op tv"
+
+msgctxt "#32472"
+msgid "On TV (TMDb)"
+msgstr "Op tv (TMDb)"
+
+msgctxt "#32473"
+msgid "Returning TV Shows"
+msgstr "Terugkerende Series"
+
+msgctxt "#32474"
+msgid "Returning TV Shows (IMDb)"
+msgstr "Terugkerende Series (IMDb)"
+
+msgctxt "#32475"
+msgid "New TV Shows"
+msgstr "Nieuwe Series"
+
+msgctxt "#32476"
+msgid "New TV Shows (IMDb)"
+msgstr "Nieuwe Series (IMDb)"
+
+msgctxt "#32477"
+msgid "New Movies"
+msgstr "Nieuwe films"
+
+msgctxt "#32478"
+msgid "New Movies (IMDb)"
+msgstr "Nieuwe films (IMDb)"
+
+msgctxt "#32479"
+msgid "New Movies (Trakt)"
+msgstr "Nieuwe Films (Trakt)"
+
+msgctxt "#32480"
+msgid "New Episodes"
+msgstr "Nieuwe afleveringen"
+
+msgctxt "#32481"
+msgid "New Episodes (TVMaze)"
+msgstr "Nieuwe afleveringen (TVMaze)"
+
+msgctxt "#32482"
+msgid "New Episodes (Trakt)"
+msgstr "Nieuwe afleveringen (Trakt)"
+
+msgctxt "#32483"
+msgid "Recently aired"
+msgstr "Onlangs uitgezonden"
+
+msgctxt "#32484"
+msgid "Recently aired (TVMaze)"
+msgstr "Onlangs uitgezonden (TVMaze)"
+
+msgctxt "#32485"
+msgid "Year (TMDb)"
+msgstr "Jaar (TMDb)"
+
+msgctxt "#32486"
+msgid "Genres (TMDb)"
+msgstr "Genres (TMDb)"
+
+msgctxt "#32487"
+msgid "Certificates (TMDb)"
+msgstr "Certificaten (TMDb)"
+
+msgctxt "#32488"
+msgid "Optional"
+msgstr "Optioneel"
+
+msgctxt "#32489"
+msgid "[B]Account:[/B] %s"
+msgstr "[B]Rekening:[/B] %s"
+
+msgctxt "#32490"
+msgid "[B]Monthly Limit:[/B] %s GB"
+msgstr "[B]Maandelijkse limiet:[/B] %s GB"
+
+msgctxt "#32491"
+msgid "[B]Current Month:[/B]"
+msgstr "[B]Deze maand:[/B]"
+
+msgctxt "#32492"
+msgid "[B]Days Remaining:[/B] %s"
+msgstr "[B]Resterende dagen:[/B] %s"
+
+msgctxt "#32493"
+msgid "[B]Data Used:[/B] %s"
+msgstr "[B]Gebruikte gegevens:[/B] %s"
+
+msgctxt "#32494"
+msgid "[B]Data Remaining:[/B] %s"
+msgstr "[B]Resterende gegevens:[/B] %s"
+
+msgctxt "#32495"
+msgid "[B]Current Subscription:[/B]"
+msgstr "[B]Huidig abonnement:[/B]"
+
+msgctxt "#32496"
+msgid "[B]Resets On:[/B] %s"
+msgstr "[B]Reset Aan:[/B] %s"
+
+msgctxt "#32497"
+msgid "[B]Renewal Needed On:[/B] %s"
+msgstr "[B]Verlenging nodig op:[/B] %s"
+
+msgctxt "#32501"
+msgid "Start from beginning"
+msgstr "Start vanaf het begin"
+
+msgctxt "#32502"
+msgid "Resume from %s"
+msgstr "Doorgaan vanaf %s"
+
+msgctxt "#32503"
+msgid "Resume"
+msgstr "Doorgaan"
+
+msgctxt "#32506"
+msgid "[B]Umbrella Global Context[/B] Settings"
+msgstr "[B]Global context van Umbrella[/B] Instellingen"
+
+msgctxt "#32510"
+msgid "[B]Cache Functions[/B]"
+msgstr "[B]Cache functies[/B]"
+
+msgctxt "#32511"
+msgid "An account already exists."
+msgstr "Deze account bestaat al."
+
+msgctxt "#32512"
+msgid "Do you want to reset?"
+msgstr "Wilt u een reset uitvoeren?"
+
+msgctxt "#32513"
+msgid "1) Visit : [COLOR %s]%s[/COLOR]"
+msgstr "1) Bezoek : [COLOR %s]%s[/COLOR]"
+
+msgctxt "#32514"
+msgid "2) When prompted enter : [COLOR %s]%s[/COLOR]"
+msgstr "2) Wanneer gevraagd, vul in : [COLOR %s]%s[/COLOR]"
+
+msgctxt "#32515"
+msgid "Trakt Manager"
+msgstr "Trakt Beheer"
+
+msgctxt "#32516"
+msgid "Add Collection"
+msgstr "Toevoegen Collectie"
+
+msgctxt "#32517"
+msgid "Remove Collection"
+msgstr "Verwijderen Collectie"
+
+msgctxt "#32518"
+msgid "Add Watchlist"
+msgstr "Kijklijst toevoegen"
+
+msgctxt "#32519"
+msgid "Remove Watchlist"
+msgstr "Kijklijst verwijderen"
+
+msgctxt "#32520"
+msgid "Add new List"
+msgstr "Nieuwe lijst toevoegen"
+
+msgctxt "#32521"
+msgid "Add to [B]%s[/B]"
+msgstr "Toevoegen aan [B]%s[/B]"
+
+msgctxt "#32522"
+msgid "Remove from [B]%s[/B]"
+msgstr "Verwijderen van [B]%s[/B]"
+
+msgctxt "#32523"
+msgid "[B]Logging Tools[/B]"
+msgstr "[B]Hulpmiddelen voor logboekregistratie[/B]"
+
+msgctxt "#32524"
+msgid "[B]Umbrella - View Log File[/B]"
+msgstr "[B]Umbrella - Logbestand bekijken[/B]"
+
+msgctxt "#32525"
+msgid "[B]Umbrella - Clear Log File[/B]"
+msgstr "[B]Umbrella - Logbestand wissen[/B]"
+
+msgctxt "#32527"
+msgid "[B]Umbrella - Upload log file to hastebin[/B]"
+msgstr "[B]Umbrella - Upload logbestand naar hastebin[/BB]"
+
+msgctxt "#32528"
+msgid "[B]My Accounts - View Log File[/B]"
+msgstr "[B]Mijn accounts - Logbestand bekijken[/B]"
+
+msgctxt "#32529"
+msgid "[B]My Accounts - Show Changelog[/B]"
+msgstr "[B]Mijn accounts - Changelog weergeven[/B]"
+
+msgctxt "#32530"
+msgid ""
+msgstr ""
+
+msgctxt "#32531"
+msgid ""
+msgstr ""
+
+msgctxt "#32532"
+msgid "[B]View Kodi Log File[/B]"
+msgstr "[B]Kod -i logbestand bekijken[/B]"
+
+msgctxt "#32535"
+msgid "Play Random"
+msgstr "Speel willekeurige af"
+
+msgctxt "#32536"
+msgid "Playing"
+msgstr "Nu aan het afspelen"
+
+msgctxt "#32537"
+msgid "Nothing found to play"
+msgstr "Niets gevonden om af te spelen"
+
+msgctxt "#32541"
+msgid "Library"
+msgstr "Bibliotheek"
+
+msgctxt "#32542"
+msgid "folders will be imported to library if they are added to media sources."
+msgstr "Mappen worden geïmporteerd naar de bibliotheek als ze worden toegevoegd aan mediabronnen."
+
+msgctxt "#32543"
+msgid "Movies"
+msgstr "Films"
+
+msgctxt "#32544"
+msgid "TV"
+msgstr "Series"
+
+msgctxt "#32545"
+msgid "Auto Update Service"
+msgstr "Automatische updates"
+
+msgctxt "#32546"
+msgid "Show service notifications during update"
+msgstr "Servicemeldingen weergeven tijdens update"
+
+msgctxt "#32547"
+msgid "Update library after adding content"
+msgstr "Update bibliotheek na het toevoegen van inhoud"
+
+msgctxt "#32548"
+msgid "Avoid creating duplicate content"
+msgstr "Vermijd het maken van dubbele inhoud"
+
+msgctxt "#32549"
+msgid "Check movie before adding it"
+msgstr "Controleer de film voordat u deze toevoegt"
+
+msgctxt "#32550"
+msgid "Check first episode of season before adding it"
+msgstr "Controleer de eerste aflevering van het seizoen voordat u deze toevoegt"
+
+msgctxt "#32551"
+msgid "Add to Library"
+msgstr "Toevoegen aan bibliotheek"
+
+msgctxt "#32552"
+msgid "Checking library..."
+msgstr "Bibliotheek controleren ..."
+
+msgctxt "#32553"
+msgid "Updating TV Shows In Local Library..."
+msgstr "Series in de lokale bibliotheek bijwerken ..."
+
+msgctxt "#32554"
+msgid "Adding to Library..."
+msgstr "Toevoegen aan bibliotheek ..."
+
+msgctxt "#32555"
+msgid "Are you sure?"
+msgstr "Weet je het zeker?"
+
+msgctxt "#32556"
+msgid "[B]UMBRELLA[/B] : Library"
+msgstr "[B]UMBRELLA[/B]: Bibliotheek"
+
+msgctxt "#32557"
+msgid "[B]LIBRARY[/B] : Settings"
+msgstr "[B]BIBLIOTHEEK[/B]: instellingen"
+
+msgctxt "#32558"
+msgid "[B]UMBRELLA[/B] : Update library..."
+msgstr "[B]UMBRELLA[/B]: Update bibliotheek ..."
+
+msgctxt "#32559"
+msgid "[B]UMBRELLA[/B] : Movie folder..."
+msgstr "[B]UMBRELLA[/B]: Film map ..."
+
+msgctxt "#32560"
+msgid "[B]UMBRELLA[/B] : TV folder..."
+msgstr "[B]UMBRELLA[/B]: Serie  map ..."
+
+msgctxt "#32561"
+msgid "[B]TRAKT[/B] : Import Collection..."
+msgstr "[B]TRAKT[/B]: Collectie van films importeren ..."
+
+msgctxt "#32562"
+msgid "[B]TRAKT[/B] : Import Watchlist..."
+msgstr "[B]TRAKT[/B]: Kijklijst van films importeren ..."
+
+msgctxt "#32563"
+msgid "[B]TRAKT[/B] : Import TV Collection..."
+msgstr "[B]TRAKT[/B]: Collectie van series importeren ..."
+
+msgctxt "#32564"
+msgid "[B]TRAKT[/B] : Import TV Watchlist..."
+msgstr "[B]TRAKT[/B]: Kijklijst van series importeren ..."
+
+msgctxt "#32565"
+msgid "Include episodes with unknown air dates"
+msgstr "Voeg afleveringen toe met onbekende uitzenddatums"
+
+msgctxt "#32570"
+msgid "Show unaired seasons/episodes"
+msgstr "Niet uitgezonden seizoenen/afleveringen weergeven"
+
+msgctxt "#32571"
+msgid "Hide movies in cinema"
+msgstr "Verberg films in de bioscoop"
+
+msgctxt "#32572"
+msgid "Trakt Progress Show unaired episodes"
+msgstr "Trakt Progress Show niet uitgezonden afleveringen"
+
+msgctxt "#32573"
+msgid "Trakt Upcoming Progress prepend date"
+msgstr "Trakt aanstaande voortgangsdatum "
+
+msgctxt "#32584"
+msgid "Sort order for Trakt Watched Progress"
+msgstr "Sorteervolgorde voor Trakt Bekeken Progress"
+
+msgctxt "#32585"
+msgid "Recently aired"
+msgstr "Onlangs uitgezonden"
+
+msgctxt "#32586"
+msgid "Recently watched"
+msgstr "Onlangs bekeken"
+
+msgctxt "#32588"
+msgid "Debrid(Hoster) Source Color"
+msgstr "Debrid (Hoster) bronkleur"
+
+msgctxt "#32589"
+msgid "[COLOR blue]Blue[/COLOR]"
+msgstr "[COLOR blue]█ Blauw[/COLOR]"
+
+msgctxt "#32590"
+msgid "[COLOR red]Red[/COLOR]"
+msgstr "[COLOR red]█ Rood[/COLOR]"
+
+msgctxt "#32591"
+msgid "[COLOR yellow]Yellow[/COLOR]"
+msgstr "[COLOR yellow]█ Geel[/COLOR]"
+
+msgctxt "#32592"
+msgid "[COLOR deeppink]Deep Pink[/COLOR]"
+msgstr "[COLOR deeppink]█ Donker roze[/COLOR]"
+
+msgctxt "#32593"
+msgid "[COLOR cyan]Cyan[/COLOR]"
+msgstr "[COLOR cyan]█ cyaan[/COLOR]"
+
+msgctxt "#32594"
+msgid "[COLOR lawngreen]Lawn Green[/COLOR]"
+msgstr "[COLOR lawngreen]█ Gazon groen[/COLOR]"
+
+msgctxt "#32595"
+msgid "[COLOR gold]Gold[/COLOR]"
+msgstr "[COLOR gold]█ Goud[/COLOR]"
+
+msgctxt "#32596"
+msgid "[COLOR magenta]Magenta[/COLOR]"
+msgstr "[COLOR magenta]█ Magenta[/COLOR]"
+
+msgctxt "#32597"
+msgid "[COLOR yellowgreen]Yellow Green[/COLOR]"
+msgstr "[COLOR yellowgreen]█ Geel groen[/COLOR]"
+
+msgctxt "#32598"
+msgid "[COLOR nocolor]No Color[/COLOR]"
+msgstr "[COLOR nocolor]█ Geen kleur[/COLOR]"
+
+msgctxt "#32599"
+msgid "Getting genre information from Trakt"
+msgstr "Genre informatie ophalen van Trakt"
+
+msgctxt "#32600"
+msgid "Preparing sources"
+msgstr "Bronnen voorbereiden"
+
+msgctxt "#32603"
+msgid "[COLOR %s][I]New search...[/I][/COLOR]"
+msgstr "[COLOR %s][I]Nieuwe zoekopdracht...[/I][/COLOR]"
+
+msgctxt "#32604"
+msgid "[B]UMBRELLA[/B] : Clear search history..."
+msgstr "[B]UMBRELLA[/B] : Verwijder zoekgeschiedenis..."
+
+msgctxt "#32605"
+msgid "Click to clear search history"
+msgstr "Klik om de zoekgeschiedenis te wissen"
+
+msgctxt "#32608"
+msgid "Unaired Season/Episode Color"
+msgstr "Niet Uitgezonden seizoen/aflevering kleur"
+
+msgctxt "#32609"
+msgid "[B]My Accounts[/B] Settings"
+msgstr "[B]Mijn accounts[/B] Instellingen"
+
+msgctxt "#32610"
+msgid "Clear [COLOR yellow]All [/COLOR]Cache..."
+msgstr "Verwijder [COLOR yellow]Alle [/COLOR]Cache..."
+
+msgctxt "#32611"
+msgid "Clear [COLOR yellow]Providers [/COLOR]Cache..."
+msgstr "Verwijder [COLOR yellow]Aanbieders [/COLOR]Cache..."
+
+msgctxt "#32612"
+msgid "Clear [COLOR yellow]Metadata [/COLOR]Cache..."
+msgstr "Verwijder [COLOR yellow]Metagegevens [/COLOR]Cache..."
+
+msgctxt "#32613"
+msgid "Clear [COLOR yellow]Cache [/COLOR]..."
+msgstr "Verwijder [COLOR yellow]Cache [/COLOR]..."
+
+msgctxt "#32614"
+msgid "Clear [COLOR yellow]Search[/COLOR] Cache..."
+msgstr "Verwijder [COLOR yellow]Zoeken[/COLOR] Cache..."
+
+msgctxt "#32615"
+msgid "Clear [COLOR yellow]Bookmarks[/COLOR] Cache..."
+msgstr "Verwijder [COLOR yellow]Bladwijzers[/COLOR] Cache..."
+
+msgctxt "#32616"
+msgid "Debugging"
+msgstr "Debuggen"
+
+msgctxt "#32618"
+msgid "kodi.Log"
+msgstr "kodi.Log"
+
+msgctxt "#32619"
+msgid "umbrella.log"
+msgstr "umbrella.log"
+
+msgctxt "#32620"
+msgid "Clear [COLOR yellow]Metadata[/COLOR] and [COLOR yellow]Cache[/COLOR]."
+msgstr "Wis [COLOR yellow]Metadata[/COLOR] en [COLOR yellow]Cache[/COLOR]."
+
+msgctxt "#32621"
+msgid "Navigation"
+msgstr "Navigatie"
+
+msgctxt "#32622"
+msgid "Main Menu"
+msgstr "Hoofdmenu"
+
+msgctxt "#32630"
+msgid "Show Season 0 in Browse Seasons"
+msgstr "Laat seizoen 0 zien in Bladeren in seizoenen"
+
+msgctxt "#32631"
+msgid "Documentaries"
+msgstr "Documentaires"
+
+msgctxt "#32634"
+msgid "Cached Torrent Source Color"
+msgstr "Gecachte Torrent bronkleur"
+
+msgctxt "#32635"
+msgid "UnCached Torrent Source Color"
+msgstr "Uncached Torrent bronkleur"
+
+msgctxt "#32636"
+msgid "Secondary(info) Line Color"
+msgstr "Secundaire (info) lijnkleur"
+
+msgctxt "#32637"
+msgid "Secondary Line Content Type"
+msgstr "Inhoudstype secundaire regel"
+
+msgctxt "#32638"
+msgid "Minimum Seeders"
+msgstr "Minimale zaaimachines"
+
+msgctxt "#32639"
+msgid "View Uncached Torrents"
+msgstr "Bekijk niet gecachete torrents"
+
+msgctxt "#32642"
+msgid "Provider filters"
+msgstr "Provider filters"
+
+msgctxt "#32643"
+msgid "[B]UMBRELLA[/B]: Settings"
+msgstr "[B]UMBRELLA[/B]: instellingen"
+
+msgctxt "#32644"
+msgid "Trakt Bookmarks"
+msgstr "Trakt bladwijzers"
+
+msgctxt "#32645"
+msgid "Auto Trakt Collections Syncing"
+msgstr "Auto Trakt Collecties synchroniseren"
+
+msgctxt "#32646"
+msgid "Sync on Kodi Start"
+msgstr "Synchronisatie als Kodi Start"
+
+msgctxt "#32647"
+msgid "Schedule Updates Every - Hour/s"
+msgstr "Updates plannen om elke uur/uren"
+
+msgctxt "#32648"
+msgid "0 Value Disables Scheduling"
+msgstr "0 Waarde Schakelt planning uit"
+
+msgctxt "#32649"
+msgid "Include Special Episodes (Season 0)"
+msgstr "Inclusief speciale afleveringen (seizoen 0)"
+
+msgctxt "#32651"
+msgid "[B]Umbrella Scrapers[/B] Settings"
+msgstr "[B]Umbrella Scrapers[/B] instellingen"
+
+msgctxt "#32652"
+msgid "Title Already Exists in Library"
+msgstr "Titel bestaat al in bibliotheek"
+
+msgctxt "#32654"
+msgid "Pre-emptive Termination"
+msgstr "Preventieve beëindiging"
+
+msgctxt "#32655"
+msgid "Pre-emptive Limit"
+msgstr "Preventief limiet"
+
+msgctxt "#32656"
+msgid "Autoplay SD Quality only"
+msgstr "Alleen SD kwaliteit automatisch afspelen"
+
+msgctxt "#32657"
+msgid "Auto Resume"
+msgstr "Auto hervatten"
+
+msgctxt "#32658"
+msgid "Your Online List is Empty!"
+msgstr "Uw Online lijst is leeg!"
+
+msgctxt "#32659"
+msgid "Min. Pre-emptive Res."
+msgstr "Min. Preventief onderzoek."
+
+msgctxt "#32660"
+msgid "Local Resume Point Saved..."
+msgstr "Lokaal hervattingspunt opgeslagen..."
+
+msgctxt "#32661"
+msgid "Importing Trakt Collection..."
+msgstr "Trakt Collectie importeren..."
+
+msgctxt "#32662"
+msgid "Importing Trakt Watchlist..."
+msgstr "Trakt kijklijst importeren..."
+
+msgctxt "#32663"
+msgid "Importing Trakt User List..."
+msgstr "Trakt gebruikerslijst importeren..."
+
+msgctxt "#32664"
+msgid "Importing Trakt Liked List..."
+msgstr "Trakt Liked lijst importeren..."
+
+msgctxt "#32665"
+msgid "Check Host for Valid URL"
+msgstr "Controleer host op geldige URL"
+
+msgctxt "#32666"
+msgid "[COLOR skyblue]Sky Blue[/COLOR]"
+msgstr "[COLOR skyblue]Hemelsblauw[/COLOR]"
+
+msgctxt "#32667"
+msgid "[COLOR lime]Lime[/COLOR]"
+msgstr "[COLOR lime]Lime[/COLOR]"
+
+msgctxt "#32668"
+msgid "[COLOR limegreen]Lime Green[/COLOR]"
+msgstr "[COLOR limegreen]Limoen groen[/COLOR]"
+
+msgctxt "#32669"
+msgid "[COLOR deepskyblue]Deep Sky Blue[/COLOR]"
+msgstr "[COLOR deepskyblue]Diep hemelsblauw[/COLOR]"
+
+msgctxt "#32670"
+msgid "[COLOR white]White[/COLOR]"
+msgstr "[COLOR white]Wit[/COLOR]"
+
+msgctxt "#32671"
+msgid "[COLOR whitesmoke]White Smoke[/COLOR]"
+msgstr "[COLOR whitesmoke]Witte rook[/COLOR]"
+
+msgctxt "#32672"
+msgid "[B]TRAKT[/B] : Import Movie User List..."
+msgstr "[B]TRAKT[/B] : Gebruikerslijst met Films importeren..."
+
+msgctxt "#32673"
+msgid "[B]TRAKT[/B] : Import Movie Liked List..."
+msgstr "[B]TRAKT[/B] : Liked Lijst met films importeren..."
+
+msgctxt "#32674"
+msgid "[B]TRAKT[/B] : Import TV User List..."
+msgstr "[B]TRAKT[/B] : Gebruikerslijst met Series importeren..."
+
+msgctxt "#32675"
+msgid "[B]TRAKT[/B] : Import TV Liked List..."
+msgstr "[B]TRAKT[/B] : Liked Lijst met Series importeren..."
+
+msgctxt "#32676"
+msgid "[B]UMBRELLA[/B] : Clean library..."
+msgstr "[B]UMBRELLA[/B] : Bibliotheek opschonen..."
+
+msgctxt "#32677"
+msgid "Add folders to Kodi Sources Now..."
+msgstr "Voeg nu mappen toe aan Kodi Sources..."
+
+msgctxt "#32678"
+msgid "Updated TV Show title"
+msgstr "Titel van Serie bijgewerkt"
+
+msgctxt "#32679"
+msgid "Importing TMDb Watchlist..."
+msgstr "TMDb kijklijst importeren..."
+
+msgctxt "#32680"
+msgid "Importing TMDb Favorites..."
+msgstr "TMDb favorieten importeren..."
+
+msgctxt "#32681"
+msgid "Importing TMDb Userlist..."
+msgstr "TMDb gebruikerslijst importeren..."
+
+msgctxt "#32682"
+msgid "IMDb Watchlist"
+msgstr "IMDb kijklijst"
+
+msgctxt "#32683"
+msgid "Trakt Watchlist"
+msgstr "Trakt kijklijst"
+
+msgctxt "#32684"
+msgid "Store resolved items in cloud"
+msgstr "Opgeloste items opslaan in de cloud"
+
+msgctxt "#33005"
+msgid "Enable startup notice"
+msgstr "Opstartmelding inschakelen"
+
+msgctxt "#33017"
+msgid "New value = [B]%s[/B]: Successfully changed."
+msgstr "Nieuwe waarde = [B]%s[/B]: succesvol gewijzigd."
+
+msgctxt "#33018"
+msgid "[B]Reuse Langauage Invoker[/B] is currently set to [B]%s[/B].\n\nDo you wish to change this setting to [B]%s[/B]?"
+msgstr "[B]Herbruikbare taalinvoker[/B] is momenteel ingesteld op [B]%s[/B].\n\nWil je deze instelling wijzigen naar [B]%s[/B]?"
+
+msgctxt "#33019"
+msgid "Enabling this setting may cause instability issues.\nTest at your own free will.\nContinue?"
+msgstr "Het inschakelen van deze instelling kan instabiliteit veroorzaken.\nGebruik deze instelling op eigen risico.\nDoorgaan?"
+
+msgctxt "#33020"
+msgid "Umbrella will reload your profile to refresh the addon.xml"
+msgstr "Umbrella laadt je profiel opnieuw om de addon.xml te vernieuwen"
+
+msgctxt "#33021"
+msgid "Write failed"
+msgstr "Schrijven mislukt"
+
+msgctxt "#33022"
+msgid "Error setting correct value."
+msgstr "Fout bij het instellen van de juiste waarde."
+
+msgctxt "#33023"
+msgid "[B]Reuse Language Invoker[/B] SETTING/XML mismatch"
+msgstr "[B]Taalaanroeper opnieuw gebruiken[/B] INSTELLING/XML komt niet overeen"
+
+msgctxt "#33034"
+msgid "No Debrid Account setup, account is required!"
+msgstr "Geen Debrid account ingesteld, account is vereist!"
+
+msgctxt "#33040"
+msgid "Description"
+msgstr "Omschrijving"
+
+msgctxt "#33041"
+msgid "Searches"
+msgstr "Zoekopdrachten"
+
+msgctxt "#33042"
+msgid "Search Movies..."
+msgstr "Films zoeken..."
+
+msgctxt "#33043"
+msgid "Search Shows..."
+msgstr "Series zoeken..."
+
+msgctxt "#33044"
+msgid "Search Movies By Actor..."
+msgstr "Zoek films op acteur..."
+
+msgctxt "#33045"
+msgid "Search Shows By Actor..."
+msgstr "Zoek Series op acteur..."
+
+msgctxt "#33046"
+msgid "Discover Movies"
+msgstr "Films ontdekken"
+
+msgctxt "#33047"
+msgid "Discover TV Shows"
+msgstr "Series Ontdekken"
+
+msgctxt "#33048"
+msgid "Local Content"
+msgstr "Lokale inhoud"
+
+msgctxt "#33049"
+msgid "Nothing Was Found"
+msgstr "Er is niets gevonden"
+
+msgctxt "#33050"
+msgid "Notifications"
+msgstr "Meldingen"
+
+msgctxt "#33051"
+msgid "Server Notifications"
+msgstr "Server meldingen"
+
+msgctxt "#33052"
+msgid "General Notifications"
+msgstr "Algemene meldingen"
+
+msgctxt "#33053"
+msgid "%s has been hidden from your %s"
+msgstr "%s is verborgen voor je %s"
+
+msgctxt "#33486"
+msgid "Close"
+msgstr "Sluiten"
+
+msgctxt "#33564"
+msgid "Default"
+msgstr "Standaard"
+
+msgctxt "#33573"
+msgid "Add Show to your [COLOR %s][B]Watchlist[/B][/COLOR]"
+msgstr "Voeg serie toe aan je [COLOR %s][B]kijklijst[/B][/COLOR]"
+
+msgctxt "#33574"
+msgid "Remove Show from your [COLOR %s][B]Watchlist[/B][/COLOR]"
+msgstr "Verwijder de serie van je [COLOR %s][B]kijklijst[/B][/COLOR]"
+
+msgctxt "#33575"
+msgid "Add item to your [COLOR %s][B]Collection[/B][/COLOR]"
+msgstr "Voeg item toe aan je [COLOR %s][B]Collectie[/B][/COLOR]"
+
+msgctxt "#33576"
+msgid "Remove item from your [COLOR %s][B]Collection[/B][/COLOR]"
+msgstr "Verwijder item uit je [COLOR %s][B]Collectie[/B][/COLOR]"
+
+msgctxt "#33577"
+msgid "Add item to your [COLOR %s][B]Watchlist[/B][/COLOR]"
+msgstr "Voeg item toe aan je  [COLOR %s][B]kijklijst[/B][/COLOR]"
+
+msgctxt "#33578"
+msgid "Remove item from your [COLOR %s][B]Watchlist[/B][/COLOR]"
+msgstr "Verwijder item uit je [COLOR %s][B]kijklijst[/B][/COLOR]"
+
+msgctxt "#33579"
+msgid "Add item to a new list"
+msgstr "Item toevoegen aan een nieuwe lijst"
+
+msgctxt "#33580"
+msgid "Add item to your [COLOR %s][B]%s[/B][/COLOR] list"
+msgstr "Voeg item toe aan je [COLOR %s][B]%s[/B][/COLOR] lijst"
+
+msgctxt "#33581"
+msgid "Remove item from your [COLOR %s][B]%s[/B][/COLOR] list"
+msgstr "Verwijder item uit je [COLOR %s][B]%s[/B][/COLOR] lijst"
+
+msgctxt "#33582"
+msgid "Item Added To Trakt"
+msgstr "Item toegevoegd aan Trakt"
+
+msgctxt "#33583"
+msgid "Item Removed From Trakt"
+msgstr "Item verwijderd uit Trakt"
+
+msgctxt "#33584"
+msgid "Trakt List Addition Failed"
+msgstr "Toevoeging van Trakt lijst mislukt"
+
+msgctxt "#33585"
+msgid "Download Manager"
+msgstr "Download Manager"
+
+msgctxt "#33586"
+msgid "Error"
+msgstr "Fout"
+
+msgctxt "#33587"
+msgid "Install Umbrella Global Context menu Addon..."
+msgstr "Installeer Umbrella Global Context menu addon..."
+
+msgctxt "#33588"
+msgid "Enable Umbrella Global Context menu"
+msgstr "Umbrella Global contextmenu inschakelen"
+
+msgctxt "#33649"
+msgid "Ascending"
+msgstr "Oplopend"
+
+msgctxt "#33650"
+msgid "Descending"
+msgstr "Aflopend"
+
+msgctxt "#33651"
+msgid "Mark As [COLOR %s][B]Watched[/B][/COLOR] Item"
+msgstr "Markeer als [COLOR %s][B]Bekeken[/B][/COLOR] Item"
+
+msgctxt "#33652"
+msgid "Mark As [COLOR %s][B]Unwatched[/B][/COLOR] Item"
+msgstr "Markeer als [COLOR %s][B]niet-bekeken[/B][/COLOR] Item"
+
+msgctxt "#33653"
+msgid "[COLOR %s][B]Rate[/B][/COLOR] Item"
+msgstr "[COLOR %s][B]Beoordeel[/B][/COLOR] Item"
+
+msgctxt "#33654"
+msgid "[COLOR %s][B]Unrate[/B][/COLOR] Item"
+msgstr "[COLOR %s][B]Niet Beoordeeld[/B][/COLOR] Item"
+
+msgctxt "#33655"
+msgid "Mark the item as [COLOR red][B]Watched[/B][/COLOR]"
+msgstr "Markeer het item als [COLOR red][B]Bekeken[/B][/COLOR]"
+
+msgctxt "#33656"
+msgid "Mark the item as [COLOR red][B]Unwatched[/B][/COLOR]"
+msgstr "Markeer het item als [COLOR red][B]niet-bekeken[/B][/COLOR]"
+
+msgctxt "#33657"
+msgid "Provide a rating for the item"
+msgstr "Geef een beoordeling voor het item"
+
+msgctxt "#33658"
+msgid "Remove the rating from the item"
+msgstr "De beoordeling van het item verwijderen"
+
+msgctxt "#33659"
+msgid "This action requires the Trakt addon to be installed."
+msgstr "Voor deze actie moet de Trakt addon zijn geïnstalleerd."
+
+msgctxt "#33660"
+msgid "IMDb Charts"
+msgstr "IMDb Charts"
+
+msgctxt "#33661"
+msgid "Trakt List Addition Succeeded"
+msgstr "Toevoeging van Trakt lijst gelukt"
+
+msgctxt "#33674"
+msgid "Trakt Throttling Applied, Sleeping for %s seconds"
+msgstr "Trakt Throttling toegepast, slaapstand voor %s seconden"
+
+msgctxt "#33675"
+msgid "Locked User Account - contact Trakt support"
+msgstr "Vergrendeld gebruikersaccount - neem contact op met Trakt ondersteuning"
+
+msgctxt "#33676"
+msgid "Temporary Trakt Server Problems"
+msgstr "Tijdelijke Trakt serverproblemen"
+
+msgctxt "#33677"
+msgid "Re-Authenticate Trakt Access"
+msgstr "Verifieer Trakt toegang opnieuw"
+
+msgctxt "#33678"
+msgid "Sorting Filters"
+msgstr "Sorteer filters"
+
+msgctxt "#33679"
+msgid "Sorting Order"
+msgstr "Sorteer volgorde"
+
+msgctxt "#33786"
+msgid "No Trakt Result"
+msgstr "Geen Trakt resultaat"
+
+msgctxt "#33787"
+msgid "Trakt Rate Limit Reached"
+msgstr "Trakt Beoordeel Limiet bereikt"
+
+msgctxt "#33890"
+msgid "Season Count"
+msgstr "Seizoen Telling"
+
+msgctxt "#33891"
+msgid "Unwatched Count"
+msgstr "Niet-bekeken telling"
+
+msgctxt "#33942"
+msgid "The Umbrella library path does not appear in the Kodi file sources and automatic library updates are therefore not possible. Please manually add the library path from Umbrella's settings to the Kodi file sources. If the path in the settings were not changed, Umbrella will use a directory in the addon profile to store library data."
+msgstr "Het Umbrella bibliotheekpad verschijnt niet in de Kodi bestandsbronnen en automatische bibliotheekupdates zijn daarom niet mogelijk. Voeg handmatig het bibliotheekpad van de instellingen van Umbrella toe aan de Kodi bestandsbronnen. Als het pad in de instellingen niet is gewijzigd, gebruikt Umbrella een map in het addon profiel om bibliotheekgegevens op te slaan."
+
+msgctxt "#35017"
+msgid "Air Information"
+msgstr "Uitzending informatie"
+
+msgctxt "#35018"
+msgid "Air Label Zone"
+msgstr "Air-labelzone"
+
+msgctxt "#35019"
+msgid "Air Label Location"
+msgstr "Locatie Uitzending label"
+
+msgctxt "#35020"
+msgid "Air Label Format"
+msgstr "Uitzending label formaat"
+
+msgctxt "#35021"
+msgid "Air Label Bold"
+msgstr "Uitzending label Vet"
+
+msgctxt "#35022"
+msgid "Native"
+msgstr "Oorspronkelijk"
+
+msgctxt "#35023"
+msgid "UTC"
+msgstr "UTC"
+
+msgctxt "#35024"
+msgid "Before Title"
+msgstr "Voor titel"
+
+msgctxt "#35025"
+msgid "After Title"
+msgstr "Na titel"
+
+msgctxt "#35026"
+msgid "Before Plot"
+msgstr "Voor plot"
+
+msgctxt "#35027"
+msgid "After Plot"
+msgstr "Na plot"
+
+msgctxt "#35028"
+msgid "Day"
+msgstr "Dag"
+
+msgctxt "#35029"
+msgid "Time"
+msgstr "Tijd"
+
+msgctxt "#35030"
+msgid "Day and Time"
+msgstr "Dag en tijd"
+
+msgctxt "#35031"
+msgid "Air Label Day"
+msgstr "Uitzending label dag"
+
+msgctxt "#35032"
+msgid "[B]Airs[/B]:"
+msgstr "[B]Uitzendingen[/B]:"
+
+msgctxt "#35048"
+msgid "Air Label Time"
+msgstr "Uitzending label tijd"
+
+msgctxt "#35049"
+msgid "Full"
+msgstr "vol"
+
+msgctxt "#35050"
+msgid "Abbreviated"
+msgstr "Afgekort"
+
+msgctxt "#35051"
+msgid "24-Hour"
+msgstr "24 uur"
+
+msgctxt "#35052"
+msgid "12-Hour"
+msgstr "12 uur"
+
+msgctxt "#35053"
+msgid "Period"
+msgstr "Periode"
+
+msgctxt "#35054"
+msgid "IMDb list sorting"
+msgstr "IMDb lijst sorteren"
+
+msgctxt "#35055"
+msgid "My Movies and list sort options"
+msgstr "Mijn films en lijstsorteeropties"
+
+msgctxt "#35056"
+msgid "My TVShows and list sort options"
+msgstr "Mijn series en lijstsorteeropties"
+
+msgctxt "#35057"
+msgid "[B]Trakt Management Tools[/B]"
+msgstr "[B]Trakt beheer tools[/B]"
+
+msgctxt "#35058"
+msgid "[COLOR %s][B]Hidden Progress Manager[/B][/COLOR]"
+msgstr "[COLOR %s][B]Verborgen voortgangs manager[/B][/COLOR]"
+
+msgctxt "#35059"
+msgid "[COLOR %s][B]Unininished Progress Manager - Movies[/B][/COLOR]"
+msgstr "[COLOR %s][B]onvoltooid voortgangs manager - Films[/B][/COLOR]"
+
+msgctxt "#35060"
+msgid "[COLOR %s][B]Unfinished Progress Manager - Episodes[/B][/COLOR]"
+msgstr "[COLOR %s][B]onvoltooid voortgangs manager - Afleveringen[/B][/COLOR]"
+
+msgctxt "#35061"
+msgid "[COLOR %s][B]Watchlist Manager - Movies[/B][/COLOR]"
+msgstr "[COLOR %s][B]Kijklijst manager - Films[/B][/COLOR]"
+
+msgctxt "#35062"
+msgid "[COLOR %s][B]Watchlist Manager - Shows[/B][/COLOR]"
+msgstr "[COLOR %s][B]Kijklijst manager - Series[/B][/COLOR]"
+
+msgctxt "#35063"
+msgid "[COLOR %s][B]Collection Manager - Movies[/B][/COLOR]"
+msgstr "[COLOR %s][B]Collectie manager - Films[/B][/COLOR]"
+
+msgctxt "#35064"
+msgid "[COLOR %s][B]Collection Manager - Shows[/B][/COLOR]"
+msgstr "[COLOR %s][B]Collectie manager - Series[/B][/COLOR]"
+
+msgctxt "#35065"
+msgid "[COLOR %s][B]Liked List Manager[/B][/COLOR]"
+msgstr "[COLOR %s][B]Liked lijst manager[/B][/COLOR]"
+
+msgctxt "#35066"
+msgid "[COLOR %s][B]Force Trakt Sync to local database[/B][/COLOR]"
+msgstr "[COLOR %s][B]Forceer Trakt Sync naar lokale database[/B][/COLOR]"
+
+msgctxt "#35187"
+msgid "Rating"
+msgstr "Beoordeling"
+
+msgctxt "#35188"
+msgid "Votes"
+msgstr "Stemmen"
+
+msgctxt "#35189"
+msgid "Favourites Sorting"
+msgstr "Favorieten sorteren"
+
+msgctxt "#35190"
+msgid "Movie Sorting"
+msgstr "Film sorteren"
+
+msgctxt "#35191"
+msgid "Show Sorting"
+msgstr "Serie sorteren"
+
+msgctxt "#35192"
+msgid "Collections Sorting"
+msgstr "Collecties sorteren"
+
+msgctxt "#35193"
+msgid "Short Sorting"
+msgstr "Kort sorteren"
+
+msgctxt "#35194"
+msgid "Date Order"
+msgstr "Datum orderen"
+
+msgctxt "#35195"
+msgid "Ignore Articles"
+msgstr "Negeer artikelen"
+
+msgctxt "#35196"
+msgid "Failed To Add To Local Library"
+msgstr "Toevoegen aan lokale bibliotheek mislukt"
+
+msgctxt "#35308"
+msgid "Finish Watching"
+msgstr "Klaar met kijken"
+
+msgctxt "#35391"
+msgid "Date Premiered"
+msgstr "Datum première"
+
+msgctxt "#35392"
+msgid "Date Added"
+msgstr "Datum toegevoegd"
+
+msgctxt "#35393"
+msgid "Date Watched"
+msgstr "Datum bekeken"
+
+msgctxt "#35485"
+msgid "Note"
+msgstr "Opmerking"
+
+msgctxt "#35492"
+msgid "Direct Progress Scraping"
+msgstr "Directe voortgang scraping"
+
+msgctxt "#35493"
+msgid "Update Library"
+msgstr "Bibliotheek bijwerken"
+
+msgctxt "#35494"
+msgid "The stream cannot be found in the library. This can be caused by corrupted or deleted files, or if files or folders are renamed in the library location."
+msgstr "De stream kan niet worden gevonden in de bibliotheek. Dit kan worden veroorzaakt door beschadigde of verwijderde bestanden of door het hernoemen van bestanden of mappen in de bibliotheeklocatie."
+
+msgctxt "#35495"
+msgid "Add %s To Library"
+msgstr "Toevoegen %s aan de bibliotheek"
+
+msgctxt "#35500"
+msgid "Watch"
+msgstr "Kijken"
+
+msgctxt "#35501"
+msgid "Rate"
+msgstr "Beoordeel"
+
+msgctxt "#35502"
+msgid "%s Marked As Watched On Trakt"
+msgstr "%s Gemarkeerd als bekeken op Trakt"
+
+msgctxt "#35503"
+msgid "%s Marked As Unwatched On Trakt"
+msgstr "%s Gemarkeerd als niet bekeken op Trakt"
+
+msgctxt "#35504"
+msgid "%s Failed to Mark As Watched On Trakt"
+msgstr "%s Kan niet markeren als bekeken op Trakt"
+
+msgctxt "#35505"
+msgid "%s Failed to Mark As Unwatched On Trakt"
+msgstr "%s Kan niet markeren als niet-bekeken op Trakt"
+
+msgctxt "#35506"
+msgid "Movie Information"
+msgstr "Film informatie"
+
+msgctxt "#35507"
+msgid "Show Information"
+msgstr "Serie informatie"
+
+msgctxt "#35508"
+msgid "Season Information"
+msgstr "Seizoens informatie"
+
+msgctxt "#35509"
+msgid "Episode Information"
+msgstr "Aflevering informatie"
+
+msgctxt "#35510"
+msgid "Marked As Watched"
+msgstr "Gemarkeerd als bekeken"
+
+msgctxt "#35511"
+msgid "Marked As Unwatched"
+msgstr "Gemarkeerd als niet-bekeken"
+
+msgctxt "#35512"
+msgid "Mark"
+msgstr "Markeer"
+
+msgctxt "#35513"
+msgid "Marked"
+msgstr "Gemarkeerd"
+
+msgctxt "#35514"
+msgid "Scrape"
+msgstr "Scrape"
+
+msgctxt "#35515"
+msgid "Playlist"
+msgstr "afspeellijst"
+
+msgctxt "#35516"
+msgid "Clear Playlist"
+msgstr "Wis afspeellijst"
+
+msgctxt "#35517"
+msgid "Show Playlist"
+msgstr "Serie afspeellijst"
+
+msgctxt "#35518"
+msgid "Remove From Playlist"
+msgstr "Verwijderen uit afspeellijst"
+
+msgctxt "#35519"
+msgid "Added To Playlist"
+msgstr "Toegevoegd aan afspeellijst"
+
+msgctxt "#35520"
+msgid "Removed From Playlist"
+msgstr "Verwijderd uit afspeellijst"
+
+msgctxt "#35521"
+msgid "Playlist Cleared"
+msgstr "Afspeellijst gewist"
+
+msgctxt "#35522"
+msgid "Playlist Manager"
+msgstr "Afspeellijst beheer"
+
+msgctxt "#35523"
+msgid "A new version of Umbrella is available from the repository. Please consider updating to v%s"
+msgstr "Een nieuwe versie van Umbrella is beschikbaar in de repository. Overweeg om te updaten naar v%s"
+
+msgctxt "#35524"
+msgid "Notify Me About Available Updates"
+msgstr "Houd mij op de hoogte van beschikbare updates"
+
+msgctxt "#35526"
+msgid "Movie theatrical unreleased color"
+msgstr "Film theatraal onuitgebrachte kleur"
+
+msgctxt "#35527"
+msgid "Enable Notification Sound"
+msgstr "Meldingsgeluid inschakelen"
+
+msgctxt "#35528"
+msgid "Log Level"
+msgstr "Log niveau"
+
+msgctxt "#35529"
+msgid "Normal"
+msgstr "Normaal"
+
+msgctxt "#35530"
+msgid "Debug(Extra info)"
+msgstr "Debuggen (Extra info)"
+
+msgctxt "#35531"
+msgid "Clear both Cache and Metacache?"
+msgstr "Zowel cache als metacache wissen?"
+
+msgctxt "#35532"
+msgid "Cache and Metacache successfully cleared!"
+msgstr "Cache en Metacache succesvol gewist!"
+
+msgctxt "#35547"
+msgid "Force"
+msgstr "Forceren"
+
+msgctxt "#35572"
+msgid "Progress Sorting"
+msgstr "Voortgang sorteren"
+
+msgctxt "#35573"
+msgid "Calendar Sorting"
+msgstr "Kalender sorteren"
+
+msgctxt "#35574"
+msgid "Watchlist Sorting"
+msgstr "Kijklijst sorteren"
+
+msgctxt "#40005"
+msgid "Priority"
+msgstr "Prioriteit"
+
+msgctxt "#40006"
+msgid "username"
+msgstr "Gebruikersnaam"
+
+msgctxt "#40007"
+msgid "[B]Restart Transfer?: %s[/B]"
+msgstr "[B]Overdracht opnieuw starten?: %s[/B]"
+
+msgctxt "#40008"
+msgid "[B]Restart Transfer[/B]"
+msgstr "[B]Overdracht opnieuw starten[/B]"
+
+msgctxt "#40009"
+msgid "Revoke Authorization Success"
+msgstr "Autorisatie intrekken gelukt"
+
+msgctxt "#40010"
+msgid "AllDebrid succesfuly authorized"
+msgstr "AllDebrid succesvol geautoriseerd"
+
+msgctxt "#40011"
+msgid "Downloading %s GB @ %s mbps from %s peers, %s %% completed"
+msgstr "Downloaden %s GB @ %s mbps van %s peers, %s %% voltooid"
+
+msgctxt "#40012"
+msgid "%s seeders"
+msgstr "%s seeders"
+
+msgctxt "#40013"
+msgid "Converting MAGNET..."
+msgstr "MAGNET Converteren..."
+
+msgctxt "#40014"
+msgid "Progress Dialog Canceled"
+msgstr "Dialoogvenster voortgang geannuleerd"
+
+msgctxt "#40015"
+msgid "Uploading at %s MB/s, %s%% of %s GB completed"
+msgstr "Uploaden bij %s MB/s, %s%% of %s GB voltooid"
+
+msgctxt "#40016"
+msgid "Downloading at %s MB/s from %s peers, %s%% of %sGB completed"
+msgstr "Downloaden op %s MB/s van %s peers, %s%% of %sGB voltooid"
+
+msgctxt "#40017"
+msgid "Saving Torrent to the %s Cloud"
+msgstr "Torrent opslaan in de %s Cloud"
+
+msgctxt "#40018"
+msgid "Umbrella: Cloud Transfer"
+msgstr "Umbrella: Cloud overdracht"
+
+msgctxt "#40019"
+msgid "Authentication with Real-Debrid has failed, please try again"
+msgstr "Authenticatie met Real-Debrid is mislukt, probeer het opnieuw"
+
+msgctxt "#40020"
+msgid "Authentication with Premiumize.me has failed, please try again"
+msgstr "Authenticatie met Premiumize.me is mislukt, probeer het opnieuw"
+
+msgctxt "#40021"
+msgid "Authentication with AllDebrid has failed, please try again"
+msgstr "Authenticatie met AllDebrid is mislukt, probeer het opnieuw"
+
+msgctxt "#40022"
+msgid "File Name Format"
+msgstr "Formaat bestandsnaam"
+
+msgctxt "#40023"
+msgid "Title (year) or Title S01E01"
+msgstr "Titel (jaar) of Titel S01E01"
+
+msgctxt "#40024"
+msgid "torrent file name"
+msgstr "torrent bestandsnaam"
+
+msgctxt "#40025"
+msgid "Still Watching default action"
+msgstr "Standaardactie nog steeds aan het kijken"
+
+msgctxt "#40026"
+msgid "Number of episodes till Still Watching?"
+msgstr "Aantal afleveringen tot Nog steeds aan het kijken?"
+
+msgctxt "#40027"
+msgid "Continuous Episode Playback Settings"
+msgstr "Instellingen voor continu afspelen van afleveringen"
+
+msgctxt "#40028"
+msgid "Enable PlayNext popup"
+msgstr "Popup PlayNext inschakelen"
+
+msgctxt "#40029"
+msgid "PlayNext Notification time"
+msgstr "PlayNext Meldingstijd"
+
+msgctxt "#40030"
+msgid "Auto Playlist Creation"
+msgstr "Automatisch afspeellijst maken"
+
+msgctxt "#40031"
+msgid "Auto Episode Resume"
+msgstr "Automatische aflevering hervatten"
+
+msgctxt "#40032"
+msgid "Force Episode Resume on Continue Watching Items"
+msgstr "Aflevering hervatten forceren om door te gaan met het bekijken van items"
+
+msgctxt "#40033"
+msgid "Menu Icon type"
+msgstr "Type menu icon"
+
+msgctxt "#40034"
+msgid "Add Meta Provider Labels..ex. (IMDb)"
+msgstr "Meta provider labels toevoegen..ex. (IMDb)"
+
+msgctxt "#40035"
+msgid "[B]Email:[/B] %s"
+msgstr "[B]Email:[/B] %s"
+
+msgctxt "#40036"
+msgid "[B]Username:[/B] %s"
+msgstr "[B]gebruikersnaam:[/B] %s"
+
+msgctxt "#40037"
+msgid "[B]Status:[/B] %s"
+msgstr "[B]Toestand:[/B] %s"
+
+msgctxt "#40038"
+msgid "[B]Fidelity Points:[/B] %s"
+msgstr "[B]Fidelity-punten:[/B] %s"
+
+msgctxt "#40039"
+msgid "Highlight Color"
+msgstr "Markeer kleur"
+
+msgctxt "#40040"
+msgid "[B]Customer ID:[/B] %s"
+msgstr "[B]Klanten ID:[/B] %s"
+
+msgctxt "#40041"
+msgid "[B]Expires:[/B] %s"
+msgstr "[B]Verloopt:[/B] %s"
+
+msgctxt "#40042"
+msgid "[B]Days Remaining:[/B] %s"
+msgstr "[B]Resterende dagen:[/B] %s"
+
+msgctxt "#40043"
+msgid "[B]Points Used:[/B] %.f"
+msgstr "[B]Punten gebruikt:[/B] %.f"
+
+msgctxt "#40044"
+msgid "[B]Space Used:[/B] %.2f"
+msgstr "[B]Gebruikte ruimte:[/B] %.2f"
+
+msgctxt "#40045"
+msgid "[B]Fair Use (Percentage Used):[/B] %s"
+msgstr "[B]Redelijk gebruik (gebruikspercentage):[/B] %s"
+
+msgctxt "#40046"
+msgid "folder"
+msgstr "map"
+
+msgctxt "#40047"
+msgid "file"
+msgstr "Bestand"
+
+msgctxt "#40048"
+msgid "[B]Download File[/B]"
+msgstr "[B]Download bestand[/B]"
+
+msgctxt "#40049"
+msgid "[B]Rename %s[/B]"
+msgstr "[B]Hernoemen %s[/B]"
+
+msgctxt "#40050"
+msgid "[B]Delete %s[/B]"
+msgstr "[B]Verwijderen %s[/B]"
+
+msgctxt "#40051"
+msgid "[B]Clear Finished Transfers[/B]"
+msgstr "[B]Voltooide overdrachten wissen[/B]"
+
+msgctxt "#40052"
+msgid "Preminumize.me succesfuly authorized"
+msgstr "Preminumize.me succesvol geautoriseerd"
+
+msgctxt "#40053"
+msgid "AllDebrid Torrent Settings"
+msgstr "Alle Debrid Torrent instellingen"
+
+msgctxt "#40054"
+msgid "Premiumize.me Auth"
+msgstr "Premiumize.me authenticatie"
+
+msgctxt "#40055"
+msgid "Real-Debrid Auth"
+msgstr "Real-Debrid authenticatie"
+
+msgctxt "#40056"
+msgid "AllDebrid Auth"
+msgstr "AllDebrid authenticatie"
+
+msgctxt "#40057"
+msgid "Premiumize.me"
+msgstr "Premiumize.me"
+
+msgctxt "#40058"
+msgid "Real-Debrid"
+msgstr "Real-Debrid"
+
+msgctxt "#40059"
+msgid "AllDebrid"
+msgstr "AllDebrid"
+
+msgctxt "#40060"
+msgid "Enable Premium Services Menu"
+msgstr "Menu Premium Services inschakelen"
+
+msgctxt "#40061"
+msgid "Enable Youtube Menu"
+msgstr "YouTube menu inschakelen"
+
+msgctxt "#40062"
+msgid "Trakt Username"
+msgstr "Trakt gebruikersnaam"
+
+msgctxt "#40063"
+msgid "Months to Rollback for Hide in Cinema"
+msgstr "Maanden om terug te draaien voor verbergen in de Bioscoop "
+
+msgctxt "#40064"
+msgid "Enable Christmas Collections"
+msgstr "Kerst collecties inschakelen"
+
+msgctxt "#40065"
+msgid "PlayNext default action"
+msgstr "Standaard actie PlayNext"
+
+msgctxt "#40066"
+msgid "[B]Plan:[/B] %s"
+msgstr "[B]Plan:[/B] %s"
+
+msgctxt "#40067"
+msgid "Clear Providers Cache After Changing Scraper Provider"
+msgstr "Cache van providers wissen na wijziging van Scraper provider"
+
+msgctxt "#40068"
+msgid "Enable Anime Menu"
+msgstr "Anime menu inschakelen"
+
+msgctxt "#40069"
+msgid "Enable Originals (ex. Netflix)"
+msgstr "Originals inschakelen (bijv. Netflix)"
+
+msgctxt "#40070"
+msgid "Originals"
+msgstr "Originelen"
+
+msgctxt "#40071"
+msgid "Originals (TVMaze)"
+msgstr "Originelen (TVMaze)"
+
+msgctxt "#40072"
+msgid "Watched Progress"
+msgstr "Voortgang bekeken"
+
+msgctxt "#40073"
+msgid "Calendar"
+msgstr "Kalender"
+
+msgctxt "#40074"
+msgid "Select Menu type to hide from"
+msgstr "Selecteer Menutype om voor te verbergen"
+
+msgctxt "#40075"
+msgid "[COLOR %s][B]Hide[/B][/COLOR] %s"
+msgstr "[COLOR %s][B]Verbergen[/B][/COLOR] %s"
+
+msgctxt "#40076"
+msgid "[COLOR %s][B]Scrobble Reset[/B][/COLOR] Item"
+msgstr "[COLOR %s][B]Scrobble Reset[/B][/COLOR] Item"
+
+msgctxt "#40077"
+msgid "Originals (TMDb)"
+msgstr "Originelen (TMDb)"
+
+msgctxt "#40078"
+msgid "Clear [COLOR yellow]Icon and Fanart [/COLOR]..."
+msgstr "Verwijder [COLOR yellow]Icon en Fanart[/COLOR]..."
+
+msgctxt "#40079"
+msgid "Icon and Fanart Successfully Cleared!"
+msgstr "Icoon en fanart succesvol gewist"
+
+msgctxt "#40080"
+msgid "Trakt Tokens are out of sync and have been revoked. Please re-authorize Trakt in My Accounts module and reboot."
+msgstr "Trakt tokens lopen niet synchroon en zijn ingetrokken.  Autoriseer Trakt opnieuw in de module Mijn accounts en start opnieuw op."
+
+msgctxt "#40081"
+msgid "Prioritize Dolby-Vision above HDR"
+msgstr "Prioriteer Dolby-Vision boven HDR"
+
+msgctxt "#40082"
+msgid "[COLOR black]Black[/COLOR]"
+msgstr "[COLOR black]Zwart[/COLOR]"
+
+msgctxt "#40083"
+msgid "Show List Owner"
+msgstr "Toon lijst eigenaar"
+
+msgctxt "#40084"
+msgid "MDBList Top Lists"
+msgstr "MDBL lijst toplijsten"
+
+msgctxt "#40085"
+msgid "MDBList API Key"
+msgstr "MDBList API sleutel"
+
+msgctxt "#40086"
+msgid "Paginate MDBList"
+msgstr "Paginate MDBList"
+
+msgctxt "#40087"
+msgid "MDBList User Lists"
+msgstr "MDBList gebruikerslijsten"
+
+msgctxt "#40088"
+msgid "MDBList Search Lists"
+msgstr "MDBList zoeklijsten"
+
+msgctxt "#40089"
+msgid "MDBList - Top Lists"
+msgstr "MDBList - Toplijsten"
+
+msgctxt "#40090"
+msgid "MBDList - User Lists"
+msgstr "MBDList - Gebruikerslijsten"
+
+msgctxt "#40091"
+msgid "PlayNext Background Color"
+msgstr "PlayNext achtergrondkleur"
+
+msgctxt "#40092"
+msgid "Pre-emptive Termination (Movie)"
+msgstr "Preventieve beëindiging (film)"
+
+msgctxt "#40093"
+msgid "Pre-emptive Limit (Movie)"
+msgstr "Preventieve limiet (film)"
+
+msgctxt "#40094"
+msgid "Min. Pre-emptive Res.(Movie)"
+msgstr "Min.  Preventief onderzoek (film)"
+
+msgctxt "#40095"
+msgid "Pre-emptive Termination (TV Shows)"
+msgstr "Preventieve beëindiging (Series)"
+
+msgctxt "#40096"
+msgid "Pre-emptive Limit (TV Shows)"
+msgstr "Preventieve limiet (Series)"
+
+msgctxt "#40097"
+msgid "Min. Pre-emptive Res. (TV Shows)"
+msgstr "Min.  Preventief onderzoek. (Series)"
+
+msgctxt "#40098"
+msgid "Next Episode in"
+msgstr "Volgende aflevering in"
+
+msgctxt "#40099"
+msgid "Watch Now"
+msgstr "Kijk nu"
+
+msgctxt "#40100"
+msgid "Hide"
+msgstr "Verbergen"
+
+msgctxt "#40101"
+msgid "Show Close/Hide Button"
+msgstr "Knop Sluiten/Verbergen tonen"
+
+msgctxt "#40102"
+msgid "Use Skin Theme for PlayNext"
+msgstr "Skinthema gebruiken voor PlayNext"
+
+msgctxt "#40103"
+msgid "Trakt Client ID"
+msgstr "Trakt Client ID"
+
+msgctxt "#40104"
+msgid "Trakt Client Secret"
+msgstr "Trakt Cliënt geheim"
+
+msgctxt "#40105"
+msgid "Trakt API Key"
+msgstr "Trakt API sleutel"
+
+msgctxt "#40106"
+msgid "Use Custom Trakt API Keys"
+msgstr "Aangepaste Trakt API sleutels gebruiken"
+
+msgctxt "#40107"
+msgid "Trakt Authorized Successfully"
+msgstr "Trakt succesvol geautoriseerd"
+
+msgctxt "#40108"
+msgid "Trakt Authorization Error"
+msgstr "Trakt autorisatiefout"
+
+msgctxt "#40109"
+msgid "Trakt Authorization Revoked"
+msgstr "Trakt autorisatie ingetrokken"
+
+msgctxt "#40110"
+msgid "Revoke Authorization"
+msgstr "Autorisatie intrekken"
+
+msgctxt "#40111"
+msgid "%s %s hours %s minutes"
+msgstr "%s %s uur %s minuten"
+
+msgctxt "#40112"
+msgid "[B]Timezone:[/B] %s"
+msgstr "[B]Tijdzone:[/B] %s"
+
+msgctxt "#40113"
+msgid "[B]Joined:[/B] %s"
+msgstr "[B]lid geworden:[/B] %s"
+
+msgctxt "#40114"
+msgid "[B]Private:[/B] %s"
+msgstr "[B]Privé:[/B] %s"
+
+msgctxt "#40115"
+msgid "[B]VIP Status:[/B] %s"
+msgstr "[B]VIP status:[/B] %s"
+
+msgctxt "#40116"
+msgid "[B]Ratings Given:[/B] %s"
+msgstr "[B]Gegeven beoordelingen:[/B] %s"
+
+msgctxt "#40117"
+msgid "[B]Movies:[/B] [B]%s[/B] Collected, [B]%s[/B] Watched for [B]%s[/B]"
+msgstr "[B]Films:[/B] [B]%s[/B] Collectie, [B]%s[/B] Gekeken voor [B]%s[/B]"
+
+msgctxt "#40118"
+msgid "[B]Shows:[/B] [B]%s[/B] Collected, [B]%s[/B] Watched"
+msgstr "[B]Shows:[/B] [B]%s[/B] Collectie, [B]%s[/B] Bekeken"
+
+msgctxt "#40119"
+msgid "[B]Episodes:[/B] [B]%s[/B] Watched for [B]%s[/B]"
+msgstr "[B]Afleveringen:[/B] [B]%s[/B] Gekeken voor [B]%s[/B]"
+
+msgctxt "#40120"
+msgid "Account Expiry Notification"
+msgstr "Melding verlopen account"
+
+msgctxt "#40121"
+msgid "Authorization"
+msgstr "Autorisatie"
+
+msgctxt "#40122"
+msgid "Launch Umbrella on Kodi Start"
+msgstr "Start Umbrella op Kodi Start"
+
+msgctxt "#40123"
+msgid "[B]SETTINGS[/B] : Trakt"
+msgstr "[B]INSTELLINGEN[/B] : Trakt"
+
+msgctxt "#40124"
+msgid "[B]SETTINGS[/B] : Meta Accounts"
+msgstr "[B]INSTELLINGEN[/B] : Meta accounts"
+
+msgctxt "#40125"
+msgid "Get API Key"
+msgstr "API sleutel ophalen"
+
+msgctxt "#40126"
+msgid "Clear API Key"
+msgstr "API sleutel wissen"
+
+msgctxt "#40127"
+msgid "Error retrieving Furk Account Info"
+msgstr "Fout bij ophalen van Furk accountgegevens"
+
+msgctxt "#40128"
+msgid "Account Found for Furk but not Premium."
+msgstr "Account gevonden voor Furk maar niet Premium."
+
+msgctxt "#40129"
+msgid "[B]Furk Username:[/B] %s"
+msgstr "[B]Furk gebruikersnaam:[/B] %s"
+
+msgctxt "#40130"
+msgid "[B]Furk API Key:[/B] %s"
+msgstr "[B]Furk API  sleutel:[/B] %s"
+
+msgctxt "#40131"
+msgid "Prioritize AV1 to top"
+msgstr "Prioriteit geven aan AV1 naar boven"
+
+msgctxt "#40132"
+msgid "Remove AV1"
+msgstr "Verwijder AV1"
+
+msgctxt "#40133"
+msgid "Premiumize Authorization Revoked"
+msgstr "Premiumize autorisatie ingetrokken"
+
+msgctxt "#40134"
+msgid ""
+msgstr ""
+
+msgctxt "#40135"
+msgid "Do not show removed duplicates popup"
+msgstr "Pop-up voor verwijderde duplicaten niet weergeven"
+
+msgctxt "#40136"
+msgid "Sort Episodes Descending (Default Ascending)"
+msgstr "Afleveringen sorteren aflopend (standaard oplopend)"
+
+msgctxt "#40137"
+msgid "Sorting and Filters"
+msgstr "Sorteren en filteren"
+
+msgctxt "#40138"
+msgid "Remove AVC"
+msgstr "Verwijder AVC"
+
+msgctxt "#40139"
+msgid "Remove DIVX"
+msgstr "Verwijder DIVX"
+
+msgctxt "#40140"
+msgid "Remove MP4"
+msgstr "Verwijder MP4"
+
+msgctxt "#40141"
+msgid "Remove MPEG"
+msgstr "Verwijder MPEG"
+
+msgctxt "#40142"
+msgid "Remove WMV"
+msgstr "Verwijder WMV"
+
+msgctxt "#40143"
+msgid "Source Sorting Options"
+msgstr "Opties voor het sorteren van bronnen"
+
+msgctxt "#40144"
+msgid "Source Filtering Options"
+msgstr "Bronfilter opties"
+
+msgctxt "#40145"
+msgid "Source Filtering (Video)"
+msgstr "Bronfiltering (video)"
+
+msgctxt "#40146"
+msgid "Source Filtering (Audio Codec)"
+msgstr "Bronfiltering (Audiocodec)"
+
+msgctxt "#40147"
+msgid "Source Filtering (Audio Channel)"
+msgstr "Bronfiltering (Audiokanaal)"
+
+msgctxt "#40148"
+msgid "Remove Dolby Digital"
+msgstr "Verwijder Dolby Digital"
+
+msgctxt "#40149"
+msgid "Remove Dolby Digital Plus"
+msgstr "Verwijder Dolby Digital Plus"
+
+msgctxt "#40150"
+msgid "Remove DTS"
+msgstr "Verwijder DTS"
+
+msgctxt "#40151"
+msgid "Remove DTS-HD"
+msgstr "Verwijder DTS-HD"
+
+msgctxt "#40152"
+msgid "Remove DTS-HDMA"
+msgstr "Verwijder DTS-HDMA"
+
+msgctxt "#40153"
+msgid "Remove DTS-X"
+msgstr "Verwijder DTS-X"
+
+msgctxt "#40154"
+msgid "Remove MP3"
+msgstr "Verwijder MP3"
+
+msgctxt "#40155"
+msgid "Remove Dolby Atmos"
+msgstr "Verwijder Dolby Atmos"
+
+msgctxt "#40156"
+msgid "Remove OPUS"
+msgstr "Verwijder OPUS"
+
+msgctxt "#40157"
+msgid "Remove 2 Channel"
+msgstr "Verwijder 2 kanalen"
+
+msgctxt "#40158"
+msgid "Remove 6 Channel"
+msgstr "Verwijder 6 kanalen"
+
+msgctxt "#40159"
+msgid "Remove 7 Channel"
+msgstr "Verwijder 7 kanalen"
+
+msgctxt "#40160"
+msgid "Remove 8 Channel"
+msgstr "Verwijder 8 kanalen"
+
+msgctxt "#40161"
+msgid "Remove Dolby TrueHD"
+msgstr "Verwijder Dolby TrueHD"
+
+msgctxt "#40162"
+msgid "[B]SETTINGS:[/B] Sorting and Filters"
+msgstr "[B]INSTELLINGEN:[/B] Sorteren en Filters"
+
+msgctxt "#40163"
+msgid "Shortcuts"
+msgstr "Snelkoppelingen"
+
+msgctxt "#40164"
+msgid "Select from different icon packages to use in the addon."
+msgstr "Kies uit verschillende pictogrampakketten om in de addon te gebruiken."
+
+msgctxt "#40165"
+msgid "FANART.TV"
+msgstr "FANART.TV"
+
+msgctxt "#40166"
+msgid "TMDb"
+msgstr "TMDb"
+
+msgctxt "#40168"
+msgid "Fanart API"
+msgstr "Fanart API"
+
+msgctxt "#40167"
+msgid "TMDb API"
+msgstr "TMDb API"
+
+msgctxt "#40169"
+msgid "TMDb Username"
+msgstr "TMDb gebruikersnaam"
+
+msgctxt "#40170"
+msgid "TMDb Password"
+msgstr "TMDb wachtwoord"
+
+msgctxt "#40171"
+msgid "IMDb Username"
+msgstr "IMDb gebruikersnaam"
+
+msgctxt "#40172"
+msgid "MDBList"
+msgstr "MDBList"
+
+msgctxt "#40173"
+msgid "session_id"
+msgstr "session_id"
+
+msgctxt "#40174"
+msgid "With this setting enabled, Source Select settings will be overridden for episodes and set to Auto Select"
+msgstr "Als deze instelling is ingeschakeld, worden de instellingen voor Bronselectie genegeerd voor afleveringen en ingesteld op Auto Select"
+
+msgctxt "#40175"
+msgid "4K"
+msgstr "4K"
+
+msgctxt "#40176"
+msgid "1080p"
+msgstr "1080p"
+
+msgctxt "#40177"
+msgid "720p"
+msgstr "720p"
+
+msgctxt "#40178"
+msgid "480p(SD)"
+msgstr "480p (SD)"
+
+msgctxt "#40179"
+msgid "Turn reuselanguageinvoker Off"
+msgstr "Schakel reuselanguageinvoker uit"
+
+msgctxt "#40180"
+msgid "Turn reuselanguageinvoker On"
+msgstr "Schakel reuselanguageinvoker in"
+
+msgctxt "#40181"
+msgid "Turn 'reuselanguageinvoker' on within addon."
+msgstr "Schakel 'reuselanguageinvoker' in binnen de add-on."
+
+msgctxt "#40182"
+msgid "Turn 'reuselanguageinvoker' off within addon."
+msgstr "Schakel 'reuselanguageinvoker' uit binnen de add-on."
+
+msgctxt "#40183"
+msgid "General settings category for settings that effect multiple things throughout the addon and general settings for the addon."
+msgstr "Categorie algemene instellingen voor instellingen die van invloed zijn op meerdere dingen in de addon en algemene instellingen voor de addon."
+
+msgctxt "#40184"
+msgid "Navigation settings category for turning on and off different features and areas of the addon like sections on main menus and within tv and movie sections."
+msgstr "Categorie navigatie instellingen voor het in- en uitschakelen van verschillende functies en delen van de addon, zoals secties in hoofdmenu's en binnen tv- en film secties."
+
+msgctxt "#40185"
+msgid "TV Show settings category for settings related to television shows. Includes Playnext and TV Show list options."
+msgstr "Categorie serie instellingen voor instellingen met betrekking tot televisieprogramma's.  Inclusief Playnext en serie lijst opties."
+
+msgctxt "#40186"
+msgid "Playback settings category for settings related to video playback."
+msgstr "Categorie Afspeelinstellingen voor instellingen met betrekking tot het afspelen van video."
+
+msgctxt "#40187"
+msgid "Sorting and Filtering settings category for settings related to sources and sorting and filtering results from sources."
+msgstr "Sorteer en filterinstellingencategorie voor instellingen met betrekking tot bronnen en sorteer en filterresultaten van bronnen."
+
+msgctxt "#40188"
+msgid "Source settings category for settings related to sources and how results for sources are presented."
+msgstr "Categorie broninstellingen voor instellingen met betrekking tot bronnen en hoe resultaten voor bronnen worden gepresenteerd."
+
+msgctxt "#40189"
+msgid "Trakt settings category for Trakt authorization and settings exclusive to Trakt."
+msgstr "Trakt instellingencategorie voor Trakt autorisatie en instellingen exclusief voor Trakt."
+
+msgctxt "#40190"
+msgid "Account settings category for Account setups and authorizations. Includes Real Debrid, All Debrid, Premiumize, Easy News, Furk, and File Pursuit."
+msgstr "Categorie accountinstellingen voor accountinstellingen en autorisaties.  Inclusief Real Debrid, All Debrid, Premiumize, Easy News, Furk en File Pursuit."
+
+msgctxt "#40191"
+msgid "Meta Account settings category for Meta Account setups and authorizations. Includes TMDb, MDBList, Fanart, and IMDb."
+msgstr "Meta Account instellingen categorie voor Meta Account instellingen en autorisaties.  Omvat TMDb, MDBList, Fanart en IMDb."
+
+msgctxt "#40192"
+msgid "Library settings category for personal library setup and organization."
+msgstr "Categorie met bibliotheekinstellingen voor het instellen en organiseren van je persoonlijke bibliotheek."
+
+msgctxt "#40193"
+msgid "Download settings category for downloads. Includes folders and file formatting."
+msgstr "Categorie bibliotheekinstellingen voor persoonlijke bibliotheekconfiguratie en organisatie."
+
+msgctxt "#40194"
+msgid "Download settings category for subtitles. Automatic subtitle settings."
+msgstr "Download instellingen categorie voor ondertitels.  Automatische ondertitelinstellingen."
+
+msgctxt "#40195"
+msgid "Provider settings category for Providers."
+msgstr "Categorie met providerinstellingen voor providers."
+
+msgctxt "#40196"
+msgid "Plexshare"
+msgstr "Plexshare"
+
+msgctxt "#40197"
+msgid "Plex Token"
+msgstr "Plex-token"
+
+msgctxt "#40198"
+msgid "Plex Client ID"
+msgstr "Plex-client-ID"
+
+msgctxt "#40199"
+msgid "Plex Device ID"
+msgstr "Plex-apparaat-ID"
+
+msgctxt "#40200"
+msgid "Plexshare Source Title"
+msgstr "Titel van Plexshare-bron"
+
+msgctxt "#40201"
+msgid "Plexshare accessToken"
+msgstr "Plexshare-toegangstoken"
+
+msgctxt "#40202"
+msgid "Plexshare url"
+msgstr "Plexshare-URL"
+
+msgctxt "#40203"
+msgid "FilePursuit"
+msgstr "FilePursuit"
+
+msgctxt "#40204"
+msgid "Furk.net"
+msgstr "Furk.net"
+
+msgctxt "#40205"
+msgid "GDrive"
+msgstr "GDrive"
+
+msgctxt "#40206"
+msgid "GDrive Worker URL"
+msgstr "GDrive Worker-URL"
+
+msgctxt "#40207"
+msgid "Debugging settings for developers and advanced users."
+msgstr "Foutopsporingsinstellingen voor ontwikkelaars en geavanceerde gebruikers."
+
+msgctxt "#40208"
+msgid "Helpful shortcuts for quick access."
+msgstr "Handige snelkoppelingen voor snelle toegang."
+
+msgctxt "#40209"
+msgid "Auto-update library from Trakt list(s)"
+msgstr "Bibliotheek automatisch bijwerken vanuit Trakt lijst(en)"
+
+msgctxt "#40210"
+msgid "Updating library from Trakt List(s)."
+msgstr "Bibliotheek wordt bijgewerkt vanuit Trakt-lijst(en)."
+
+msgctxt "#40211"
+msgid "Please select list(s)"
+msgstr "Selecteer lijst(en)"
+
+msgctxt "#40212"
+msgid "Update library now?"
+msgstr "Bibliotheek nu bijwerken?"
+
+msgctxt "#40213"
+msgid "List: %s  has [B]%s[/B] items. Are you sure you want to add to library?"
+msgstr "Lijst: %s heeft [B]%s[/B] items.  Weet je zeker dat je wilt toevoegen aan de bibliotheek?"
+
+msgctxt "#40214"
+msgid "List Import Canceled."
+msgstr "Lijst import geannuleerd."
+
+msgctxt "#40215"
+msgid "Auto-update lists at time"
+msgstr "Lijsten automatisch bijwerken"
+
+msgctxt "#40216"
+msgid "Last Update"
+msgstr "Laatste update"
+
+msgctxt "#40217"
+msgid "[B]List(s) Import Manager - Library[/B]"
+msgstr "[B]Lijst(en) Import manager - Bibliotheek[/B]"
+
+msgctxt "#40218"
+msgid "No Lists Found on Imported Lists Database"
+msgstr "Geen lijsten gevonden in database met geïmporteerde lijsten"
+
+msgctxt "#40219"
+msgid "Service Checking Library"
+msgstr "Bibliotheek voor servicecontrole"
+
+msgctxt "#40220"
+msgid "Last Import:"
+msgstr "Laatste import:"
+
+msgctxt "#40221"
+msgid "# of List Importing:"
+msgstr "# van lijst importeren:"
+
+msgctxt "#40222"
+msgid "Select Lists to Import"
+msgstr "Selecteer lijsten om te importeren"
+
+msgctxt "#40223"
+msgid "Import Now"
+msgstr "Nu importeren"
+
+msgctxt "#40224"
+msgid "In-Progress"
+msgstr "Bezig"
+
+msgctxt "#40225"
+msgid "List Cleared from Database."
+msgstr "Lijst gewist uit database."
+
+msgctxt "#40226"
+msgid "Error Clearing List"
+msgstr "Lijst met fouten wissen"
+
+msgctxt "#40227"
+msgid "Import in progress already, are you sure you want to start import?"
+msgstr "Import wordt al uitgevoerd, weet u zeker dat u wilt beginnen met importeren?"
+
+msgctxt "#40228"
+msgid "Please use list import management window from settings for list imports."
+msgstr "Gebruik het venster voor lijst import beheer uit de instellingen voor het importeren van lijsten."
+
+msgctxt "#40229"
+msgid "Trakt Import Completed."
+msgstr "Trakt import voltooid."
+
+msgctxt "#40230"
+msgid "Trakt Import Error."
+msgstr "Fout bij importeren van Trakt."
+
+msgctxt "#40231"
+msgid "Include unaired episodes"
+msgstr "Niet uitgezonden afleveringen"
+
+msgctxt "#40232"
+msgid "Trakt service sync interval (in minutes)"
+msgstr "Trakt service synchronisatie interval (in minuten)"
+
+msgctxt "#40233"
+msgid "Internet Speed (Mbps)"
+msgstr "Internetsnelheid (Mbps)"
+
+msgctxt "#40234"
+msgid "Speed"
+msgstr "Snelheid"
+
+msgctxt "#40235"
+msgid "Max Size"
+msgstr "Maximale grootte"
+
+msgctxt "#40236"
+msgid "Off"
+msgstr "Uit"
+
+msgctxt "#40237"
+msgid "Filter Movies by Size"
+msgstr "Films filteren op grootte"
+
+msgctxt "#40238"
+msgid "Filter Episodes by Size"
+msgstr "Afleveringen filteren op grootte"
+
+msgctxt "#40239"
+msgid "Substitute Title Name(s)"
+msgstr "Vervangende titel naam (namen)"
+
+msgctxt "#40240"
+msgid "List of Substitutes"
+msgstr "Lijst met vervangers"
+
+msgctxt "#40241"
+msgid "Original Title:"
+msgstr "Originele titel:"
+
+msgctxt "#40242"
+msgid "Substitute Title:"
+msgstr "Vervangende titel:"
+
+msgctxt "#40243"
+msgid "Add New"
+msgstr "Nieuw toevoegen"
+
+msgctxt "#40244"
+msgid "Current Title"
+msgstr "Huidige titel"
+
+msgctxt "#40245"
+msgid "Please enter the current title being used you would like to substitute:"
+msgstr "Voer de huidige titel in die u wilt vervangen:"
+
+msgctxt "#40246"
+msgid "Substitute Title"
+msgstr "Vervangende titel"
+
+msgctxt "#40247"
+msgid "Please enter the the title to use when scraping:"
+msgstr "Voer de titel in die u wilt gebruiken bij het scrapen:"
+
+msgctxt "#40248"
+msgid "New substitute added"
+msgstr "Nieuwe vervanger toegevoegd"
+
+msgctxt "#40249"
+msgid "# of hours to delay"
+msgstr "# uur vertraging"
+
+msgctxt "#40250"
+msgid "Unable to save file. File named incorrectly please try a different file."
+msgstr "Kan bestand niet opslaan.  Bestand met een verkeerde naam, probeer een ander bestand."
+
+msgctxt "#40251"
+msgid "Service interval (hours)"
+msgstr "Service-interval (uren)"
+
+msgctxt "#40252"
+msgid "Unreleased movies may not appear with chosen colors in some views if using skins due to inconsistent use of item properties throughout views."
+msgstr "Nog niet uitgebrachte films worden in sommige weergaven mogelijk niet met de gekozen kleuren weergegeven. Dit komt doordat skins itemeigenschappen niet overal op dezelfde manier gebruiken."
+
+msgctxt "#40253"
+msgid "Unairied episodes may not appear with chosen colors in some views if using skins due to inconsistent use of item properties throughout views."
+msgstr "Nog niet uitgezonden afleveringen worden in sommige weergaven mogelijk niet met de gekozen kleuren weergegeven. Dit komt doordat skins itemeigenschappen niet overal op dezelfde manier gebruiken."
+
+msgctxt "#40254"
+msgid "Hide popup for uncached torrents if no results."
+msgstr "Verberg de melding voor niet-gecachete torrents als er geen resultaten zijn."
+
+msgctxt "#40255"
+msgid "Based on Recently Watched (Trakt)"
+msgstr "Gebaseerd op recent bekeken (Trakt)"
+
+msgctxt "#40256"
+msgid "Based on Recently Watched"
+msgstr "Gebaseerd op recent bekeken"
+
+msgctxt "#40257"
+msgid "Because you watched"
+msgstr "Omdat je hebt gekeken naar"
+
+msgctxt "#40258"
+msgid "Show list titles if available"
+msgstr "Toon lijsttitels indien beschikbaar"
+
+msgctxt "#40259"
+msgid "Similar to"
+msgstr "Vergelijkbaar met"
+
+msgctxt "#40260"
+msgid "Similar to Recently Watched (Trakt)"
+msgstr "Vergelijkbaar met recent bekeken (Trakt)"
+
+msgctxt "#40261"
+msgid "Similar to Recently Watched"
+msgstr "Vergelijkbaar met recent bekeken"
+
+msgctxt "#40262"
+msgid "Select Lists to Manually Import Now (One-time)"
+msgstr "Selecteer lijsten om nu handmatig te importeren (eenmalig)"
+
+msgctxt "#40263"
+msgid "Used to select which Trakt lists to auto import into library. Collection, Watchlist, Liked Lists, and User Lists can be auto-imported. This import repeats."
+msgstr "Hiermee selecteer je welke Trakt-lijsten automatisch in de bibliotheek worden geïmporteerd. Collectie, kijklijst, gelikete lijsten en gebruikerslijsten kunnen automatisch worden geïmporteerd. Deze import wordt herhaald."
+
+msgctxt "#40264"
+msgid "Used to select Trakt lists to  import into library now. Collection, Watchlist, Liked Lists, and User Lists can be imported."
+msgstr "Hiermee selecteer je welke Trakt-lijsten nu in de bibliotheek worden geïmporteerd. Collectie, kijklijst, gelikete lijsten en gebruikerslijsten kunnen worden geïmporteerd."
+
+msgctxt "#40265"
+msgid "Movie select action"
+msgstr "Actie bij filmselectie"
+
+msgctxt "#40266"
+msgid "TV select action"
+msgstr "Actie bij serieselectie"
+
+msgctxt "#40268"
+msgid "Recently Released (TMDb)"
+msgstr "Recent uitgebracht (TMDb)"
+
+msgctxt "#40269"
+msgid "Recently Released"
+msgstr "Recent uitgebracht"
+
+msgctxt "#40270"
+msgid "Real-Debrid Highlight Color"
+msgstr "Markeringskleur voor Real-Debrid"
+
+msgctxt "#40271"
+msgid "All-Debrid Highlight Color"
+msgstr "Markeringskleur voor AllDebrid"
+
+msgctxt "#40272"
+msgid "Highlight Method"
+msgstr "Markeringsmethode"
+
+msgctxt "#40273"
+msgid "Premiumize Highlight Color"
+msgstr "Markeringskleur voor Premiumize"
+
+msgctxt "#40274"
+msgid "EasyNews Highlight Color"
+msgstr "Markeringskleur voor EasyNews"
+
+msgctxt "#40275"
+msgid "Use Player instead of Resolver"
+msgstr "Gebruik de speler in plaats van de resolver"
+
+msgctxt "#40276"
+msgid "Plex Highlight Color"
+msgstr "Markeringskleur voor Plex"
+
+msgctxt "#40277"
+msgid "GDrive Highlight Color"
+msgstr "Markeringskleur voor GDrive"
+
+msgctxt "#40278"
+msgid "Match quality icons to provider color"
+msgstr "Stem kwaliteitsiconen af op de kleur van de provider"
+
+msgctxt "#40283"
+msgid "[COLOR lightgray]█ [B]Light Gray[/B][/COLOR]"
+msgstr "[COLOR lightgray]█ [B]Lichtgrijs[/B][/COLOR]"
+
+msgctxt "#40284"
+msgid "[COLOR gray]█ [B]Gray[/B][/COLOR]"
+msgstr "[COLOR gray]█ [B]Grijs[/B][/COLOR]"
+
+msgctxt "#40285"
+msgid "[COLOR beige]█ [B]Beige[/B][/COLOR]"
+msgstr "[COLOR beige]█ [B]Beige[/B][/COLOR]"
+
+msgctxt "#40286"
+msgid "[COLOR darkgoldenrod]█ [B]Dark Goldenrod[/B][/COLOR]"
+msgstr "[COLOR darkgoldenrod]█ [B]Donkergeel[/B][/COLOR]"
+
+msgctxt "#40287"
+msgid "[COLOR peru]█ [B]Peru[/B][/COLOR]"
+msgstr "[COLOR peru]█ [B]Koperbruin[/B][/COLOR]"
+
+msgctxt "#40288"
+msgid "[COLOR orangered]█ [B]Orange[/B][/COLOR]"
+msgstr "[COLOR orangered]█ [B]Oranje[/B][/COLOR]"
+
+msgctxt "#40289"
+msgid "[COLOR pink]█ [B]Pink[/B][/COLOR]"
+msgstr "[COLOR pink]█ [B]Roze[/B][/COLOR]"
+
+msgctxt "#40290"
+msgid "[COLOR fuchsia]█ [B]Fuchsia[/B][/COLOR]"
+msgstr "[COLOR fuchsia]█ [B]Fuchsia[/B][/COLOR]"
+
+msgctxt "#40291"
+msgid "[COLOR lightcoral]█ [B]Light Coral[/B][/COLOR]"
+msgstr "[COLOR lightcoral]█ [B]Lichtkoraal[/B][/COLOR]"
+
+msgctxt "#40292"
+msgid "[COLOR darkred]█ [B]Dark Red[/B][/COLOR]"
+msgstr "[COLOR darkred]█ [B]Donkerrood[/B][/COLOR]"
+
+msgctxt "#40293"
+msgid "[COLOR maroon]█ [B]Maroon[/B][/COLOR]"
+msgstr "[COLOR maroon]█ [B]Kastanjebruin[/B][/COLOR]"
+
+msgctxt "#40294"
+msgid "[COLOR blueviolet]█ [B]Blue Violet[/B][/COLOR]"
+msgstr "[COLOR blueviolet]█ [B]Blauwviolet[/B][/COLOR]"
+
+msgctxt "#40295"
+msgid "[COLOR darkorchid]█ [B]Dark Orchid[/B][/COLOR]"
+msgstr "[COLOR darkorchid]█ [B]Donkerorchidee[/B][/COLOR]"
+
+msgctxt "#40296"
+msgid "[COLOR purple]█ [B]Purple[/B][/COLOR]"
+msgstr "[COLOR purple]█ [B]Paars[/B][/COLOR]"
+
+msgctxt "#40297"
+msgid "[COLOR indigo]█ [B]Indigo[/B][/COLOR]"
+msgstr "[COLOR indigo]█ [B]Indigo[/B][/COLOR]"
+
+msgctxt "#40298"
+msgid "[COLOR darkslateblue]█ [B]Dark Slate Blue[/B][/COLOR]"
+msgstr "[COLOR darkslateblue]█ [B]Donkerleisteenblauw[/B][/COLOR]"
+
+msgctxt "#40299"
+msgid "[COLOR slateblue]█ [B]Slate Blue[/B][/COLOR]"
+msgstr "[COLOR slateblue]█ [B]Leisteenblauw[/B][/COLOR]"
+
+msgctxt "#40300"
+msgid "[COLOR navy]█ [B]Navy[/B][/COLOR]"
+msgstr "[COLOR navy]█ [B]Marineblauw[/B][/COLOR]"
+
+msgctxt "#40301"
+msgid "[COLOR blue]█ [B]Blue[/B][/COLOR]"
+msgstr "[COLOR blue]█ [B]Blauw[/B][/COLOR]"
+
+msgctxt "#40302"
+msgid "[COLOR dodgerblue]█ [B]Dodger Blue[/B][/COLOR]"
+msgstr "[COLOR dodgerblue]█ [B]Helderblauw[/B][/COLOR]"
+
+msgctxt "#40303"
+msgid "[COLOR skyblue]█ [B]Sky Blue[/B][/COLOR]"
+msgstr "[COLOR skyblue]█ [B]Hemelsblauw[/B][/COLOR]"
+
+msgctxt "#40304"
+msgid "[COLOR powderblue]█ [B]Powder Blue[/B][/COLOR]"
+msgstr "[COLOR powderblue]█ [B]Poederblauw[/B][/COLOR]"
+
+msgctxt "#40305"
+msgid "[COLOR turquoise]█ [B]Turquoise[/B][/COLOR]"
+msgstr "[COLOR turquoise]█ [B]Turkoois[/B][/COLOR]"
+
+msgctxt "#40306"
+msgid "[COLOR cyan]█ [B]Cyan[/B][/COLOR]"
+msgstr "[COLOR cyan]█ [B]Cyaan[/B][/COLOR]"
+
+msgctxt "#40307"
+msgid "[COLOR aqua]█ [B]Aqua[/B][/COLOR]"
+msgstr "[COLOR aqua]█ [B]Aquablauw[/B][/COLOR]"
+
+msgctxt "#40308"
+msgid "[COLOR aquamarine]█ [B]Aqua Marine[/B][/COLOR]"
+msgstr "[COLOR aquamarine]█ [B]Aquamarijn[/B][/COLOR]"
+
+msgctxt "#40309"
+msgid "[COLOR greenyellow]█ [B]Green Yellow[/B][/COLOR]"
+msgstr "[COLOR greenyellow]█ [B]Geelgroen[/B][/COLOR]"
+
+msgctxt "#40310"
+msgid "[COLOR mediumspringgreen]█ [B]Medium Spring Green[/B][/COLOR]"
+msgstr "[COLOR mediumspringgreen]█ [B]Middellente groen[/B][/COLOR]"
+
+msgctxt "#40311"
+msgid "[COLOR green]█ [B]Green[/B][/COLOR]"
+msgstr "[COLOR green]█ [B]Groen[/B][/COLOR]"
+
+msgctxt "#40312"
+msgid "[COLOR lime]█ [B]Lime[/B][/COLOR]"
+msgstr "[COLOR lime]█ [B]Limoengroen[/B][/COLOR]"
+
+msgctxt "#40313"
+msgid "[COLOR forestgreen]█ [B]Forest Green[/B][/COLOR]"
+msgstr "[COLOR forestgreen]█ [B]Bosgroen[/B][/COLOR]"
+
+msgctxt "#40314"
+msgid "[COLOR lawngreen]█ [B]Lawn Green[/B][/COLOR]"
+msgstr "[COLOR lawngreen]█ [B]Grasgroen[/B][/COLOR]"
+
+msgctxt "#40315"
+msgid "[COLOR darkgreen]█ [B]Dark Green[/B][/COLOR]"
+msgstr "[COLOR darkgreen]█ [B]Donkergroen[/B][/COLOR]"
+
+msgctxt "#40316"
+msgid "Default Theme"
+msgstr "Standaardthema"
+
+msgctxt "#40317"
+msgid "AH2 Style"
+msgstr "AH2-stijl"
+
+msgctxt "#40318"
+msgid "Netflix Style"
+msgstr "Netflix-stijl"
+
+msgctxt "#40319"
+msgid "Playnext Popup Theme"
+msgstr "Thema van de Volgende afspelen-pop-up"
+
+msgctxt "#40320"
+msgid "Seconds Remaining"
+msgstr "Resterende seconden"
+
+msgctxt "#40321"
+msgid "Percentage"
+msgstr "Percentage"
+
+msgctxt "#40322"
+msgid "Subtitles"
+msgstr "Ondertiteling"
+
+msgctxt "#40323"
+msgid "Playnext Popup Trigger"
+msgstr "Activering van de Volgende afspelen-pop-up"
+
+msgctxt "#40324"
+msgid "Playnext Notification Percentage"
+msgstr "Percentage voor melding Volgende afspelen"
+
+msgctxt "#40325"
+msgid "Playnext Backup Time"
+msgstr "Reservewachttijd voor Volgende afspelen"
+
+msgctxt "#40326"
+msgid "Playnext will attempt to use the time from the last subtitle to trigger popup. If no subtitles found, backup time is used."
+msgstr "Playnext probeert het tijdstip van de laatste ondertitel te gebruiken om de pop-up te activeren. Als er geen ondertitels worden gevonden, wordt de reservewachttijd gebruikt."
+
+msgctxt "#40327"
+msgid "Backup Trigger if Subtitles Fail"
+msgstr "Reserveactivering als ondertitels ontbreken"
+
+msgctxt "#40328"
+msgid "Backup Percentage"
+msgstr "Reservepercentage"
+
+msgctxt "#40321"
+msgid "Percentage Watched"
+msgstr "Percentage bekeken"
+
+msgctxt "#40322"
+msgid "Subtitle End"
+msgstr "Einde van ondertiteling"
+
+msgctxt "#40324"
+msgid "Backup Percentage Watched"
+msgstr "Reservepercentage bekeken"
+
+msgctxt "#40325"
+msgid "Backup # of Seconds Remaining"
+msgstr "Reservewaarde: resterende seconden"
+
+msgctxt "#40326"
+msgid "Playnext will attempt to use the time from the last subtitle to trigger popup. If no subtitles found, backup time or percentage is used."
+msgstr "Playnext probeert het tijdstip van de laatste ondertitel te gebruiken om de pop-up te activeren. Als er geen ondertitels worden gevonden, wordt de reservetijd of het reservepercentage gebruikt."
+
+msgctxt "#40329"
+msgid "# of Seconds Remaining"
+msgstr "Aantal resterende seconden"
+
+msgctxt "#40330"
+msgid "Trending Today (TMDB)"
+msgstr "Trending vandaag (TMDB)"
+
+msgctxt "#40331"
+msgid "Trending this Week (TMDB)"
+msgstr "Trending deze week (TMDB)"
+
+msgctxt "#40332"
+msgid "Movie Search Provider"
+msgstr "Zoekprovider voor films"
+
+msgctxt "#40333"
+msgid "TV Show Search Provider"
+msgstr "Zoekprovider voor series"
+
+msgctxt "#40334"
+msgid "Fix Blank Settings: [B]UMBRELLA[/B]"
+msgstr "Lege instellingen herstellen: [B]UMBRELLA[/B]"
+
+msgctxt "#40335"
+msgid "Full-Screen"
+msgstr "Volledig scherm"
+
+msgctxt "#40336"
+msgid "Icon Only"
+msgstr "Alleen pictogram"
+
+msgctxt "#40337"
+msgid "Press back to cancel"
+msgstr "Druk op Terug om te annuleren"
+
+msgctxt "#40338"
+msgid "Use artwork for background"
+msgstr "Artwork als achtergrond gebruiken"
+
+msgctxt "#40339"
+msgid "Mark watched"
+msgstr "Markeren als bekeken"
+
+msgctxt "#40340"
+msgid "Percentage to use to mark items watched"
+msgstr "Percentage waarbij items als bekeken worden gemarkeerd"
+
+msgctxt "#40341"
+msgid "Only try one source."
+msgstr "Slechts één bron proberen."
+
+msgctxt "#40342"
+msgid "Simkl"
+msgstr "Simkl"
+
+msgctxt "#40343"
+msgid "Simkl"
+msgstr "Simkl"
+
+msgctxt "#40344"
+msgid "Simkl settings category for Simkl authorization and settings exclusive to Simkl. Currently only setup for authentication for adding as a search provider. More features will be added later."
+msgstr "Categorie met Simkl-instellingen voor autorisatie en specifieke opties. Momenteel wordt Simkl alleen ingesteld voor authenticatie als zoekprovider. Later worden meer functies toegevoegd."
+
+msgctxt "#40345"
+msgid "simkl token"
+msgstr "Simkl-token"
+
+msgctxt "#40346"
+msgid "Simkl Auth"
+msgstr "Simkl-autorisatie"
+
+msgctxt "#40347"
+msgid "Authentication with Simkl has failed, please try again"
+msgstr "Authenticatie bij Simkl is mislukt. Probeer het opnieuw."
+
+msgctxt "#40348"
+msgid "Sources Highlight Color"
+msgstr "Markeringskleur voor bronnen"
+
+msgctxt "#40349"
+msgid "Error Connecting to Simkl"
+msgstr "Fout bij verbinden met Simkl"
+
+msgctxt "#40350"
+msgid "Trending Today (Simkl)"
+msgstr "Trending vandaag (Simkl)"
+
+msgctxt "#40351"
+msgid "Trending Today"
+msgstr "Trending vandaag"
+
+msgctxt "#40352"
+msgid "Trending this Week (Simkl)"
+msgstr "Trending deze week (Simkl)"
+
+msgctxt "#40353"
+msgid "Trending this Week"
+msgstr "Trending deze week"
+
+msgctxt "#40354"
+msgid "Trending this Month (Simkl)"
+msgstr "Trending deze maand (Simkl)"
+
+msgctxt "#40355"
+msgid "Trending this Month"
+msgstr "Trending deze maand"
+
+msgctxt "#40356"
+msgid "Remove AAC"
+msgstr "AAC verwijderen"
+
+msgctxt "#40357"
+msgid "Reuselanguageinvoker Setting"
+msgstr "Instelling voor reuselanguageinvoker"
+
+msgctxt "#40358"
+msgid "Furk Highlight Color"
+msgstr "Markeringskleur voor Furk"
+
+msgctxt "#40359"
+msgid "FilePursuit Highlight Color"
+msgstr "Markeringskleur voor FilePursuit"
+
+msgctxt "#40360"
+msgid "Get Furk API"
+msgstr "Furk-API ophalen"
+
+msgctxt "#40361"
+msgid "Clear Furk API"
+msgstr "Furk-API wissen"
+
+msgctxt "#40362"
+msgid "Accounts(Non-Debrid)"
+msgstr "Accounts (geen debrid)"
+
+msgctxt "#40363"
+msgid "Cache"
+msgstr "Cache"
+
+msgctxt "#40364"
+msgid "Navigation (Movies)"
+msgstr "Navigatie (films)"
+
+msgctxt "#40365"
+msgid "Navigation (TV Shows)"
+msgstr "Navigatie (series)"
+
+msgctxt "#40366"
+msgid "Navigation settings category for turning on and off different lists or features within the Movies section."
+msgstr "Categorie met navigatie-instellingen om lijsten en functies in het filmgedeelte in of uit te schakelen."
+
+msgctxt "#40367"
+msgid "Navigation settings category for turning on and off different lists or features within the TV Show section."
+msgstr "Categorie met navigatie-instellingen om lijsten en functies in het seriegedeelte in of uit te schakelen."
+
+msgctxt "#40368"
+msgid "Cache settings for customizing the amount of time lists and other information are kept in memory before a fresh copy is pulled from online sources."
+msgstr "Cache-instellingen om te bepalen hoelang lijsten en andere informatie in het geheugen blijven voordat nieuwe gegevens van online bronnen worden opgehaald."
+
+msgctxt "#40369"
+msgid "IMDB Lists (Default 168 Hours)"
+msgstr "IMDb-lijsten (standaard 168 uur)"
+
+msgctxt "#40370"
+msgid "TMDb Lists (Default 96 Hours)"
+msgstr "TMDb-lijsten (standaard 96 uur)"
+
+msgctxt "#40371"
+msgid "TMDb Collections (Default 96 Hours)"
+msgstr "TMDb-collecties (standaard 96 uur)"
+
+msgctxt "#40372"
+msgid "TMDb Recent Day (Default 12 Hours)"
+msgstr "TMDb recent per dag (standaard 12 uur)"
+
+msgctxt "#40373"
+msgid "TMDB Recent Week (Default 24 Hours)"
+msgstr "TMDb recent per week (standaard 24 uur)"
+
+msgctxt "#40374"
+msgid "Cache Hours"
+msgstr "Cacheduur (uren)"
+
+msgctxt "#40375"
+msgid "Trakt General Lists (Default Hours 720)"
+msgstr "Algemene Trakt-lijsten (standaard 720 uur)"
+
+msgctxt "#40376"
+msgid "Trakt Progress (Default Hours 12)"
+msgstr "Trakt-voortgang (standaard 12 uur)"
+
+msgctxt "#40377"
+msgid "Trakt History (Default Hours 24)"
+msgstr "Trakt-geschiedenis (standaard 24 uur)"
+
+msgctxt "#40378"
+msgid "Trakt Popular (Default Hours 168)"
+msgstr "Trakt-populair (standaard 168 uur)"
+
+msgctxt "#40379"
+msgid "Trakt Trending (Default Hours 48)"
+msgstr "Trakt-trending (standaard 48 uur)"
+
+msgctxt "#40380"
+msgid "Trakt Other (Default Hours 24)"
+msgstr "Overige Trakt-gegevens (standaard 24 uur)"
+
+msgctxt "#40381"
+msgid "Trakt User Lists (Default Hours 48)"
+msgstr "Trakt-gebruikerslijsten (standaard 48 uur)"
+
+msgctxt "#40382"
+msgid "MDBList (Default Hours 24)"
+msgstr "MDBList (standaard 24 uur)"
+
+msgctxt "#40383"
+msgid "Simkl (Default Hours 24)"
+msgstr "Simkl (standaard 24 uur)"
+
+msgctxt "#40384"
+msgid "Provider Cache (Default Hours 48)"
+msgstr "Providercache (standaard 48 uur)"
+
+msgctxt "#40385"
+msgid "Others"
+msgstr "Overige"
+
+msgctxt "#40386"
+msgid "New icon package downloaded successfully. [CR]Would you like to apply it now?"
+msgstr "Nieuw pictogrampakket is succesvol gedownload. [CR]Wil je het nu toepassen?"
+
+msgctxt "#40387"
+msgid "Add Back button for touchscreens"
+msgstr "Terugknop toevoegen voor aanraakschermen"
+
+msgctxt "#40388"
+msgid "Trending Recently Released (Trakt)"
+msgstr "Trending recent uitgebracht (Trakt)"
+
+msgctxt "#40389"
+msgid "Trending Recently Released"
+msgstr "Trending recent uitgebracht"
+
+msgctxt "#40390"
+msgid ""
+msgstr ""
+
+msgctxt "#40391"
+msgid "Enable library (Marked Watched) sync"
+msgstr "Bibliotheeksynchronisatie (gemarkeerd als bekeken) inschakelen"
+
+msgctxt "#40392"
+msgid "Similar to Recent Watched (Library)"
+msgstr "Vergelijkbaar met recent bekeken (bibliotheek)"
+
+msgctxt "#40393"
+msgid "Recommended (Library)"
+msgstr "Aanbevolen (bibliotheek)"
+
+msgctxt "#40394"
+msgid "Show Watched in Lists (Library)"
+msgstr "Bekeken items tonen in lijsten (bibliotheek)"
+
+msgctxt "#40395"
+msgid "Hide Watched in Widgets"
+msgstr "Bekeken items verbergen in widgets"
+
+msgctxt "#40396"
+msgid "Hidden"
+msgstr "Verborgen"
+
+msgctxt "#40397"
+msgid "Use Full Context Menu in Widgets (Kodi 20 Only)"
+msgstr "Volledig contextmenu gebruiken in widgets (alleen Kodi 20)"
+
+msgctxt "#40398"
+msgid "Widget Context Menu"
+msgstr "Contextmenu van widgets"
+
+msgctxt "#30001"
+msgid "Return to home screen on back"
+msgstr "Bij Terug terugkeren naar het startscherm"
+
+msgctxt "#30002"
+msgid "Enable/Disable context menu items"
+msgstr "Contextmenu-items in- of uitschakelen"
+
+msgctxt "#30004"
+msgid "Clear Providers"
+msgstr "Providers wissen"
+
+msgctxt "#30005"
+msgid "Rescrape"
+msgstr "Opnieuw naar bronnen zoeken"
+
+msgctxt "#30006"
+msgid "Play from Here"
+msgstr "Vanaf hier afspelen"
+
+msgctxt "#30007"
+msgid "Auto Play"
+msgstr "Automatisch afspelen"
+
+msgctxt "#30008"
+msgid "Source Select"
+msgstr "Bron selecteren"
+
+msgctxt "#30009"
+msgid "Find Similar"
+msgstr "Vergelijkbare items zoeken"
+
+msgctxt "#30010"
+msgid "Browse Series"
+msgstr "Series bekijken"
+
+msgctxt "#30011"
+msgid "Browse Episodes"
+msgstr "Afleveringen bekijken"
+
+msgctxt "#30012"
+msgid "Context Menu Settings"
+msgstr "Contextmenu-instellingen"
+
+msgctxt "#30013"
+msgid "Clear Bookmark"
+msgstr "Bladwijzer wissen"
+
+msgctxt "#30014"
+msgid "Options"
+msgstr "Opties"
+
+msgctxt "#30015"
+msgid "Notify Me About Available Updates"
+msgstr "Melden wanneer updates beschikbaar zijn"
+
+msgctxt "#30016"
+msgid "Use default option vs Menu"
+msgstr "Standaardoptie gebruiken in plaats van menu"
+
+msgctxt "#30017"
+msgid "selected default"
+msgstr "geselecteerde standaardoptie"
+
+msgctxt "#30018"
+msgid "Rescrape Item - AutoPlay"
+msgstr "Opnieuw naar bronnen zoeken - automatisch afspelen"
+
+msgctxt "#30019"
+msgid "Rescrape Item - Source Select"
+msgstr "Opnieuw naar bronnen zoeken - bron selecteren"
+
+msgctxt "#30020"
+msgid "Rescrape Item with All Providers - AutoPlay"
+msgstr "Met alle providers opnieuw naar bronnen zoeken - automatisch afspelen"
+
+msgctxt "#30021"
+msgid "Rescrape Item with All Providers - Source Select"
+msgstr "Met alle providers opnieuw naar bronnen zoeken - bron selecteren"
+
+msgctxt "#40399"
+msgid "Cache movies for similar list"
+msgstr "Films cachen voor de lijst Vergelijkbaar"
+
+msgctxt "#40400"
+msgid "Prioritize Direct to top"
+msgstr "Directe bronnen bovenaan plaatsen"
+
+msgctxt "#40401"
+msgid "Progress Shows"
+msgstr "Series met voortgang"
+
+msgctxt "#40402"
+msgid "Clear [COLOR yellow]Library Movies [/COLOR]Cache..."
+msgstr "[COLOR yellow]Filmcache van bibliotheek [/COLOR]wissen..."
+
+msgctxt "#40403"
+msgid "Remove AppleTV+"
+msgstr "Apple TV+ verwijderen"
+
+msgctxt "#40404"
+msgid "No Sources found, retrying with all providers."
+msgstr "Geen bronnen gevonden. Opnieuw proberen met alle providers."
+
+msgctxt "#40405"
+msgid "Auto-Retry using all providers if no sources are found."
+msgstr "Automatisch opnieuw proberen met alle providers als er geen bronnen worden gevonden."
+
+msgctxt "#40406"
+msgid "Make umbrella work properly"
+msgstr "Umbrella correct laten werken"
+
+msgctxt "#40407"
+msgid "Show information for TV Show on select"
+msgstr "Toon serie-informatie bij selecteren"
+
+msgctxt "#40408"
+msgid "Show information for Movie on select"
+msgstr "Toon filminformatie bij selecteren"
+
+msgctxt "#40409"
+msgid "Information Screens"
+msgstr "Informatieschermen"
+
+msgctxt "#40410"
+msgid "Released this Month (TMDb)"
+msgstr "Deze maand uitgebracht (TMDb)"
+
+msgctxt "#40411"
+msgid "Released this Month"
+msgstr "Deze maand uitgebracht"
+
+msgctxt "#40412"
+msgid "Released this Month (Digital and DVD) (TMDb)"
+msgstr "Deze maand digitaal en op dvd uitgebracht (TMDb)"
+
+msgctxt "#40413"
+msgid "Released this Month (Digital and DVD)"
+msgstr "Deze maand digitaal en op dvd uitgebracht"
+
+msgctxt "#40414"
+msgid "Umbrella"
+msgstr "Umbrella"
+
+msgctxt "#40415"
+msgid "No Results"
+msgstr "Geen resultaten"
+
+msgctxt "#40416"
+msgid "Dialogs"
+msgstr "Dialoogvensters"
+
+msgctxt "#40417"
+msgid "Color Options for Dialogs"
+msgstr "Kleurinstellingen voor dialoogvensters"
+
+msgctxt "#40418"
+msgid "Color titlebar of dialogs"
+msgstr "Titelbalk van dialoogvensters kleuren"
+
+msgctxt "#40419"
+msgid "Titlebar Color"
+msgstr "Kleur van titelbalk"
+
+msgctxt "#40420"
+msgid "Light or Dark Mode"
+msgstr "Lichte of donkere modus"
+
+msgctxt "#40421"
+msgid "Button color"
+msgstr "Knopkleur"
+
+msgctxt "#40422"
+msgid "Dark Mode"
+msgstr "Donkere modus"
+
+msgctxt "#40423"
+msgid "Light Mode"
+msgstr "Lichte modus"
+
+msgctxt "#40424"
+msgid "Custom Color"
+msgstr "Aangepaste kleur"
+
+msgctxt "#40425"
+msgid "Use Custom Umbrella Dialogs"
+msgstr "Aangepaste Umbrella-dialoogvensters gebruiken"
+
+msgctxt "#40426"
+msgid "Test Ok Dialog"
+msgstr "OK-dialoogvenster testen"
+
+msgctxt "#40427"
+msgid "Test Confirm Dialog"
+msgstr "Bevestigingsdialoogvenster testen"
+
+msgctxt "#40428"
+msgid "Message from testing dialog."
+msgstr "Bericht uit testdialoogvenster."
+
+msgctxt "#40429"
+msgid "Import list(s) now"
+msgstr "Lijst(en) nu importeren"
+
+msgctxt "#40430"
+msgid "Show Umbrella next to Umbrella context items."
+msgstr "Umbrella tonen naast Umbrella-contextmenu-items."
+
+msgctxt "#40431"
+msgid "Play Trailer"
+msgstr "Trailer afspelen"
+
+msgctxt "#40432"
+msgid "Show watched in TV Show Progress"
+msgstr "Bekeken items tonen bij serievoortgang"
+
+msgctxt "#40433"
+msgid "Watched Shows"
+msgstr "Bekeken series"
+
+msgctxt "#40434"
+msgid "Watched Sorting"
+msgstr "Sortering van bekeken items"
+
+msgctxt "#40435"
+msgid "History Sorting"
+msgstr "Sortering van geschiedenis"
+
+msgctxt "#40436"
+msgid "Arctic Fuse"
+msgstr "Arctic Fuse"
+
+msgctxt "#40437"
+msgid "Choose Color"
+msgstr "Kies een kleur"
+
+msgctxt "#40438"
+msgid "Enable multiple seasons."
+msgstr "Meerdere seizoenen inschakelen"
+
+msgctxt "#40439"
+msgid "Continue to next season (if available)"
+msgstr "Doorgaan naar het volgende seizoen (indien beschikbaar)"
+
+msgctxt "#40440"
+msgid "This allows for playnext to play episodes from the next season if available when you reach the end of a season."
+msgstr "Hiermee kan Playnext, zodra een seizoen is afgelopen, verdergaan met afleveringen uit het volgende seizoen als die beschikbaar zijn."
+
+msgctxt "#40441"
+msgid "Minimum Seconds for Popup"
+msgstr "Minimaal aantal seconden voor de pop-up"
+
+msgctxt "#40442"
+msgid "For situations where the subtitles go till the very end but you want a backup time in seconds for playnext popup. Default is 20."
+msgstr "Gebruik deze reservewachttijd voor de Playnext-pop-up wanneer de ondertiteling tot het einde doorloopt. De standaardwaarde is 20 seconden."
+
+msgctxt "#40443"
+msgid "Hide episode counts on unwatched and fully watched"
+msgstr "Verberg het aantal afleveringen bij niet-bekeken en volledig bekeken series"
+
+msgctxt "#40444"
+msgid "Enable External Providers"
+msgstr "Externe providers inschakelen"
+
+msgctxt "#40445"
+msgid "External Provider:"
+msgstr "Externe provider:"
+
+msgctxt "#40446"
+msgid "%s is not a valid external module selection. Please choose a different module."
+msgstr "%s is geen geldige selectie voor een externe module. Kies een andere module."
+
+msgctxt "#40447"
+msgid "External Providers are enabled but no provider was found."
+msgstr "Externe providers zijn ingeschakeld, maar er is geen provider gevonden."
+
+msgctxt "#40448"
+msgid "Error setting external providers."
+msgstr "Fout bij het instellen van externe providers."
+
+msgctxt "#40449"
+msgid "External module set successfully."
+msgstr "Externe module is succesvol ingesteld."
+
+msgctxt "#40450"
+msgid "External Providers"
+msgstr "Externe providers"
+
+msgctxt "#40451"
+msgid "[COLOR FFA0C12C] -- External Modules Help --[/COLOR]"
+msgstr "[COLOR FFA0C12C] -- Hulp bij externe modules --[/COLOR]"
+
+msgctxt "#40452"
+msgid "[B]SETTINGS[/B] : Providers"
+msgstr "[B]INSTELLINGEN[/B] : Providers"
+
+msgctxt "#40453"
+msgid "User Lists"
+msgstr "Gebruikerslijsten"
+
+msgctxt "#40454"
+msgid "Liked Lists"
+msgstr "Gelikete lijsten"
+
+msgctxt "#40455"
+msgid "MDBList TV Shows"
+msgstr "MDBList-series"
+
+msgctxt "#40456"
+msgid "TVMaze"
+msgstr "TVMaze"
+
+msgctxt "#40457"
+msgid "Trakt List"
+msgstr "Trakt-lijst"
+
+msgctxt "#40458"
+msgid "IMDb List"
+msgstr "IMDb-lijst"
+
+msgctxt "#40459"
+msgid "Viewtypes"
+msgstr "Weergavetypen"
+
+msgctxt "#40460"
+msgid "Logging Tools"
+msgstr "Logboekhulpmiddelen"
+
+msgctxt "#40461"
+msgid "Trakt Management Tools"
+msgstr "Trakt-beheertools"
+
+msgctxt "#40462"
+msgid "Cache Functions"
+msgstr "Cachefuncties"
+
+msgctxt "#40463"
+msgid "Add to Umbrella Favourites"
+msgstr "Toevoegen aan Umbrella-favorieten"
+
+msgctxt "#40464"
+msgid "Umbrella Favourites"
+msgstr "Umbrella-favorieten"
+
+msgctxt "#40465"
+msgid "Favourite Movies"
+msgstr "Favoriete films"
+
+msgctxt "#40466"
+msgid "Favourite TV Shows"
+msgstr "Favoriete series"
+
+msgctxt "#40467"
+msgid "Favourite Episodes"
+msgstr "Favoriete afleveringen"
+
+msgctxt "#40468"
+msgid "Remove from Umbrella Favourites"
+msgstr "Verwijderen uit Umbrella-favorieten"
+
+msgctxt "#40469"
+msgid "Refresh container on add / remove from favourites"
+msgstr "Container vernieuwen bij toevoegen aan of verwijderen uit favorieten"
+
+msgctxt "#40470"
+msgid "Refresh widgets on add / remove from favourites"
+msgstr "Widgets vernieuwen bij toevoegen aan of verwijderen uit favorieten"
+
+msgctxt "#40471"
+msgid "Add Library Item to Umbrella Favourites"
+msgstr "Bibliotheekitem toevoegen aan Umbrella-favorieten"
+
+msgctxt "#40472"
+msgid "Favourites Sorting"
+msgstr "Sortering van favorieten"
+
+msgctxt "#40473"
+msgid "Show release year with movie title"
+msgstr "Toon het uitgavejaar bij de filmtitel"
+
+msgctxt "#40474"
+msgid "Digital Releases (DVDReleaseDates)"
+msgstr "Digitale releases (DVDReleaseDates)"
+
+msgctxt "#40475"
+msgid "Digital Releases"
+msgstr "Digitale releases"
+
+msgctxt "#40476"
+msgid "Back to Movies"
+msgstr "Terug naar films"
+
+msgctxt "#40477"
+msgid "Back to TV Shows"
+msgstr "Terug naar series"
+
+msgctxt "#40478"
+msgid "Enable Plex Scraper"
+msgstr "Plex-scraper inschakelen"
+
+msgctxt "#40479"
+msgid "Plex Token"
+msgstr "Plex-token"
+
+msgctxt "#40480"
+msgid "Plex Client ID"
+msgstr "Plex-client-ID"
+
+msgctxt "#40481"
+msgid "Plex Device ID"
+msgstr "Plex-apparaat-ID"
+
+msgctxt "#40482"
+msgid "Plexshare Source Title"
+msgstr "Titel van Plexshare-bron"
+
+msgctxt "#40483"
+msgid "Plexshare accessToken"
+msgstr "Plexshare-toegangstoken"
+
+msgctxt "#40484"
+msgid "Plexshare url"
+msgstr "Plexshare-URL"
+
+msgctxt "#40485"
+msgid "Authorize Plex"
+msgstr "Plex autoriseren"
+
+msgctxt "#40486"
+msgid "See Active PlexShares"
+msgstr "Actieve PlexShares bekijken"
+
+msgctxt "#40487"
+msgid "(Select/Re-Select) PlexShare Source"
+msgstr "PlexShare-bron (opnieuw) selecteren"
+
+msgctxt "#40488"
+msgid "Revoke Plex"
+msgstr "Plex-autorisatie intrekken"
+
+msgctxt "#40489"
+msgid "EASYNEWS"
+msgstr "EASYNEWS"
+
+msgctxt "#40490"
+msgid "Exclude Adult Results"
+msgstr "Resultaten voor volwassenen uitsluiten"
+
+msgctxt "#40491"
+msgid "Title Check Results"
+msgstr "Resultaten van titelcontrole"
+
+msgctxt "#40492"
+msgid "IMDb genre list limit"
+msgstr "Limiet voor IMDb-genrelijst"
+
+msgctxt "#40493"
+msgid "Genres (Trakt)"
+msgstr "Genres (Trakt)"
+
+msgctxt "#40494"
+msgid "Trending %s %s"
+msgstr "Trending %s %s"
+
+msgctxt "#40495"
+msgid "Popular %s %s"
+msgstr "Populair %s %s"
+
+msgctxt "#40496"
+msgid "Most Played %s %s"
+msgstr "Meest afgespeeld %s %s"
+
+msgctxt "#40497"
+msgid "Most Watched %s %s"
+msgstr "Meest bekeken %s %s"
+
+msgctxt "#40498"
+msgid "Anticipated %s %s"
+msgstr "Verwacht %s %s"
+
+msgctxt "#40499"
+msgid "Decades %s %s"
+msgstr "Decennia %s %s"
+
+msgctxt "#40500"
+msgid "%s %s %s"
+msgstr "%s %s %s"
+
+msgctxt "#40501"
+msgid "Subtitle Service"
+msgstr "Ondertitelservice"
+
+msgctxt "#40502"
+msgid "Subscene"
+msgstr "Subscene"
+
+msgctxt "#40503"
+msgid "OpenSubs"
+msgstr "OpenSubs"
+
+msgctxt "#40504"
+msgid "Open Subtitles Username"
+msgstr "Gebruikersnaam voor Open Subtitles"
+
+msgctxt "#40505"
+msgid "Open Subtitles Password"
+msgstr "Wachtwoord voor Open Subtitles"
+
+msgctxt "#40506"
+msgid "%s - Lang Downloaded from Opensubtitles.com"
+msgstr "%s - taal gedownload van Opensubtitles.com"
+
+msgctxt "#40507"
+msgid "Check Opensubtitles Account"
+msgstr "OpenSubtitles-account controleren"
+
+msgctxt "#40508"
+msgid "Logged in Username: %s [CR] Allowed Downloads: %s"
+msgstr "Aangemeld als: %s [CR] Toegestane downloads: %s"
+
+msgctxt "#40509"
+msgid "Unable to authorize opensubs. Please check username and password."
+msgstr "OpenSubtitles kan niet worden geautoriseerd. Controleer de gebruikersnaam en het wachtwoord."
+
+msgctxt "#40510"
+msgid "Revoke OpenSubtitles Token"
+msgstr "OpenSubtitles-token intrekken"
+
+msgctxt "#40511"
+msgid "Play Trailer (Select)"
+msgstr "Trailer afspelen (selecteren)"
+
+msgctxt "#40512"
+msgid "YouTube Trailers:"
+msgstr "YouTube-trailers:"
+
+msgctxt "#40513"
+msgid "Local scrobble notification"
+msgstr "Lokale scrobblemelding"
+
+msgctxt "#40514"
+msgid "Never"
+msgstr "Nooit"
+
+msgctxt "#40515"
+msgid "Always"
+msgstr "Altijd"
+
+msgctxt "#40516"
+msgid "One Season"
+msgstr "Eén seizoen"
+
+msgctxt "#40517"
+msgid "Use TMDB Clearlogo"
+msgstr "TMDB-clearlogo gebruiken"
+
+msgctxt "#40518"
+msgid "Fanart Cache Successfully Cleared!"
+msgstr "Fanart-cache succesvol gewist!"
+
+msgctxt "#40519"
+msgid "Clear [COLOR yellow]Fanart Cache [/COLOR]..."
+msgstr "[COLOR yellow]Fanart-cache [/COLOR]wissen..."
+
+msgctxt "#40520"
+msgid "Library Movie Cache Successfully Cleared!"
+msgstr "Filmcache van de bibliotheek succesvol gewist!"
+
+msgctxt "#40521"
+msgid "Use custom background for Fanart"
+msgstr "Aangepaste achtergrond voor fanart gebruiken"
+
+msgctxt "#40522"
+msgid "Background"
+msgstr "Achtergrond"
+
+msgctxt "#40523"
+msgid "Reset background"
+msgstr "Achtergrond herstellen"
+
+msgctxt "#40524"
+msgid "Use tmdb.org instead of themoviedb.org for API"
+msgstr "tmdb.org gebruiken in plaats van themoviedb.org voor de API"
+
+msgctxt "#40525"
+msgid "Umbrella Addon Settings"
+msgstr "Umbrella-add-oninstellingen"
+
+msgctxt "#40526"
+msgid "Use language setting for trakt lists"
+msgstr "Taalinstelling gebruiken voor Trakt-lijsten"
+
+msgctxt "#40527"
+msgid "Enable TorBox Menu"
+msgstr "TorBox-menu inschakelen"
+
+msgctxt "#40528"
+msgid "TorBox Revoked"
+msgstr "TorBox-autorisatie ingetrokken"
+
+msgctxt "#40529"
+msgid "TorBox"
+msgstr "TorBox"
+
+msgctxt "#40530"
+msgid "Account ID"
+msgstr "Account-ID"
+
+msgctxt "#40531"
+msgid "Error Connecting to TorBox"
+msgstr "Fout bij verbinden met TorBox"
+
+msgctxt "#40532"
+msgid "TorBox Highlight Color"
+msgstr "Markeringskleur voor TorBox"
+
+msgctxt "#40533"
+msgid "Play button behavior"
+msgstr "Gedrag van de afspeelknop"
+
+msgctxt "#40534"
+msgid "Play immediately"
+msgstr "Direct afspelen"
+
+msgctxt "#40535"
+msgid "Background scrape"
+msgstr "Op de achtergrond naar bronnen zoeken"
+
+msgctxt "#40536"
+msgid "EasyDebrid Highlight Color"
+msgstr "Markeringskleur voor EasyDebrid"
+
+msgctxt "#40537"
+msgid "EasyDebrid"
+msgstr "EasyDebrid"
+
+msgctxt "#40538"
+msgid "easydebrid token"
+msgstr "EasyDebrid-token"
+
+msgctxt "#40539"
+msgid "EasyDebrid successfully authorized"
+msgstr "EasyDebrid succesvol geautoriseerd"
+
+msgctxt "#40540"
+msgid "Offcloud"
+msgstr "Offcloud"
+
+msgctxt "#40541"
+msgid "Enable Offcloud Menu"
+msgstr "Offcloud-menu inschakelen"
+
+msgctxt "#40542"
+msgid "Offcloud Highlight Color"
+msgstr "Markeringskleur voor Offcloud"
+
+msgctxt "#40543"
+msgid "[B]Delete all active torrents from TorBox?[/B]"
+msgstr "[B]Alle actieve torrents van TorBox verwijderen?[/B]"
+
+msgctxt "#40544"
+msgid "[B]Delete all queued torrents from TorBox?[/B]"
+msgstr "[B]Alle torrents in de wachtrij van TorBox verwijderen?[/B]"
+
+msgctxt "#40545"
+msgid "No"
+msgstr "Nee"
+
+msgctxt "#40546"
+msgid "[B]Delete all cloud files from TorBox?[/B]"
+msgstr "[B]Alle cloudbestanden van TorBox verwijderen?[/B]"
+
+msgctxt "#40547"
+msgid "Completed"
+msgstr "Voltooid"
+
+msgctxt "#40548"
+msgid "Completed (Simkl)"
+msgstr "Voltooid (Simkl)"
+
+msgctxt "#40549"
+msgid "Plan to Watch"
+msgstr "Kijkplan"
+
+msgctxt "#40550"
+msgid "Plan to Watch (Simkl)"
+msgstr "Kijkplan (Simkl)"
+
+msgctxt "#40551"
+msgid "[B]Simkl Management Tools[/B]"
+msgstr "[B]Simkl-beheertools[/B]"
+
+msgctxt "#40552"
+msgid "Simkl Management Tools"
+msgstr "Simkl-beheertools"
+
+msgctxt "#40553"
+msgid "[COLOR %s][B]Force Simkl Sync to local database[/B][/COLOR]"
+msgstr "[COLOR %s][B]Simkl-synchronisatie naar lokale database forceren[/B][/COLOR]"
+
+msgctxt "#40554"
+msgid "Watched in Simkl"
+msgstr "Bekeken op Simkl"
+
+msgctxt "#40555"
+msgid "Unwatched in Simkl"
+msgstr "Niet bekeken op Simkl"
+
+msgctxt "#40556"
+msgid "Background Services Sync Interval"
+msgstr "Synchronisatie-interval van achtergronddiensten"
+
+msgctxt "#40557"
+msgid "Simkl Progress Show unaired episodes"
+msgstr "Toon nog niet uitgezonden afleveringen in Simkl-voortgang"
+
+msgctxt "#40558"
+msgid "Simkl Upcoming Progress prepend date"
+msgstr "Datum toevoegen aan aankomende Simkl-voortgang"
+
+msgctxt "#40559"
+msgid "[B]SETTINGS[/B] : Simkl"
+msgstr "[B]INSTELLINGEN[/B] : Simkl"
+
+msgctxt "#40560"
+msgid "%s Failed to Mark As Watched On Simkl"
+msgstr "%s kon niet als bekeken worden gemarkeerd op Simkl"
+
+msgctxt "#40561"
+msgid "%s Marked As Watched On Simkl"
+msgstr "%s is als bekeken gemarkeerd op Simkl"
+
+msgctxt "#40562"
+msgid "%s Failed to Mark As Unwatched On Simkl"
+msgstr "%s kon niet als niet-bekeken worden gemarkeerd op Simkl"
+
+msgctxt "#40563"
+msgid "%s Marked As Unwatched On Simkl"
+msgstr "%s is als niet-bekeken gemarkeerd op Simkl"
+
+msgctxt "#40564"
+msgid "Watched in Online Services"
+msgstr "Bekeken bij online diensten"
+
+msgctxt "#40565"
+msgid "Unwatched in Online Services"
+msgstr "Niet bekeken bij online diensten"
+
+msgctxt "#40566"
+msgid "Use Fanart for Thumbs"
+msgstr "Fanart gebruiken voor miniaturen"
+
+msgctxt "#40567"
+msgid "[COLOR %s][B]Force Simkl Sync to local database[/B][/COLOR]"
+msgstr "[COLOR %s][B]Simkl-synchronisatie naar lokale database forceren[/B][/COLOR]"
+
+msgctxt "#40568"
+msgid "Customize Artwork"
+msgstr "Artwork aanpassen"
+
+msgctxt "#40569"
+msgid "Plan to Watch Sorting"
+msgstr "Sortering van het kijkplan"
+
+msgctxt "#40570"
+msgid "Add Show to [COLOR %s][B]Plan to Watch[/B][/COLOR]"
+msgstr "Serie toevoegen aan [COLOR %s][B]Kijkplan[/B][/COLOR]"
+
+msgctxt "#40571"
+msgid "Remove Show from [COLOR %s][B]Plan to Watch[/B][/COLOR]"
+msgstr "Serie verwijderen uit [COLOR %s][B]Kijkplan[/B][/COLOR]"
+
+msgctxt "#40572"
+msgid "Add movie to [COLOR %s][B]Dropped[/B][/COLOR]"
+msgstr "Film toevoegen aan [COLOR %s][B]Gestopt[/B][/COLOR]"
+
+msgctxt "#40573"
+msgid "Remove movie from [COLOR %s][B]Dropped[/B][/COLOR]"
+msgstr "Film verwijderen uit [COLOR %s][B]Gestopt[/B][/COLOR]"
+
+msgctxt "#40574"
+msgid "Add movie to [COLOR %s][B]Plan to Watch[/B][/COLOR]"
+msgstr "Film toevoegen aan [COLOR %s][B]Kijkplan[/B][/COLOR]"
+
+msgctxt "#40575"
+msgid "Remove movie from [COLOR %s][B]Plan to Watch[/B][/COLOR]"
+msgstr "Film verwijderen uit [COLOR %s][B]Kijkplan[/B][/COLOR]"
+
+msgctxt "#40576"
+msgid "Simkl Manager"
+msgstr "Simkl-beheer"
+
+msgctxt "#40577"
+msgid "[COLOR %s]Simkl Manager[/COLOR]"
+msgstr "[COLOR %s]Simkl-beheer[/COLOR]"
+
+msgctxt "#40578"
+msgid "Add movie to [COLOR %s][B]On-Hold[/B][/COLOR]"
+msgstr "Film toevoegen aan [COLOR %s][B]In de wacht[/B][/COLOR]"
+
+msgctxt "#40579"
+msgid "Remove movie from [COLOR %s][B]On-Hold[/B][/COLOR]"
+msgstr "Film verwijderen uit [COLOR %s][B]In de wacht[/B][/COLOR]"
+
+msgctxt "#40580"
+msgid "Add Show to [COLOR %s][B]Dropped[/B][/COLOR]"
+msgstr "Serie toevoegen aan [COLOR %s][B]Gestopt[/B][/COLOR]"
+
+msgctxt "#40581"
+msgid "Remove Show from [COLOR %s][B]Dropped[/B][/COLOR]"
+msgstr "Serie verwijderen uit [COLOR %s][B]Gestopt[/B][/COLOR]"
+
+msgctxt "#40582"
+msgid "Add Show to [COLOR %s][B]On-Hold[/B][/COLOR]"
+msgstr "Serie toevoegen aan [COLOR %s][B]In de wacht[/B][/COLOR]"
+
+msgctxt "#40583"
+msgid "Remove Show from [COLOR %s][B]On-Hold[/B][/COLOR]"
+msgstr "Serie verwijderen uit [COLOR %s][B]In de wacht[/B][/COLOR]"
+
+msgctxt "#40584"
+msgid "Item Added To Simkl"
+msgstr "Item toegevoegd aan Simkl"
+
+msgctxt "#40585"
+msgid "Item Removed From Simkl"
+msgstr "Item verwijderd uit Simkl"
+
+msgctxt "#40586"
+msgid "TMDB Lists Origin Countries"
+msgstr "Landen van herkomst voor TMDB-lijsten"
+
+msgctxt "#40587"
+msgid "Use api language for original language in requests"
+msgstr "API-taal gebruiken voor de oorspronkelijke taal in verzoeken"
+
+msgctxt "#40588"
+msgid "Use origin countries in requests"
+msgstr "Landen van herkomst gebruiken in verzoeken"
+
+msgctxt "#40589"
+msgid "Full Change Log!!"
+msgstr "Volledig wijzigingslogboek!!"
+
+msgctxt "#40590"
+msgid "Show [COLOR yellow]Full Changelog[/COLOR]..."
+msgstr "[COLOR yellow]Volledig wijzigingslogboek[/COLOR] tonen..."
+
+msgctxt "#40591"
+msgid "Movies Viewtype"
+msgstr "Weergavetype voor films"
+
+msgctxt "#40592"
+msgid "TV Shows Viewtype"
+msgstr "Weergavetype voor series"
+
+msgctxt "#40593"
+msgid "Seasons Viewtype"
+msgstr "Weergavetype voor seizoenen"
+
+msgctxt "#40594"
+msgid "Episodes Viewtype"
+msgstr "Weergavetype voor afleveringen"
+
+msgctxt "#40595"
+msgid "MDBList Watchlist"
+msgstr "MDBList-kijklijst"
+
+msgctxt "#40596"
+msgid "Add item to your [COLOR %s][B]MDBList Watchlist[/B][/COLOR]"
+msgstr "Item toevoegen aan je [COLOR %s][B]MDBList-kijklijst[/B][/COLOR]"
+
+msgctxt "#40597"
+msgid "Remove item from your [COLOR %s][B]MDBList Watchlist[/B][/COLOR]"
+msgstr "Item verwijderen uit je [COLOR %s][B]MDBList-kijklijst[/B][/COLOR]"
+
+msgctxt "#40598"
+msgid "MDBList Watchlist Lib"
+msgstr "MDBList-kijklijstbibliotheek"
+
+msgctxt "#40599"
+msgid "Use alternate API address. (app.real-debrid.com)"
+msgstr "Alternatief API-adres gebruiken (app.real-debrid.com)"
+
+msgctxt "#40600"
+msgid "Auto-update library from list(s)"
+msgstr "Bibliotheek automatisch bijwerken vanuit lijst(en)"
+
+msgctxt "#40601"
+msgid "TMDB v4 Read Access Token"
+msgstr "TMDB v4 Read Access Token"
+
+msgctxt "#40602"
+msgid "TMDB v4 Access Token (stored)"
+msgstr "TMDB v4-toegangstoken (opgeslagen)"
+
+msgctxt "#40603"
+msgid "TMDB v4 Account ID (stored)"
+msgstr "TMDB v4-account-ID (opgeslagen)"
+
+msgctxt "#40604"
+msgid "Authenticate TMDB v4"
+msgstr "TMDB v4 autoriseren"
+
+msgctxt "#40605"
+msgid "Revoke TMDB v4"
+msgstr "TMDB v4-autorisatie intrekken"
+
+msgctxt "#40606"
+msgid "TMDB List Manager"
+msgstr "TMDB-lijstbeheer"
+
+msgctxt "#40607"
+msgid "Not authenticated with TMDB v4. Check Settings."
+msgstr "Niet aangemeld bij TMDB v4. Controleer de instellingen."
+
+msgctxt "#40608"
+msgid "New List Name"
+msgstr "Naam van nieuwe lijst"
+
+msgctxt "#40609"
+msgid "TMDB v4"
+msgstr "TMDb v4"
+
+msgctxt "#40610"
+msgid "Simkl service sync interval (in minutes)"
+msgstr "Synchronisatie-interval van de Simkl-service (in minuten)"
+
+msgctxt "#40611"
+msgid "[B]SETTINGS[/B] : SIMKL"
+msgstr "[B]INSTELLINGEN[/B] : SIMKL"
+
+msgctxt "#40612"
+msgid "TMDb Watchlist"
+msgstr "TMDb-kijklijst"
+
+msgctxt "#40613"
+msgid "Add to TMDb Watchlist"
+msgstr "Toevoegen aan TMDb-kijklijst"
+
+msgctxt "#40614"
+msgid "Remove from TMDb Watchlist"
+msgstr "Verwijderen uit TMDb-kijklijst"
+
+msgctxt "#40615"
+msgid "TMDb Watchlist Add/Remove"
+msgstr "TMDb-kijklijst toevoegen/verwijderen"
+
+msgctxt "#40616"
+msgid "TMDb List Sort"
+msgstr "Sortering van TMDb-lijsten"
+
+msgctxt "#40617"
+msgid "Trakt: Re-authorize required. Your token was issued with different client credentials. Please re-authorize Trakt in settings."
+msgstr "Trakt: Opnieuw autoriseren is vereist. Je token is uitgegeven met andere clientgegevens. Autoriseer Trakt opnieuw via de instellingen."
+
+msgctxt "#40618"
+msgid "Enable scrobbling"
+msgstr "Scrobblen inschakelen"
+
+msgctxt "#40619"
+msgid "Show notification on scrobble"
+msgstr "Melding tonen bij scrobblen"
+
+msgctxt "#40620"
+msgid "Simkl scrobbles"
+msgstr "Simkl-scrobbles"
+
+msgctxt "#40621"
+msgid "MDBList"
+msgstr "MDBList"
+
+msgctxt "#40622"
+msgid "Online Services"
+msgstr "Online diensten"
+
+msgctxt "#40623"
+msgid "Scrobble & Resume Points"
+msgstr "Scrobble- en hervatpunten"
+
+msgctxt "#40624"
+msgid "Local"
+msgstr "Lokaal"
+
+msgctxt "#40625"
+msgid "Also mark watched on Trakt"
+msgstr "Ook als bekeken markeren op Trakt"
+
+msgctxt "#40626"
+msgid "Also mark watched on Simkl"
+msgstr "Ook als bekeken markeren op Simkl"
+
+msgctxt "#40627"
+msgid "Also mark watched on MDBList"
+msgstr "Ook als bekeken markeren op MDBList"
+
+msgctxt "#40628"
+msgid "Show Scrobble Notification"
+msgstr "Scrobblemelding tonen"
+
+msgctxt "#40629"
+msgid "Also mark watched on:"
+msgstr "Ook als bekeken markeren op:"
+
+msgctxt "#40630"
+msgid "MDBList sync interval (in minutes)"
+msgstr "MDBList-synchronisatie-interval (in minuten)"
+
+msgctxt "#40631"
+msgid "MDBList Mark as Watched"
+msgstr "MDBList: markeren als bekeken"
+
+msgctxt "#40632"
+msgid "MDBList Mark as Unwatched"
+msgstr "MDBList: markeren als niet bekeken"
+
+msgctxt "#40633"
+msgid "Service Selection"
+msgstr "Serviceselectie"
+
+msgctxt "#40634"
+msgid "Watch History & Indicators"
+msgstr "Kijkgeschiedenis en indicatoren"
+
+msgctxt "#40635"
+msgid "[B]MDBList Management Tools[/B]"
+msgstr "[B]MDBList-beheertools[/B]"
+
+msgctxt "#40636"
+msgid "MDBList Management Tools"
+msgstr "MDBList-beheertools"
+
+msgctxt "#40637"
+msgid "[COLOR %s][B]Force MDBList Sync to local database[/B][/COLOR]"
+msgstr "[COLOR %s][B]MDBList-synchronisatie naar lokale database forceren[/B][/COLOR]"
+
+msgctxt "#40638"
+msgid "[COLOR %s][B]Watchlist Manager - Movies[/B][/COLOR]"
+msgstr "[COLOR %s][B]Kijklijstbeheer - films[/B][/COLOR]"
+
+msgctxt "#40639"
+msgid "[COLOR %s][B]Watchlist Manager - Shows[/B][/COLOR]"
+msgstr "[COLOR %s][B]Kijklijstbeheer - series[/B][/COLOR]"
+
+msgctxt "#40640"
+msgid "%s Failed to Mark As Watched On MDBList"
+msgstr "%s kon niet als bekeken worden gemarkeerd op MDBList"
+
+msgctxt "#40641"
+msgid "%s Marked As Watched On MDBList"
+msgstr "%s is als bekeken gemarkeerd op MDBList"
+
+msgctxt "#40642"
+msgid "%s Failed to Mark As Unwatched On MDBList"
+msgstr "%s kon niet als niet-bekeken worden gemarkeerd op MDBList"
+
+msgctxt "#40643"
+msgid "%s Marked As Unwatched On MDBList"
+msgstr "%s is als niet-bekeken gemarkeerd op MDBList"
+
+msgctxt "#40644"
+msgid "Mark Watched/Unwatched Notifications"
+msgstr "Meldingen voor bekijken/niet meer bekijken"
+
+msgctxt "#40645"
+msgid "MDBList Progress Shows"
+msgstr "MDBList-voortgang series"
+
+msgctxt "#40646"
+msgid "MDBList Progress Episodes"
+msgstr "MDBList-voortgang afleveringen"
+
+msgctxt "#40649"
+msgid "MDBList Manager"
+msgstr "MDBList-beheer"
+
+msgctxt "#40650"
+msgid "Caching Progress Dialog"
+msgstr "Voortgangsvenster voor cachen"
+
+msgctxt "#40651"
+msgid "MDBList Progress Show unaired episodes"
+msgstr "Toon niet-uitgezonden afleveringen in MDBList-voortgang"
+
+msgctxt "#40652"
+msgid "MDBList Upcoming Progress prepend date"
+msgstr "Datum toevoegen aan aankomende MDBList-voortgang"
+
+msgctxt "#40653"
+msgid "Show In-Progress Episodes"
+msgstr "Toon afleveringen die bezig zijn"
+
+msgctxt "#40654"
+msgid "Show In-Progress Shows"
+msgstr "Toon series die bezig zijn"
+
+msgctxt "#40655"
+msgid "Hide Watched in Collection"
+msgstr "Bekeken items in collectie verbergen"
+
+msgctxt "#40656"
+msgid "Simkl: Scrobbled"
+msgstr "Simkl: gescrobbled"
+
+msgctxt "#40657"
+msgid "MDBList: Scrobbled"
+msgstr "MDBList: gescrobbled"
+
+msgctxt "#40658"
+msgid "Local: In-Progress Shows"
+msgstr "Lokaal: series die bezig zijn"
+
+msgctxt "#40659"
+msgid "Local: In-Progress Episodes"
+msgstr "Lokaal: afleveringen die bezig zijn"
+
+msgctxt "#40660"
+msgid "[COLOR %s][B]Force MDBList Sync to local database[/B][/COLOR]"
+msgstr "[COLOR %s][B]MDBList-synchronisatie naar lokale database forceren[/B][/COLOR]"
+
+msgctxt "#40661"
+msgid "New TV Shows (TMDb)"
+msgstr "Nieuwe series (TMDb)"
+
+msgctxt "#40662"
+msgid "Batch Thread Limit"
+msgstr "Limiet voor batchthreads"
+
+msgctxt "#40663"
+msgid "Unlimited Batch Threads"
+msgstr "Onbeperkt aantal batchthreads"
+
+msgctxt "#40664"
+msgid "Visit offcloud.com/activate and enter the code shown"
+msgstr "Ga naar offcloud.com/activate en voer de getoonde code in"
+
+msgctxt "#40665"
+msgid "Performance"
+msgstr "Prestaties"
+
+msgctxt "#40667"
+msgid "Remove AI Upscaled Sources"
+msgstr "Door AI opgeschaalde bronnen verwijderen"
+
+msgctxt "#40668"
+msgid "MDBList Liked Lists"
+msgstr "Gelikete MDBList-lijsten"
+
+msgctxt "#40669"
+msgid "Authorize MDBList"
+msgstr "MDBList autoriseren"
+
+msgctxt "#40670"
+msgid "Revoke MDBList Authorization"
+msgstr "MDBList-autorisatie intrekken"
+
+msgctxt "#40672"
+msgid "Source Sort Order"
+msgstr "Sorteervolgorde van bronnen"
+
+msgctxt "#40673"
+msgid "Quality, Provider, Size"
+msgstr "Kwaliteit, provider, bestandsgrootte"
+
+msgctxt "#40674"
+msgid "Quality, Size, Provider"
+msgstr "Kwaliteit, bestandsgrootte, provider"
+
+msgctxt "#40675"
+msgid "Provider, Quality, Size"
+msgstr "Provider, kwaliteit, bestandsgrootte"
+
+msgctxt "#40676"
+msgid "Provider, Size, Quality"
+msgstr "Provider, bestandsgrootte, kwaliteit"
+
+msgctxt "#40677"
+msgid "Size, Quality, Provider"
+msgstr "Bestandsgrootte, kwaliteit, provider"
+
+msgctxt "#40678"
+msgid "Size, Provider, Quality"
+msgstr "Bestandsgrootte, provider, kwaliteit"
+
+msgctxt "#40679"
+msgid "Show Year in TV Show Title"
+msgstr "Jaar tonen in serietitel"
+
+msgctxt "#40680"
+msgid "Filter Common Infringing Filenames"
+msgstr "Veelvoorkomende inbreukmakende bestandsnamen filteren"
+
+msgctxt "#40681"
+msgid "User Lists (MDBList)"
+msgstr "Gebruikerslijsten (MDBList)"
+
+msgctxt "#40682"
+msgid "Watchlist (MDBList)"
+msgstr "Kijklijst (MDBList)"
+
+msgctxt "#40683"
+msgid "Liked Lists (MDBList)"
+msgstr "Gelikete lijsten (MDBList)"
+
+msgctxt "#40684"
+msgid "Progress Shows (MDBList)"
+msgstr "Voortgang series (MDBList)"
+
+msgctxt "#40685"
+msgid "Progress Episodes (MDBList)"
+msgstr "Voortgang afleveringen (MDBList)"
+
+msgctxt "#40686"
+msgid "Finish Watching (MDBList)"
+msgstr "Verder kijken (MDBList)"
+
+msgctxt "#40687"
+msgid "Finish Watching (Trakt)"
+msgstr "Verder kijken (Trakt)"
+
+msgctxt "#40688"
+msgid "Progress Episodes (Trakt)"
+msgstr "Voortgang afleveringen (Trakt)"
+
+msgctxt "#40689"
+msgid "Progress Shows (Trakt)"
+msgstr "Voortgang series (Trakt)"
+
+msgctxt "#40690"
+msgid "Watched Shows (Trakt)"
+msgstr "Bekeken series (Trakt)"
+
+msgctxt "#40691"
+msgid "Upcoming Progress (Trakt)"
+msgstr "Aankomende voortgang (Trakt)"
+
+msgctxt "#40692"
+msgid "Recent Episodes (Trakt)"
+msgstr "Recente afleveringen (Trakt)"
+
+msgctxt "#40693"
+msgid "Upcoming Episodes (Trakt)"
+msgstr "Aankomende afleveringen (Trakt)"
+
+msgctxt "#40694"
+msgid "Season Premieres (Trakt)"
+msgstr "Seizoenspremières (Trakt)"
+
+msgctxt "#40695"
+msgid "History (Trakt)"
+msgstr "Geschiedenis (Trakt)"
+
+msgctxt "#40696"
+msgid "Watchlist (Trakt)"
+msgstr "Kijklijst (Trakt)"
+
+msgctxt "#40697"
+msgid "Collection (Trakt)"
+msgstr "Collectie (Trakt)"
+
+msgctxt "#40698"
+msgid "My Liked Lists (Trakt)"
+msgstr "Mijn gelikete lijsten (Trakt)"
+
+msgctxt "#40699"
+msgid "User Lists"
+msgstr "Gebruikerslijsten"
+
+msgctxt "#40700"
+msgid "Watchlist"
+msgstr "Kijklijst"
+
+msgctxt "#40701"
+msgid "Liked Lists"
+msgstr "Gelikete lijsten"
+
+msgctxt "#40702"
+msgid "Trending Today"
+msgstr "Trending vandaag"
+
+msgctxt "#40703"
+msgid "Trending Weekly"
+msgstr "Trending deze week"
+
+msgctxt "#40704"
+msgid "Prefer Smaller File Sizes"
+msgstr "Kleinere bestanden verkiezen"
+
+msgctxt "#40705"
+msgid "Cloud Sources First"
+msgstr "Cloudbronnen eerst"
+
+msgctxt "#40706"
+msgid "Collection (MDBList)"
+msgstr "Collectie (MDBList)"
+
+msgctxt "#40707"
+msgid "Add to [COLOR %s][B]MDBList Collection[/B][/COLOR]"
+msgstr "Toevoegen aan [COLOR %s][B]MDBList-collectie[/B][/COLOR]"
+
+msgctxt "#40708"
+msgid "Remove from [COLOR %s][B]MDBList Collection[/B][/COLOR]"
+msgstr "Verwijderen uit [COLOR %s][B]MDBList-collectie[/B][/COLOR]"
+
+msgctxt "#40709"
+msgid "Collection Manager - Movies"
+msgstr "Collectiebeheer - films"
+
+msgctxt "#40710"
+msgid "Collection Manager - Shows"
+msgstr "Collectiebeheer - series"
+
+msgctxt "#40711"
+msgid "Official Lists (MDBList)"
+msgstr "Officiële lijsten (MDBList)"
+
+msgctxt "#40712"
+msgid "Add to [COLOR %s][B]MDBList Dropped[/B][/COLOR]"
+msgstr "Toevoegen aan [COLOR %s][B]MDBList gestopt[/B][/COLOR]"
+
+msgctxt "#40713"
+msgid "Remove from [COLOR %s][B]MDBList Dropped[/B][/COLOR]"
+msgstr "Verwijderen uit [COLOR %s][B]MDBList gestopt[/B][/COLOR]"
+
+msgctxt "#40714"
+msgid "[COLOR %s][B]Dropped Manager - Shows[/B][/COLOR]"
+msgstr "[COLOR %s][B]Beheer gestopte series[/B][/COLOR]"
+
+msgctxt "#40715"
+msgid "Watched Shows (MDBList)"
+msgstr "Bekeken series (MDBList)"
+
+msgctxt "#40716"
+msgid "Watched Movies (MDBList)"
+msgstr "Bekeken films (MDBList)"
+
+msgctxt "#40717"
+msgid "Upcoming Episodes (MDBList)"
+msgstr "Aankomende afleveringen (MDBList)"
+
+msgctxt "#40718"
+msgid "Custom"
+msgstr "Aangepast"
+
+msgctxt "#40719"
+msgid "Custom Base URL"
+msgstr "Aangepaste basis-URL"
+
+msgctxt "#40720"
+msgid "Custom Client ID"
+msgstr "Aangepaste client-ID"
+
+msgctxt "#40721"
+msgid "Custom Client Secret"
+msgstr "Aangepast clientgeheim"
+
+msgctxt "#40722"
+msgid "Custom Username"
+msgstr "Aangepaste gebruikersnaam"
+
+msgctxt "#40723"
+msgid "Also mark watched on Custom"
+msgstr "Ook als bekeken markeren op aangepaste service"
+
+msgctxt "#40724"
+msgid "Revoke Custom Authorization"
+msgstr "Autorisatie van aangepaste service intrekken"
+
+msgctxt "#40726"
+msgid "Custom sync interval (in minutes)"
+msgstr "Synchronisatie-interval van aangepaste service (in minuten)"
+
+msgctxt "#40727"
+msgid "Custom Progress Show unaired episodes"
+msgstr "Toon niet-uitgezonden afleveringen in voortgang van aangepaste service"
+
+msgctxt "#40728"
+msgid "Custom Upcoming Progress prepend date"
+msgstr "Datum toevoegen aan aankomende voortgang van aangepaste service"
+
+msgctxt "#40729"
+msgid "%s Marked As Watched On %s"
+msgstr "%s is als bekeken gemarkeerd op %s"
+
+msgctxt "#40730"
+msgid "%s Failed to Mark As Watched On %s"
+msgstr "%s kon niet als bekeken worden gemarkeerd op %s"
+
+msgctxt "#40731"
+msgid "%s Marked As Unwatched On %s"
+msgstr "%s is als niet-bekeken gemarkeerd op %s"
+
+msgctxt "#40732"
+msgid "%s Failed to Mark As Unwatched On %s"
+msgstr "%s kon niet als niet-bekeken worden gemarkeerd op %s"
+
+msgctxt "#40733"
+msgid "[B]Custom Management Tools[/B]"
+msgstr "[B]Beheertools voor aangepaste service[/B]"
+
+msgctxt "#40734"
+msgid "Custom Management Tools"
+msgstr "Beheertools voor aangepaste service"
+
+msgctxt "#40735"
+msgid "[COLOR %s][B]Force Custom Sync to local database[/B][/COLOR]"
+msgstr "[COLOR %s][B]Synchronisatie van aangepaste service naar lokale database forceren[/B][/COLOR]"
+
+msgctxt "#40736"
+msgid "Watchlist (Custom)"
+msgstr "Kijklijst (aangepast)"
+
+msgctxt "#40737"
+msgid "Collection (Custom)"
+msgstr "Collectie (aangepast)"
+
+msgctxt "#40738"
+msgid "Watched Shows (Custom)"
+msgstr "Bekeken series (aangepast)"
+
+msgctxt "#40739"
+msgid "Progress Shows (Custom)"
+msgstr "Voortgang series (aangepast)"
+
+msgctxt "#40740"
+msgid "Progress Episodes (Custom)"
+msgstr "Voortgang afleveringen (aangepast)"
+
+msgctxt "#40741"
+msgid "Unfinished (Custom)"
+msgstr "Niet afgerond (aangepast)"
+
+msgctxt "#40742"
+msgid "Recent Episodes (Custom)"
+msgstr "Recente afleveringen (aangepast)"
+
+msgctxt "#40743"
+msgid "Upcoming Episodes (Custom)"
+msgstr "Aankomende afleveringen (aangepast)"
+
+msgctxt "#40744"
+msgid "Season Premieres (Custom)"
+msgstr "Seizoenspremières (aangepast)"
+
+msgctxt "#40745"
+msgid "Watched Movies (Custom)"
+msgstr "Bekeken films (aangepast)"
+
+msgctxt "#40746"
+msgid "Add item to your [COLOR %s][B]Custom Watchlist[/B][/COLOR]"
+msgstr "Item toevoegen aan je [COLOR %s][B]aangepaste kijklijst[/B][/COLOR]"
+
+msgctxt "#40747"
+msgid "Remove item from your [COLOR %s][B]Custom Watchlist[/B][/COLOR]"
+msgstr "Item verwijderen uit je [COLOR %s][B]aangepaste kijklijst[/B][/COLOR]"
+
+msgctxt "#40748"
+msgid "Add to [COLOR %s][B]Custom Collection[/B][/COLOR]"
+msgstr "Toevoegen aan [COLOR %s][B]aangepaste collectie[/B][/COLOR]"
+
+msgctxt "#40749"
+msgid "Remove from [COLOR %s][B]Custom Collection[/B][/COLOR]"
+msgstr "Verwijderen uit [COLOR %s][B]aangepaste collectie[/B][/COLOR]"
+
+msgctxt "#40750"
+msgid "Custom Manager"
+msgstr "Beheer van aangepaste service"
+
+msgctxt "#40751"
+msgid "Custom Service Name (blank = Custom)"
+msgstr "Naam van aangepaste service (leeg = Custom)"
+
+msgctxt "#40752"
+msgid "%s Manager"
+msgstr "%s-beheer"
+
+msgctxt "#40812"
+msgid "Enable Skip Intro"
+msgstr "Intro overslaan inschakelen"
+
+msgctxt "#40813"
+msgid "Skip Intro"
+msgstr "Intro overslaan"
+
+msgctxt "#40814"
+msgid "Shows a Skip Intro button when community-provided timing data is available for the playing episode."
+msgstr "Toont een knop om de intro over te slaan wanneer er door de community aangeleverde timinggegevens beschikbaar zijn voor de afgespeelde aflevering."
+
+msgctxt "#40815"
+msgid "Online Credits Timestamp"
+msgstr "Online tijdstip van aftiteling"
+
+msgctxt "#40816"
+msgid "Fallback Time Before End (Seconds)"
+msgstr "Reservetijd vóór het einde (seconden)"
+
+msgctxt "#40817"
+msgid "When the online services have no credits timestamp, show Play Next this many seconds before the episode ends."
+msgstr "Wanneer online diensten geen tijdstip voor de aftiteling hebben, wordt 'Volgende afspelen' zoveel seconden vóór het einde van de aflevering getoond."
+
+msgctxt "#40818"
+msgid "Closes in %s seconds"
+msgstr "Sluit over %s seconden"
+
+msgctxt "#40819"
+msgid "Enable Skip Recap"
+msgstr "Samenvatting overslaan inschakelen"
+
+msgctxt "#40820"
+msgid "Skip Recap?"
+msgstr "Samenvatting overslaan?"
+
+msgctxt "#40821"
+msgid "Shows a Skip Recap button when community-provided timing data is available for the playing episode."
+msgstr "Toont een knop om de samenvatting over te slaan wanneer er door de community aangeleverde timinggegevens beschikbaar zijn voor de afgespeelde aflevering."
+
+msgctxt "#40822"
+msgid "Read-only integration (another add-on reports playback)"
+msgstr "Alleen-lezenintegratie (een andere add-on meldt het afspelen)"
+
+msgctxt "#40823"
+msgid "Allows Umbrella to read Floppy indicators, lists, and resume information while preventing Umbrella from reporting playback or automatically marking items watched during playback."
+msgstr "Hiermee kan Umbrella Floppy-indicatoren, lijsten en hervatinformatie lezen. Umbrella meldt zelf geen afspeelactiviteit en markeert items tijdens het afspelen niet automatisch als bekeken."
+
+msgctxt "#40824"
+msgid "Automatically skip intro"
+msgstr "Intro automatisch overslaan"
+
+msgctxt "#40825"
+msgid "Automatically skips intros without prompting when timing data is available. Works independently of the Skip Intro button setting."
+msgstr "Slaat intro's automatisch over zonder bevestiging wanneer timinggegevens beschikbaar zijn. Dit werkt onafhankelijk van de instelling voor de knop Intro overslaan."
+
+msgctxt "#40826"
+msgid "Automatically skip recap"
+msgstr "Samenvatting automatisch overslaan"
+
+msgctxt "#40827"
+msgid "Automatically skips recaps without prompting when timing data is available. Works independently of the Skip Recap button setting."
+msgstr "Slaat samenvattingen automatisch over zonder bevestiging wanneer timinggegevens beschikbaar zijn. Dit werkt onafhankelijk van de instelling voor de knop Samenvatting overslaan."
+
+msgctxt "#40828"
+msgid "Shared service options"
+msgstr "Gedeelde serviceopties"
+
+msgctxt "#40829"
+msgid "Search Movies & TV Shows"
+msgstr "Films en tv-series zoeken"
+
+msgctxt "#40830"
+msgid "Export Settings"
+msgstr "Instellingen exporteren"
+
+msgctxt "#40831"
+msgid "Import Settings"
+msgstr "Instellingen importeren"
+
+msgctxt "#40832"
+msgid "Settings exported. Only accounts selected in the export wizard are included."
+msgstr "Instellingen geëxporteerd. Alleen de accounts die in de exportwizard zijn geselecteerd, zijn opgenomen."
+
+msgctxt "#40833"
+msgid "Apply this settings backup? Accounts not included in the backup will be kept. A preference-only rollback copy will be saved before importing."
+msgstr "Deze back-up van instellingen toepassen? Accounts die niet in de back-up staan, blijven behouden. Vóór het importeren wordt een herstelkopie met alleen voorkeuren opgeslagen."
+
+msgctxt "#40834"
+msgid "Settings imported. Restart Kodi to apply all changes. Transferred accounts may need authorization again if the service rejects their saved session."
+msgstr "Instellingen geïmporteerd. Start Kodi opnieuw om alle wijzigingen toe te passen. Overgezette accounts moeten mogelijk opnieuw worden geautoriseerd als de dienst de opgeslagen sessie weigert."
+
+msgctxt "#40835"
+msgid "Could not complete the preference backup or import. Check the file and destination permissions."
+msgstr "De back-up van voorkeuren of het importeren kon niet worden voltooid. Controleer het bestand en de machtigingen van de bestemming."
+
+msgctxt "#40836"
+msgid "This backup will contain readable credentials for: %s. Store it privately. Continue?"
+msgstr "Deze back-up bevat leesbare inloggegevens voor: %s. Bewaar het bestand op een veilige, privéplek. Doorgaan?"
+
+msgctxt "#40837"
+msgid "Include account and dependent settings"
+msgstr "Account- en bijbehorende instellingen opnemen"
+
+msgctxt "#40838"
+msgid "Leave out account and dependent settings"
+msgstr "Account- en bijbehorende instellingen weglaten"
+
+msgctxt "#40839"
+msgid "Cancel export"
+msgstr "Exporteren annuleren"
+
+msgctxt "#40840"
+msgid "Replace account information for: %s. Continue only if you trust this backup."
+msgstr "Accountgegevens vervangen voor: %s. Ga alleen door als je deze back-up vertrouwt."
+
+msgctxt "#40841"
+msgid "This account is not configured. Its dependent settings will be left out of the backup."
+msgstr "Dit account is niet ingesteld. De bijbehorende instellingen worden niet in de back-up opgenomen."
+
+msgctxt "#40842"
+msgid "Date"
+msgstr "Datum"
+
+msgctxt "#40843"
+msgid "Date, Day and Time"
+msgstr "Datum, dag en tijd"
+
+msgctxt "#40844"
+msgid "Prefer Dolby audio"
+msgstr "Voorkeur geven aan Dolby-audio"
+
+msgctxt "#40845"
+msgid "Prefer Atmos, TrueHD, Dolby Digital Plus and Dolby Digital within quality and provider groups, ahead of file size. Other audio formats remain available as fallback. Audio formats are identified from release names."
+msgstr "Geef binnen groepen met dezelfde kwaliteit en provider de voorkeur aan Atmos, TrueHD, Dolby Digital Plus en Dolby Digital boven bestandsgrootte. Andere audioformaten blijven beschikbaar als alternatief. Audioformaten worden herkend aan de releasenaam."
+
+msgctxt "#40846"
+msgid "Year (IMDb)"
+msgstr "Jaar (IMDb)"
+
+msgctxt "#40847"
+msgid "Most voted"
+msgstr "Meeste stemmen"
+
+msgctxt "#40848"
+msgid "Popular"
+msgstr "Populairst"
+
+msgctxt "#40849"
+msgid "Highest rated"
+msgstr "Hoogst beoordeeld"
+
+msgctxt "#40850"
+msgid "TMDb movie years: minimum votes"
+msgstr "TMDb-filmjaren: minimumaantal stemmen"
+
+msgctxt "#40851"
+msgid "IMDb movie years: minimum votes"
+msgstr "IMDb-filmjaren: minimumaantal stemmen"
+
+msgctxt "#40852"
+msgid "IMDb year browsing is unavailable. Please try again later or use TMDb year browsing."
+msgstr "IMDb-navigatie per jaar is niet beschikbaar. Probeer het later opnieuw of gebruik de navigatie per jaar van TMDb."
+
+msgctxt "#40853"
+msgid "Higher values favor established movies. Lower values include more recent, older and less widely rated movies. Applies to movie year browsing with any sort order. Original-language and origin-country filters also apply."
+msgstr "Hogere waarden geven de voorkeur aan gevestigde films. Lagere waarden nemen ook recentere, oudere en minder beoordeelde films mee. Geldt voor filmnavigatie per jaar, ongeacht de sorteervolgorde. Filters voor oorspronkelijke taal en land van herkomst blijven van toepassing."
+
+msgctxt "#40854"
+msgid "Movie year sort order"
+msgstr "Sorteervolgorde van films per jaar"
+
+msgctxt "#40855"
+msgid "Sort both TMDb and IMDb movie year results by Popular, Most voted or Highest rated. Defaults to Popular. Minimum vote counts still apply."
+msgstr "Sorteer filmresultaten per jaar van TMDb en IMDb op Populairst, Meeste stemmen of Hoogst gewaardeerd. Standaard is Populairst. Het minimumaantal stemmen blijft van toepassing."
+
+msgctxt "#40856"
+msgid "TV year sort order"
+msgstr "Sorteervolgorde van series per jaar"
+
+msgctxt "#40857"
+msgid "TMDb TV years: minimum votes"
+msgstr "TMDb-series per jaar: minimumaantal stemmen"
+
+msgctxt "#40858"
+msgid "IMDb TV years: minimum votes"
+msgstr "IMDb-series per jaar: minimumaantal stemmen"
+
+msgctxt "#40859"
+msgid "IMDb TV year browsing is unavailable. Please try again later or use TMDb year browsing."
+msgstr "IMDb-navigatie voor series per jaar is niet beschikbaar. Probeer het later opnieuw of gebruik de navigatie per jaar van TMDb."
+
+msgctxt "#40860"
+msgid "Sort both TMDb and IMDb TV year results by Popular, Most voted or Highest rated. Defaults to Popular. Years refer to when a series first premiered, not every year it aired."
+msgstr "Sorteer serieresultaten per jaar van TMDb en IMDb op Populairst, Meeste stemmen of Hoogst gewaardeerd. Standaard is Populairst. Het jaar verwijst naar de eerste première van een serie, niet naar elk jaar waarin deze werd uitgezonden."
+
+msgctxt "#40861"
+msgid "Higher values favor established TV shows. Lower values include more recent and less widely rated shows. Original-language and origin-country filters also apply."
+msgstr "Hogere waarden geven de voorkeur aan gevestigde series. Lagere waarden nemen ook recentere en minder beoordeelde series mee. Filters voor oorspronkelijke taal en land van herkomst blijven van toepassing."
+
+msgctxt "#40862"
+msgid "Authorize Floppy with OAuth"
+msgstr "Floppy autoriseren met OAuth"
+
+msgctxt "#40863"
+msgid "Register Umbrella with your Floppy server and approve the displayed code in a browser. Existing API-key credentials remain until authorization succeeds."
+msgstr "Registreer Umbrella bij je Floppy-server en keur de weergegeven code goed in een browser. Bestaande API-sleutelgegevens blijven behouden totdat de autorisatie is geslaagd."
+
+msgctxt "#40864"
+msgid "Check Floppy API key (legacy)"
+msgstr "Floppy API-sleutel controleren (verouderd)"
+
+msgctxt "#40865"
+msgid "Movie"
+msgstr "Film"
+
+msgctxt "#40866"
+msgid "TV Show"
+msgstr "Serie"
+
+msgctxt "#40867"
+msgid "Download Manager"
+msgstr "Downloadbeheer"
+
+msgctxt "#40868"
+msgid "View download progress and recent results. Select a download to cancel, remove or resume it when supported. Resume requires a local partial file and a valid server link, and remains available after Kodi restarts."
+msgstr "Bekijk de downloadvoortgang en recente resultaten. Selecteer een download om deze te annuleren, te verwijderen of te hervatten, indien ondersteund. Hervatten vereist een lokaal gedeeltelijk bestand en een geldige serverlink; deze optie blijft beschikbaar nadat Kodi opnieuw is gestart."
+
+msgctxt "#40869"
+msgid "[COLOR %s][B]Clean up finished items in MDBList Finish Watching[/B][/COLOR]"
+msgstr "[COLOR %s][B]Afgeronde items opruimen in MDBList Verder kijken[/B][/COLOR]"
+
+msgctxt "#40870"
+msgid "Clean up finished items in MDBList Finish Watching"
+msgstr "Afgeronde items opruimen in MDBList Verder kijken"
+
+msgctxt "#40871"
+msgid "Allows Umbrella to read Trakt indicators, lists, and resume information while preventing Umbrella from reporting playback or automatically marking items watched during playback. Use this when another add-on, such as the Trakt add-on, reports your playback."
+msgstr "Hiermee kan Umbrella Trakt-indicatoren, lijsten en hervatinformatie lezen, terwijl Umbrella geen afspeelactiviteit doorgeeft en items tijdens het afspelen niet automatisch als bekeken markeert. Gebruik dit wanneer een andere add-on, zoals de Trakt-add-on, je afspeelactiviteit registreert."
+
+msgctxt "#30003"
+msgid "Context Menu Settings"
+msgstr "Contextmenu-instellingen"
+
+msgctxt "#32302"
+msgid "Disabled"
+msgstr "Uitgeschakeld"
