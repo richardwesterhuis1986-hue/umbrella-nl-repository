@@ -1775,13 +1775,7 @@ msgctxt "#32529"
 msgid "[B]My Accounts - Show Changelog[/B]"
 msgstr "[B]Mijn accounts - Changelog weergeven[/B]"
 
-msgctxt "#32530"
-msgid ""
-msgstr ""
 
-msgctxt "#32531"
-msgid ""
-msgstr ""
 
 msgctxt "#32532"
 msgid "[B]View Kodi Log File[/B]"
@@ -3379,9 +3373,6 @@ msgctxt "#40133"
 msgid "Premiumize Authorization Revoked"
 msgstr "Premiumize autorisatie ingetrokken"
 
-msgctxt "#40134"
-msgid ""
-msgstr ""
 
 msgctxt "#40135"
 msgid "Do not show removed duplicates popup"
@@ -4403,9 +4394,6 @@ msgctxt "#40389"
 msgid "Trending Recently Released"
 msgstr "Trending recent uitgebracht"
 
-msgctxt "#40390"
-msgid ""
-msgstr ""
 
 msgctxt "#40391"
 msgid "Enable library (Marked Watched) sync"
