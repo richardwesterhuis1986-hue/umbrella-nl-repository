@@ -175,6 +175,68 @@ def count_untranslated_entries(po_text: str) -> int:
     return untranslated
 
 
+def read_supplemental_id_map(supplemental_text: str) -> dict[str, str]:
+    """Return user-facing label text to Kodi string-ID mappings."""
+    mapping: dict[str, str] = {}
+    for block in re.split(r"\n\s*\n", supplemental_text):
+        fields = read_po_fields(block)
+        context = fields.get("msgctxt", "")
+        msgid = fields.get("msgid", "")
+        if context.startswith("#") and context[1:].isdigit() and msgid:
+            mapping[msgid] = context[1:]
+    return mapping
+
+
+def localize_settings_xml(xml_text: str, supplemental_text: str) -> tuple[str, int]:
+    """Add translated label IDs to settings option values while preserving stored values."""
+    label_ids = read_supplemental_id_map(supplemental_text)
+    changed = 0
+
+    def replace_option(match: re.Match) -> str:
+        nonlocal changed
+        attributes, value = match.group(1), match.group(2)
+        if re.search(r"\blabel\s*=", attributes):
+            return match.group(0)
+        label_id = label_ids.get(value.strip())
+        if not label_id:
+            return match.group(0)
+        changed += 1
+        return '<option{} label="{}">{}</option>'.format(
+            attributes, label_id, value
+        )
+
+    localized = re.sub(
+        r"<option\b([^>]*)>([\s\S]*?)</option>",
+        replace_option,
+        xml_text,
+    )
+    ET.fromstring(localized)
+    return localized, changed
+
+
+def localize_context_menu_labels(xml_text: str, supplemental_text: str) -> tuple[str, int]:
+    """Replace hard-coded English add-on context labels with $ADDON language IDs."""
+    label_ids = read_supplemental_id_map(supplemental_text)
+    changed = 0
+
+    def replace_label(match: re.Match) -> str:
+        nonlocal changed
+        prefix, text, suffix = match.groups()
+        label_id = label_ids.get(text.strip())
+        if not label_id:
+            raise ValueError("Missing Dutch context-menu translation for: {}".format(text))
+        changed += 1
+        return "{}$ADDON[{} {}]{}".format(prefix, ADDON_ID, label_id, suffix)
+
+    localized = re.sub(
+        r"(<label>\$INFO\[Window\(home\)\.Property\(context\.umbrella\.showUmbrella\)\])([^<]*)(</label>)",
+        replace_label,
+        xml_text,
+    )
+    ET.fromstring(localized)
+    return localized, changed
+
+
 def localize_addon_metadata(xml_text: str) -> str:
     """Add Kodi-compliant metadata in en_GB and nl_NL without altering upstream fields."""
     root = ET.fromstring(xml_text)
@@ -338,8 +400,9 @@ def build(
 
     addon_xml_path = source / "addon.xml"
     po_path = source / "resources/language/resource.language.nl_nl/strings.po"
-    if not addon_xml_path.is_file() or not po_path.is_file():
-        raise FileNotFoundError("Upstream add-on is missing addon.xml or Dutch strings.po")
+    settings_path = source / "resources/settings.xml"
+    if not addon_xml_path.is_file() or not po_path.is_file() or not settings_path.is_file():
+        raise FileNotFoundError("Upstream add-on is missing addon.xml, settings.xml or Dutch strings.po")
 
     addon_xml_text = addon_xml_path.read_text(encoding="utf-8")
     match = re.search(r'<addon\b[^>]*\bid="([^"]+)"[^>]*\bversion="([^"]+)"', addon_xml_text)
@@ -389,7 +452,31 @@ def build(
 
     staged_xml = staged_addon / "addon.xml"
     xml_text = staged_xml.read_text(encoding="utf-8")
+    supplemental_po = (
+        SUPPLEMENTAL_PO_FILE.read_text(encoding="utf-8-sig")
+        if SUPPLEMENTAL_PO_FILE.is_file() else ""
+    )
+    xml_text, context_label_count = localize_context_menu_labels(
+        xml_text, supplemental_po
+    ) if supplemental_po else (xml_text, 0)
     xml_text = localize_addon_metadata(xml_text)
+    settings_xml_path = staged_addon / "resources/settings.xml"
+    settings_xml, settings_option_count = localize_settings_xml(
+        settings_xml_path.read_text(encoding="utf-8"), supplemental_po
+    ) if supplemental_po else (settings_xml_path.read_text(encoding="utf-8"), 0)
+    settings_xml_path.write_text(settings_xml, encoding="utf-8")
+    if supplemental_po and context_label_count != 26:
+        raise ValueError(
+            "Expected 26 translated context-menu labels, found {}".format(
+                context_label_count
+            )
+        )
+    if supplemental_po and settings_option_count != 220:
+        raise ValueError(
+            "Expected 220 translated settings options, found {}".format(
+                settings_option_count
+            )
+        )
     xml_text, replacement_count = re.subn(
         r'(<addon\b[^>]*\bversion=")[^"]+(")',
         rf"\g<1>{localized_version}\2",
@@ -508,6 +595,8 @@ De oorspronkelijke add-on-ID blijft `plugin.video.umbrella`. Daardoor blijven in
         "previous_build_fingerprint": previous_fingerprint or None,
         **fingerprint_parts,
         "built_at_utc": datetime.now(timezone.utc).isoformat(),
+        "localized_context_menu_labels": context_label_count,
+        "localized_settings_options": settings_option_count,
         **translation_stats,
     }
     (output / "build-info.json").write_text(json.dumps(info, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
