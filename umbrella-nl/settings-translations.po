@@ -1,7 +1,7 @@
 # Kodi Media Center language file
 # Addon Name: Umbrella
 # Addon id: plugin.video.umbrella
-# Addon Provider: Umbrella
+# Addon Provider: Umbrella NL Community
 msgid ""
 msgstr ""
 "Project-Id-Version: Umbrella NL\n"
@@ -15,10 +15,598 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "#30003"
-msgid "Context Menu Settings"
-msgstr "Contextmenu-instellingen"
+msgctxt "#30999"
+msgid "Umbrella"
+msgstr "Umbrella"
 
-msgctxt "#32302"
-msgid "Disabled"
-msgstr "Uitgeschakeld"
+msgctxt "#30998"
+msgid "Umbrella-Maroon"
+msgstr "Umbrella-Maroon"
+
+msgctxt "#30997"
+msgid "Exodus"
+msgstr "Exodus"
+
+msgctxt "#30996"
+msgid "Exuary"
+msgstr "Exuary"
+
+msgctxt "#30995"
+msgid "Exuary-Red"
+msgstr "Exuary-Red"
+
+msgctxt "#30994"
+msgid "Traditional"
+msgstr "Traditioneel"
+
+msgctxt "#30993"
+msgid "Meta Provider Logos"
+msgstr "Logo's van metaproviders"
+
+msgctxt "#30992"
+msgid "AUTO"
+msgstr "Automatisch"
+
+msgctxt "#30991"
+msgid "English"
+msgstr "Engels"
+
+msgctxt "#30990"
+msgid "Arabic Saudi Arabia"
+msgstr "Arabisch (Saudi-Arabië)"
+
+msgctxt "#30989"
+msgid "Bulgarian"
+msgstr "Bulgaars"
+
+msgctxt "#30988"
+msgid "Chinese"
+msgstr "Chinees"
+
+msgctxt "#30987"
+msgid "Croatian"
+msgstr "Kroatisch"
+
+msgctxt "#30986"
+msgid "Czech"
+msgstr "Tsjechisch"
+
+msgctxt "#30985"
+msgid "Danish"
+msgstr "Deens"
+
+msgctxt "#30984"
+msgid "Dutch"
+msgstr "Nederlands"
+
+msgctxt "#30983"
+msgid "Finnish"
+msgstr "Fins"
+
+msgctxt "#30982"
+msgid "French"
+msgstr "Frans"
+
+msgctxt "#30981"
+msgid "German"
+msgstr "Duits"
+
+msgctxt "#30980"
+msgid "Greek"
+msgstr "Grieks"
+
+msgctxt "#30979"
+msgid "Hebrew"
+msgstr "Hebreeuws"
+
+msgctxt "#30978"
+msgid "Hungarian"
+msgstr "Hongaars"
+
+msgctxt "#30977"
+msgid "Italian"
+msgstr "Italiaans"
+
+msgctxt "#30976"
+msgid "Japanese"
+msgstr "Japans"
+
+msgctxt "#30975"
+msgid "Korean"
+msgstr "Koreaans"
+
+msgctxt "#30974"
+msgid "Norwegian"
+msgstr "Noors"
+
+msgctxt "#30973"
+msgid "Polish"
+msgstr "Pools"
+
+msgctxt "#30972"
+msgid "Portuguese"
+msgstr "Portugees"
+
+msgctxt "#30971"
+msgid "Romanian"
+msgstr "Roemeens"
+
+msgctxt "#30970"
+msgid "Russian"
+msgstr "Russisch"
+
+msgctxt "#30969"
+msgid "Serbian"
+msgstr "Servisch"
+
+msgctxt "#30968"
+msgid "Slovak"
+msgstr "Slowaaks"
+
+msgctxt "#30967"
+msgid "Slovenian"
+msgstr "Sloveens"
+
+msgctxt "#30966"
+msgid "Spanish"
+msgstr "Spaans"
+
+msgctxt "#30965"
+msgid "Swedish"
+msgstr "Zweeds"
+
+msgctxt "#30964"
+msgid "Thai"
+msgstr "Thais"
+
+msgctxt "#30963"
+msgid "Turkish"
+msgstr "Turks"
+
+msgctxt "#30962"
+msgid "Ukrainian"
+msgstr "Oekraïens"
+
+msgctxt "#30961"
+msgid "Australia"
+msgstr "Australië"
+
+msgctxt "#30960"
+msgid "Austria"
+msgstr "Oostenrijk"
+
+msgctxt "#30959"
+msgid "Brazil"
+msgstr "Brazilië"
+
+msgctxt "#30958"
+msgid "Bulgaria"
+msgstr "Bulgarije"
+
+msgctxt "#30957"
+msgid "Canada"
+msgstr "Canada"
+
+msgctxt "#30956"
+msgid "China"
+msgstr "China"
+
+msgctxt "#30955"
+msgid "Denmark"
+msgstr "Denemarken"
+
+msgctxt "#30954"
+msgid "Estonia"
+msgstr "Estland"
+
+msgctxt "#30953"
+msgid "Finland"
+msgstr "Finland"
+
+msgctxt "#30952"
+msgid "France"
+msgstr "Frankrijk"
+
+msgctxt "#30951"
+msgid "Germany"
+msgstr "Duitsland"
+
+msgctxt "#30950"
+msgid "Greece"
+msgstr "Griekenland"
+
+msgctxt "#30949"
+msgid "Hungary"
+msgstr "Hongarije"
+
+msgctxt "#30948"
+msgid "Hong Kong SAR China"
+msgstr "Hongkong"
+
+msgctxt "#30947"
+msgid "India"
+msgstr "India"
+
+msgctxt "#30946"
+msgid "Indonesia"
+msgstr "Indonesië"
+
+msgctxt "#30945"
+msgid "Ireland"
+msgstr "Ierland"
+
+msgctxt "#30944"
+msgid "Italy"
+msgstr "Italië"
+
+msgctxt "#30943"
+msgid "Japan"
+msgstr "Japan"
+
+msgctxt "#30942"
+msgid "Kazakhstan"
+msgstr "Kazachstan"
+
+msgctxt "#30941"
+msgid "Latvia"
+msgstr "Letland"
+
+msgctxt "#30940"
+msgid "Lithuania"
+msgstr "Litouwen"
+
+msgctxt "#30939"
+msgid "Malaysia"
+msgstr "Maleisië"
+
+msgctxt "#30938"
+msgid "Mexico"
+msgstr "Mexico"
+
+msgctxt "#30937"
+msgid "Netherlands"
+msgstr "Nederland"
+
+msgctxt "#30936"
+msgid "New Zealand"
+msgstr "Nieuw-Zeeland"
+
+msgctxt "#30935"
+msgid "Norway"
+msgstr "Noorwegen"
+
+msgctxt "#30934"
+msgid "Philippines"
+msgstr "Filipijnen"
+
+msgctxt "#30933"
+msgid "Poland"
+msgstr "Polen"
+
+msgctxt "#30932"
+msgid "Portugal"
+msgstr "Portugal"
+
+msgctxt "#30931"
+msgid "Romania"
+msgstr "Roemenië"
+
+msgctxt "#30930"
+msgid "Russia"
+msgstr "Rusland"
+
+msgctxt "#30929"
+msgid "Saudi Arabia"
+msgstr "Saudi-Arabië"
+
+msgctxt "#30928"
+msgid "Singapore"
+msgstr "Singapore"
+
+msgctxt "#30927"
+msgid "Slovakia"
+msgstr "Slowakije"
+
+msgctxt "#30926"
+msgid "South Africa"
+msgstr "Zuid-Afrika"
+
+msgctxt "#30925"
+msgid "South Korea"
+msgstr "Zuid-Korea"
+
+msgctxt "#30924"
+msgid "Spain"
+msgstr "Spanje"
+
+msgctxt "#30923"
+msgid "Sweden"
+msgstr "Zweden"
+
+msgctxt "#30922"
+msgid "Switzerland"
+msgstr "Zwitserland"
+
+msgctxt "#30921"
+msgid "Taiwan"
+msgstr "Taiwan"
+
+msgctxt "#30920"
+msgid "Thailand"
+msgstr "Thailand"
+
+msgctxt "#30919"
+msgid "Turkey"
+msgstr "Turkije"
+
+msgctxt "#30918"
+msgid "Ukraine"
+msgstr "Oekraïne"
+
+msgctxt "#30917"
+msgid "United Arab Emirates"
+msgstr "Verenigde Arabische Emiraten"
+
+msgctxt "#30916"
+msgid "United Kingdom"
+msgstr "Verenigd Koninkrijk"
+
+msgctxt "#30915"
+msgid "United States"
+msgstr "Verenigde Staten"
+
+msgctxt "#30914"
+msgid "Vietnam"
+msgstr "Vietnam"
+
+msgctxt "#30913"
+msgid "Afrikaans"
+msgstr "Afrikaans"
+
+msgctxt "#30912"
+msgid "Albanian"
+msgstr "Albanees"
+
+msgctxt "#30911"
+msgid "Arabic"
+msgstr "Arabisch"
+
+msgctxt "#30910"
+msgid "Armenian"
+msgstr "Armeens"
+
+msgctxt "#30909"
+msgid "Basque"
+msgstr "Baskisch"
+
+msgctxt "#30908"
+msgid "Bengali"
+msgstr "Bengaals"
+
+msgctxt "#30907"
+msgid "Bosnian"
+msgstr "Bosnisch"
+
+msgctxt "#30906"
+msgid "Breton"
+msgstr "Bretons"
+
+msgctxt "#30905"
+msgid "Burmese"
+msgstr "Birmees"
+
+msgctxt "#30904"
+msgid "Catalan"
+msgstr "Catalaans"
+
+msgctxt "#30903"
+msgid "Esperanto"
+msgstr "Esperanto"
+
+msgctxt "#30902"
+msgid "Estonian"
+msgstr "Ests"
+
+msgctxt "#30901"
+msgid "Galician"
+msgstr "Galicisch"
+
+msgctxt "#30900"
+msgid "Georgian"
+msgstr "Georgisch"
+
+msgctxt "#30899"
+msgid "Hindi"
+msgstr "Hindi"
+
+msgctxt "#30898"
+msgid "Icelandic"
+msgstr "IJslands"
+
+msgctxt "#30897"
+msgid "Indonesian"
+msgstr "Indonesisch"
+
+msgctxt "#30896"
+msgid "Kazakh"
+msgstr "Kazachs"
+
+msgctxt "#30895"
+msgid "Khmer"
+msgstr "Khmer"
+
+msgctxt "#30894"
+msgid "Latvian"
+msgstr "Lets"
+
+msgctxt "#30893"
+msgid "Lithuanian"
+msgstr "Litouws"
+
+msgctxt "#30892"
+msgid "Luxembourgish"
+msgstr "Luxemburgs"
+
+msgctxt "#30891"
+msgid "Macedonian"
+msgstr "Macedonisch"
+
+msgctxt "#30890"
+msgid "Malay"
+msgstr "Maleis"
+
+msgctxt "#30889"
+msgid "Malayalam"
+msgstr "Malayalam"
+
+msgctxt "#30888"
+msgid "Manipuri"
+msgstr "Manipuri"
+
+msgctxt "#30887"
+msgid "Mongolian"
+msgstr "Mongools"
+
+msgctxt "#30886"
+msgid "Montenegrin"
+msgstr "Montenegrijns"
+
+msgctxt "#30885"
+msgid "Occitan"
+msgstr "Occitaans"
+
+msgctxt "#30884"
+msgid "Persian"
+msgstr "Perzisch"
+
+msgctxt "#30883"
+msgid "Portuguese(Brazil)"
+msgstr "Portugees (Brazilië)"
+
+msgctxt "#30882"
+msgid "Sinhalese"
+msgstr "Singalees"
+
+msgctxt "#30881"
+msgid "Swahili"
+msgstr "Swahili"
+
+msgctxt "#30880"
+msgid "Syriac"
+msgstr "Syrisch"
+
+msgctxt "#30879"
+msgid "Tagalog"
+msgstr "Tagalog"
+
+msgctxt "#30878"
+msgid "Tamil"
+msgstr "Tamil"
+
+msgctxt "#30877"
+msgid "Telugu"
+msgstr "Telugu"
+
+msgctxt "#30876"
+msgid "Urdu"
+msgstr "Urdu"
+
+msgctxt "#30875"
+msgid "Add to Library"
+msgstr "Toevoegen aan bibliotheek"
+
+msgctxt "#30874"
+msgid "Add/Remove Favourite"
+msgstr "Favoriet toevoegen/verwijderen"
+
+msgctxt "#30873"
+msgid "Customize Artwork"
+msgstr "Illustraties aanpassen"
+
+msgctxt "#30872"
+msgid "Play Trailer"
+msgstr "Trailer afspelen"
+
+msgctxt "#30871"
+msgid "Play Trailer (Select)"
+msgstr "Trailer afspelen (selecteren)"
+
+msgctxt "#30870"
+msgid "Trakt Manager"
+msgstr "Trakt-beheer"
+
+msgctxt "#30869"
+msgid "MDBList Manager"
+msgstr "MDBList-beheer"
+
+msgctxt "#30868"
+msgid "SimKL Manager"
+msgstr "Simkl-beheer"
+
+msgctxt "#30867"
+msgid "Custom Manager"
+msgstr "Aangepast beheer"
+
+msgctxt "#30866"
+msgid "Floppy Manager"
+msgstr "Floppy-beheer"
+
+msgctxt "#30865"
+msgid "Scrob Manager"
+msgstr "Scrobblebeheer"
+
+msgctxt "#30864"
+msgid "PunchPlay Manager"
+msgstr "PunchPlay-beheer"
+
+msgctxt "#30863"
+msgid "TMDB List Manager"
+msgstr "TMDb-lijstbeheer"
+
+msgctxt "#30862"
+msgid "TMDb Watchlist"
+msgstr "TMDb-kijklijst"
+
+msgctxt "#30861"
+msgid "Clear Providers"
+msgstr "Providers wissen"
+
+msgctxt "#30860"
+msgid "Clear Item Bookmark"
+msgstr "Bladwijzer van item wissen"
+
+msgctxt "#30859"
+msgid "Rescrape Item"
+msgstr "Item opnieuw naar bronnen zoeken"
+
+msgctxt "#30858"
+msgid "MDBList Watchlist Lib"
+msgstr "MDBList-bibliotheekkijklijst"
+
+msgctxt "#30857"
+msgid "Rescrape Lib Item"
+msgstr "Bibliotheekitem opnieuw doorzoeken"
+
+msgctxt "#30856"
+msgid "Play from here"
+msgstr "Vanaf hier afspelen"
+
+msgctxt "#30855"
+msgid "Auto Play"
+msgstr "Automatisch afspelen"
+
+msgctxt "#30854"
+msgid "Source Select"
+msgstr "Bron selecteren"
+
+msgctxt "#30853"
+msgid "Find Similar"
+msgstr "Vergelijkbare items zoeken"
+
+msgctxt "#30852"
+msgid "Browse Series"
+msgstr "Series bekijken"
+
+msgctxt "#30851"
+msgid "Browse Episodes"
+msgstr "Afleveringen bekijken"
