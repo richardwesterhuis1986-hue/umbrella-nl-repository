@@ -19,6 +19,7 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parent
 BUILD_ROOT = ROOT if (ROOT / "translation-overrides.json").is_file() else ROOT / "umbrella-nl"
 OVERRIDES_FILE = BUILD_ROOT / "translation-overrides.json"
+SUPPLEMENTAL_PO_FILE = BUILD_ROOT / "settings-translations.po"
 ADDON_ID = "plugin.video.umbrella"
 REPOSITORY_ID = "repository.umbrella.nl"
 REPOSITORY_VERSION = "1.0.0"
@@ -116,6 +117,64 @@ def apply_translations(po_text: str, overrides: list[dict]) -> tuple[str, dict]:
     }
 
 
+def apply_supplemental_translations(po_text: str, supplemental_text: str) -> tuple[str, dict]:
+    """Merge additional translated Kodi IDs without replacing upstream translations."""
+    blocks = re.split(r"(\n\s*\n)", po_text)
+    existing_keys: set[tuple[str, str]] = set()
+    for block in blocks:
+        fields = read_po_fields(block)
+        if fields.get("msgctxt") and fields.get("msgid"):
+            existing_keys.add((fields["msgctxt"], fields["msgid"]))
+
+    additions: list[str] = []
+    replaced = 0
+    supplemental_entries = 0
+    for block in re.split(r"\n\s*\n", supplemental_text):
+        fields = read_po_fields(block)
+        context, msgid, translated = (
+            fields.get("msgctxt"), fields.get("msgid"), fields.get("msgstr")
+        )
+        if not context or not msgid or not translated:
+            continue
+        supplemental_entries += 1
+        key = (context, msgid)
+        if key in existing_keys:
+            # Never overwrite an existing upstream Dutch translation.
+            continue
+        additions.append(block.strip())
+        existing_keys.add(key)
+
+    merged = po_text.rstrip()
+    if additions:
+        merged += "\n\n" + "\n\n".join(additions) + "\n"
+    else:
+        merged += "\n"
+
+    return merged, {
+        "supplemental_entries_available": supplemental_entries,
+        "supplemental_entries_added": len(additions),
+        "untranslated_entries": count_untranslated_entries(merged),
+    }
+
+
+def count_untranslated_entries(po_text: str) -> int:
+    """Count non-empty Kodi msgid entries that lack a translated msgstr."""
+    untranslated = 0
+    for block in re.split(r"\n\s*\n", po_text):
+        fields = read_po_fields(block)
+        msgid = fields.get("msgid", "")
+        if not msgid or not fields.get("msgctxt"):
+            continue
+        plural_keys = [key for key in fields if re.fullmatch(r"msgstr\[\d+\]", key)]
+        if plural_keys:
+            translated = all(bool(fields[key]) for key in plural_keys)
+        else:
+            translated = bool(fields.get("msgstr"))
+        if not translated:
+            untranslated += 1
+    return untranslated
+
+
 def localize_addon_metadata(xml_text: str) -> str:
     """Add Kodi-compliant metadata in en_GB and nl_NL without altering upstream fields."""
     root = ET.fromstring(xml_text)
@@ -203,12 +262,14 @@ def create_build_fingerprint(
     """Fingerprint every input that can change the localized add-on package."""
     overrides_bytes = OVERRIDES_FILE.read_bytes()
     builder_bytes = Path(__file__).read_bytes()
+    supplemental_bytes = SUPPLEMENTAL_PO_FILE.read_bytes() if SUPPLEMENTAL_PO_FILE.is_file() else b""
     components = {
         "upstream_commit": upstream_sha,
         "upstream_version": upstream_version,
         "upstream_po_sha256": hashlib.sha256(upstream_po).hexdigest(),
         "translations_sha256": hashlib.sha256(overrides_bytes).hexdigest(),
         "builder_sha256": hashlib.sha256(builder_bytes).hexdigest(),
+        "supplemental_po_sha256": hashlib.sha256(supplemental_bytes).hexdigest(),
     }
     encoded = json.dumps(components, sort_keys=True, separators=(",", ":")).encode("utf-8")
     components["build_fingerprint"] = hashlib.sha256(encoded).hexdigest()
@@ -300,6 +361,19 @@ def build(
     overrides = json.loads(OVERRIDES_FILE.read_text(encoding="utf-8"))
     po_text = upstream_po_bytes.decode("utf-8-sig")
     localized_po, translation_stats = apply_translations(po_text, overrides)
+    if SUPPLEMENTAL_PO_FILE.is_file():
+        supplemental_po = SUPPLEMENTAL_PO_FILE.read_text(encoding="utf-8-sig")
+        localized_po, supplemental_stats = apply_supplemental_translations(
+            localized_po, supplemental_po
+        )
+        translation_stats.update(supplemental_stats)
+    translation_stats["untranslated_entries"] = count_untranslated_entries(localized_po)
+    if translation_stats["untranslated_entries"]:
+        raise ValueError(
+            "Dutch translation is incomplete: {} untranslated entries remain".format(
+                translation_stats["untranslated_entries"]
+            )
+        )
 
     # Keep a clean copy of all localized inputs for corresponding source release.
     work_dir = output.parent / "umbrella-nl-work"
@@ -365,6 +439,8 @@ def build(
     source_files = {
         "build.py": Path(__file__),
         "translation-overrides.json": OVERRIDES_FILE,
+        "settings-translations.po": SUPPLEMENTAL_PO_FILE,
+        "full-dutch-strings.po": BUILD_ROOT / "full-dutch-strings.po",
         "translation-audit.py": BUILD_ROOT / "translation-audit.py",
         "test_build.py": BUILD_ROOT / "test_build.py",
         "README.md": BUILD_ROOT / "README.md",
