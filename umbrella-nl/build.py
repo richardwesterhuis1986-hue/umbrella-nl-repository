@@ -17,7 +17,8 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent
-OVERRIDES_FILE = ROOT / "translation-overrides.json"
+BUILD_ROOT = ROOT if (ROOT / "translation-overrides.json").is_file() else ROOT / "umbrella-nl"
+OVERRIDES_FILE = BUILD_ROOT / "translation-overrides.json"
 ADDON_ID = "plugin.video.umbrella"
 REPOSITORY_ID = "repository.umbrella.nl"
 REPOSITORY_VERSION = "1.0.0"
