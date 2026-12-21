@@ -1,21 +1,28 @@
-# Project Nova
+# Umbrella NL
 
-Kodi video add-on focused on MDBList lists, TMDb metadata/artwork, Real-Debrid playback and CocoScrapers source discovery.
+Nederlandstalige community-build van de officiële Kodi-add-on **Umbrella**. De add-on behoudt de oorspronkelijke Kodi-ID `plugin.video.umbrella`, zodat Kodi de bestaande Umbrella-installatie als dezelfde add-on herkent.
 
-## Version 0.2.1 development status
+## Installatie
 
-The repository contains the Kodi plugin shell, navigation, settings, logging and an initial MDBList API client. MDBList list retrieval is implemented in a separate module with offset paging, duplicate suppression, bounded page count, request timeouts and rate-limit error reporting.
+1. Download het repository-installatiebestand: [repository.umbrella.nl-1.0.0.zip](https://richardwesterhuis1986-hue.github.io/umbrella-nl-repository/repository.umbrella.nl-1.0.0.zip).
+2. Open Kodi en ga naar **Add-ons** → **Installeren vanaf zip-bestand**.
+3. Selecteer het gedownloade ZIP-bestand.
+4. Ga naar **Installeren vanuit repository** → **Umbrella NL Repository** → **Video-add-ons** → **Umbrella**.
 
-## Configure MDBList
+Verwijder de bestaande Umbrella-add-on niet vooraf. Maak bij voorkeur eerst een back-up van je Kodi-instellingen.
 
-Open Project Nova settings in Kodi and enter your MDBList username and personal API key. Create the key in MDBList Preferences → API. Never publish your key or commit it to Git.
+## Updates en herkomst
 
-## Pagination and API usage
+- Bronproject: [officiële Umbrella-repository](https://github.com/umbrellaplug/umbrellaplug.github.io).
+- Kodi-add-on-ID: `plugin.video.umbrella`.
+- De build haalt de upstream broncode op en past de Nederlandse vertalingen opnieuw toe.
+- GitHub Actions voert tests, vertaalcontroles en pakketintegriteitscontroles uit voordat de repository wordt gepubliceerd.
+- De gepubliceerde repository wordt gehost via GitHub Pages.
 
-The current list-item client uses documented `limit` and `offset` paging. It checks the `X-Has-More` response header when supplied and continues until the response is exhausted. Requests use connection/read timeouts. HTTP 429 responses are surfaced with the server's `Retry-After` delay.
+## Ontwikkeling
 
-The client currently keeps results in memory for the lifetime of a Kodi plugin invocation. Persistent caching and cursor support are follow-up work after validating the exact response format of the selected list endpoints.
+De workflow en vertaalbestanden staan momenteel op de branch `umbrella-nl-development`. De branch `gh-pages` bevat uitsluitend de gepubliceerde Kodi-repositorybestanden.
 
-## Credentials
+## Ondersteuning en veiligheid
 
-API keys are stored only in Kodi add-on settings and are never included in the repository.
+Dit is een community-build en geen officiële uitgave van het Umbrella-upstreamproject of Kodi. Bewaar API-sleutels en accountgegevens uitsluitend in de Kodi-instellingen. Commit nooit persoonlijke sleutels, tokens of wachtwoorden naar Git.
