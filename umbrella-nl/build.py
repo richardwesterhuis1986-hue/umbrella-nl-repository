@@ -365,10 +365,10 @@ def build(
     source_files = {
         "build.py": Path(__file__),
         "translation-overrides.json": OVERRIDES_FILE,
-        "translation-audit.py": Path(__file__).with_name("translation-audit.py"),
-        "test_build.py": Path(__file__).with_name("test_build.py"),
-        "README.md": Path(__file__).with_name("README.md"),
-        "RELEASE-NOTES.md": Path(__file__).with_name("RELEASE-NOTES.md"),
+        "translation-audit.py": BUILD_ROOT / "translation-audit.py",
+        "test_build.py": BUILD_ROOT / "test_build.py",
+        "README.md": BUILD_ROOT / "README.md",
+        "RELEASE-NOTES.md": BUILD_ROOT / "RELEASE-NOTES.md",
     }
     for target_name, source_file in source_files.items():
         if source_file.is_file():
