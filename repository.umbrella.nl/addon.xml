@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.umbrella.nl" name="Umbrella NL Repository"
+       version="1.0.0" provider-name="Umbrella NL community">
+  <extension point="xbmc.addon.repository" name="Umbrella NL Repository">
+    <dir>
+      <info compressed="false">https://richardwesterhuis1986-hue.github.io/umbrella-nl-repository/addons.xml</info>
+      <checksum>https://richardwesterhuis1986-hue.github.io/umbrella-nl-repository/addons.xml.md5</checksum>
+      <datadir zip="true">https://richardwesterhuis1986-hue.github.io/umbrella-nl-repository/</datadir>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <summary lang="nl_NL">Nederlandse Umbrella-add-on met officiële updates</summary>
+    <description lang="nl_NL">Community-build van Umbrella. De officiële broncode wordt bijgewerkt en de Nederlandse vertaling wordt bij iedere build opnieuw toegepast.</description>
+    <summary lang="en_GB">Dutch Umbrella build with upstream updates</summary>
+    <description lang="en_GB">Community build of Umbrella. Upstream source is refreshed and the Dutch translation is reapplied on every build.</description>
+  </extension>
+</addon>

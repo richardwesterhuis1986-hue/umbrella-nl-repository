@@ -1,0 +1,18 @@
+{
+  "addon_id": "plugin.video.umbrella",
+  "upstream_version": "6.8.04",
+  "localized_version": "6.8.06",
+  "upstream_repository": "https://github.com/umbrellaplug/umbrellaplug.github.io",
+  "upstream_commit": "d5c195e4506ca0d3ed6d47235a5039b2fbc83e89",
+  "previous_localized_version": "6.8.06",
+  "previous_upstream_commit": "d5c195e4506ca0d3ed6d47235a5039b2fbc83e89",
+  "previous_build_fingerprint": "6a6855a933cd57912fad4e471f21d56f923c4469c74a1950ec1b086ae939f350",
+  "upstream_po_sha256": "f2526d688f7c3bc43b9cc001c990d7e1ab1c31a75010ffb3e12133ab5dfc0a53",
+  "translations_sha256": "4e4618cf0d996dfb45a4bfc989fa606a480b96072d5730f8173a4ef58ee7e124",
+  "builder_sha256": "741f1e31eac5c687522602cef6ad17a4194e22f19e8f5e2def823789005bda78",
+  "build_fingerprint": "6a6855a933cd57912fad4e471f21d56f923c4469c74a1950ec1b086ae939f350",
+  "built_at_utc": "2026-12-21T20:36:21.145527+00:00",
+  "overrides_available": 611,
+  "overrides_applied": 658,
+  "stale_overrides": 0
+}
